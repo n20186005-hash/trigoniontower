@@ -74,22 +74,6 @@ function buildJsonLd(messages: any, locale: string, selfUrl: string) {
     url: siteConfig.url,
     image: [heroImageAbsolute],
     isAccessibleForFree: true,
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        name: 'Tower interior',
-        dayOfWeek: [
-          'Tuesday',
-          'Wednesday',
-          'Thursday',
-          'Friday',
-          'Saturday',
-          'Sunday',
-        ],
-        opens: siteConfig.towerOpens,
-        closes: siteConfig.towerCloses,
-      },
-    ],
     address: {
       '@type': 'PostalAddress',
       streetAddress: siteConfig.streetAddress,

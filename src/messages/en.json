@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Trigonion Tower Thessaloniki — Visitor Guide",
-    "description": "Discover Trigonion Tower, the iconic Byzantine landmark in Thessaloniki, Central Macedonia, Greece. View live weather, transport guides, suggested routes, seasonal tips, facilities and travel planning."
+    "title": "Trigonion Tower, Thessaloniki: Visiting, Views & Ano Poli Guide",
+    "description": "Plan a visit to Trigonion Tower in Thessaloniki: tower interior vs the free open viewing area, how to get there, the White Tower walking route, Ano Poli (Upper Town) food, cafés and nearby monuments."
   },
   "header": {
     "home": "Home",
@@ -12,10 +12,10 @@
     "backToHome": "Back to Home"
   },
   "hero": {
-    "title": "Trigonion Tower (Thessaloniki)",
+    "title": "Trigonion Tower in Thessaloniki",
     "subtitle": "Historical Monument · Greece",
     "rating": "4.7",
-    "reviewCount": "7,810 reviews",
+    "reviewCount": "7,951 reviews",
     "type": "Byzantine Tower",
     "openMaps": "View on Google Maps",
     "mapsLink": "https://maps.app.goo.gl/2VPEts66p8h1J8YS7"
@@ -83,7 +83,7 @@
       {
         "id": "architecture",
         "title": "Architecture",
-        "content": "Unlike the square and polygonal towers found elsewhere along the circuit, the Trigonion Tower has an unusual triangular ground plan, which also gives the monument its name. It is built as a heavy artillery tower in the masonry typical of the city's fortifications — rubble stone bedded in mortar, with courses of brick and reused material from earlier buildings — and was designed to command the slopes below the acropolis. Locals call it the balcony of Thessaloniki: on a clear day the view reaches as far as Mount Olympus, some 150 km away."
+        "content": "Unlike many of the square and polygonal towers elsewhere along the circuit, the Trigonion Tower is a round (circular) artillery tower — a point on which the Municipality of Thessaloniki's heritage descriptions and the Hellenic Ministry of Culture agree. It is built in the masonry typical of the city's fortifications: rubble stone bedded in mortar, with courses of brick and reused material from earlier buildings, and was designed to command the slopes below the acropolis. The name 'Trigonion' (triangle) is therefore not explained by the tower's shape, and its origin is still discussed by scholars — one suggestion links it to a triangular open space or courtyard at this point of the walls, another to the trigonal projection of the northern wall. Locals call it the 'balcony of Thessaloniki': on a clear day the view reaches as far as Mount Olympus, some 150 km away. Source: Municipality of Thessaloniki (ano-poli) and Hellenic Ministry of Culture descriptions of the Upper Town fortifications."
       },
       {
         "id": "significance",
@@ -108,7 +108,7 @@
     "city": "City / District",
     "cityValue": "Thessaloniki (Upper Town)",
     "googleRating": "Google Rating",
-    "googleRatingValue": "4.7 (7,589)",
+    "googleRatingValue": "4.7 (7,951)",
     "address": "Address",
     "addressValue": "Agios Pavlos 546 34, Greece",
     "plusCode": "Plus Code",
@@ -118,25 +118,25 @@
   },
   "hours": {
     "title": "Visiting Hours",
-    "park": "Viewing terrace",
+    "park": "Open ramparts & viewing area",
     "parkTime": "Open around the clock, free of charge",
-    "tower": "Tower interior",
-    "towerTime": "Daily 09:00–15:00, closed on Mondays",
+    "tower": "Tower interior (managed visits)",
+    "towerTime": "Via Hellenic Heritage: full €5 / reduced €3; Friday by reservation. Days & hours vary — confirm with the Ephorate.",
     "bestTime": "Best Time to Visit",
     "bestTimeSpring": "Spring: Pleasant weather, clear atmosphere",
     "bestTimeSummer": "Summer: Cooler at morning and sunset, avoid midday heat",
     "bestTimeAutumn": "Autumn: Mild weather, ideal for walking",
     "bestTimeWinter": "Winter: Fewer tourists, clear views",
-    "tip": "No ticket is required. The viewing terrace is freely accessible at any time, while the tower interior keeps the limited hours shown above and closes on Mondays. These hours follow the information published by the Thessaloniki Tourism Organisation and may change seasonally — confirm with the Ephorate of Antiquities of Thessaloniki City before travelling. Daylight visits are recommended, as the area has limited lighting after dark."
+    "tip": "No ticket is required for the open ramparts and the exterior viewing area of the tower, which are freely accessible at any time. Entry into the tower interior is organised by the Hellenic Heritage organisation and follows its own arrangement (full ticket €5, reduced €3; on Fridays visits are by reservation). The exact days and hours for interior access can change, so confirm with the Ephorate of Antiquities of Thessaloniki City before travelling. Daylight visits are recommended, as the area has limited lighting after dark."
   },
   "tickets": {
     "title": "Admission Information",
-    "park": "Site Visit",
-    "parkPrice": "Free for the public",
+    "park": "Open ramparts & exterior viewing",
+    "parkPrice": "Free — no ticket needed",
     "parking": "Parking",
-    "parkingPrice": "Free public parking available nearby",
-    "guided": "Guided Tours",
-    "guidedPrice": "Available through local tourism operators"
+    "parkingPrice": "Limited free roadside spaces on the approach roads; paid car parks in the centre",
+    "guided": "Tower interior (Hellenic Heritage)",
+    "guidedPrice": "Full €5 / reduced €3; Friday visits by reservation — confirm days & hours with the Ephorate of Antiquities of Thessaloniki City"
   },
   "transport": {
     "title": "Location & How to Reach Trigonion Tower in Thessaloniki",
@@ -262,46 +262,9 @@
   },
   "reviews": {
     "title": "Visitor Reviews",
-    "declaration": "Reviews can be viewed via Google Maps.",
-    "moreReviews": "View more reviews on Google Maps",
-    "items": [
-      {
-        "name": "John C.",
-        "rating": 5,
-        "date": "2026-03-15",
-        "text": "Incredible place! Offers panoramic views of Thessaloniki. Recommended to visit in spring."
-      },
-      {
-        "name": "Mary G.",
-        "rating": 5,
-        "date": "2026-02-20",
-        "text": "Went with my family and it was excellent. Calm and historical place, perfect for family visit."
-      },
-      {
-        "name": "David P.",
-        "rating": 4,
-        "date": "2026-04-05",
-        "text": "Very beautiful place for walking. The view is superb. Had a bit of difficulty finding parking on the weekend."
-      },
-      {
-        "name": "Helen S.",
-        "rating": 5,
-        "date": "2026-01-10",
-        "text": "For Thessaloniki, this is one of the top historical attractions you should see."
-      },
-      {
-        "name": "Mark A.",
-        "rating": 5,
-        "date": "2025-12-18",
-        "text": "Wonderful architecture and history. Quiet place away from the city noise."
-      },
-      {
-        "name": "Claire B.",
-        "rating": 5,
-        "date": "2025-11-22",
-        "text": "Perfect place for photography. The view of the city is magical."
-      }
-    ]
+    "declaration": "This site does not host visitor reviews. Ratings and individual reviews can be viewed on Google Maps via the link below — we link to Google Maps rather than reproducing its content.",
+    "moreReviews": "View reviews on Google Maps",
+    "items": []
   },
   "mapSection": {
     "title": "Map Location",
@@ -327,11 +290,11 @@
       },
       {
         "q": "What are the opening hours of Trigonion Tower?",
-        "a": "The viewing terrace and open ramparts are accessible around the clock. The tower interior keeps limited hours (about 09:00–15:00) and is typically closed on Mondays. Hours can change for maintenance or events, so reconfirm with the Ephorate of Antiquities of Thessaloniki City before travelling."
+        "a": "The open ramparts and the exterior viewing area are accessible around the clock and free of charge. Entry into the tower interior is organised by the Hellenic Heritage organisation and follows its own schedule (full ticket €5, reduced €3; visits on Fridays are by reservation). The exact days and hours for interior access can change, so reconfirm with the Ephorate of Antiquities of Thessaloniki City before travelling."
       },
       {
         "q": "Is Trigonion Tower free to visit?",
-        "a": "Yes. Trigonion Tower is a public monument and is free to visit year-round; there is no ticket office at the site."
+        "a": "The open ramparts and the exterior viewing area of the tower are freely accessible at any time and need no ticket. Entry into the tower interior is organised by the Hellenic Heritage organisation and carries a charge (full ticket €5, reduced €3; on Fridays visits are by reservation). Because the interior arrangement can change, confirm the current days and hours with the Ephorate of Antiquities of Thessaloniki City before you travel."
       },
       {
         "q": "Where can I park near Trigonion Tower?",
@@ -366,7 +329,7 @@
   "facilities": {
     "title": "Visitor Facilities & Services",
     "subtitle": "The types of services available in the monument area and the Upper Town (Ano Poli).",
-    "note": "This is a non-commercial educational site. We describe service types only and do not recommend, rank or link to any individual business.",
+    "note": "This is an independent, non-commercial editorial project. For the Upper Town food and café listings we include places based on their location, publicly available information and common visitor demand, and we do not rank or endorse them. If a commercial partnership ever exists it is disclosed separately. We are not affiliated with any of the businesses listed.",
     "items": [
       {
         "id": "restrooms",
@@ -494,7 +457,7 @@
       {
         "title": "Why it is called Trigonion",
         "kind": "Documented",
-        "text": "Trigonion means triangle in Greek, and the tower's triangular plan distinguishes it from the square and polygonal towers found elsewhere along the circuit. How the name arose is explained in more than one way: it has been connected with the account of Ioannis Anagnostis, eyewitness of the 1430 siege, who refers to the Trigonio where the attackers set their ladders; and with the triangular projection of the northern wall in which the gate of Anna Palaiologina opened. The triangular plan itself is documented; the origin of the name is still discussed."
+        "text": "Trigonion means 'triangle' in Greek, yet the tower itself is a circular artillery tower — so the name is not explained by its shape. How the name arose is discussed in more than one way: it has been connected with the account of Ioannis Anagnostis, eyewitness of the 1430 siege, who refers to the Trigonio where the attackers set their ladders; and with a triangular open space or projection of the wall at this point of the circuit. The origin of the name therefore remains open to discussion; what is documented is the tower's round plan and its role in the acropolis defences."
       },
       {
         "title": "Fire signals along the walls",
@@ -621,7 +584,7 @@
     },
     "disclaimer": "This website is an independent third-party tourism information project. We are not affiliated with the local government or any other official agencies.",
     "contentUpdatedPrefix": "Content last updated:",
-    "editorialNote": "Content is compiled and maintained by an independent editorial team from the official sources listed on this page. The project is non-commercial: we describe types of service only and never recommend, rank or link to individual businesses.",
+    "editorialNote": "Content is compiled and maintained by an independent editorial team from the official sources listed on this page. The project is non-commercial: for dining and café listings we note places by location, public information and visitor demand, and we do not rank or endorse individual businesses; any commercial partnership would be disclosed separately.",
     "imageRights": "All images displayed on this website belong to their respective photographers. Image rights and copyright remain with the original photographers.",
     "organizationDescription": "Independent, non-commercial editorial project publishing visitor guides to cultural heritage sites."
   },

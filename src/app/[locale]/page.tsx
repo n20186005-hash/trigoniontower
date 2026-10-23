@@ -24,6 +24,8 @@ import FAQ from '@/components/FAQ';
 import SourcesSection from '@/components/SourcesSection';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
+import TopicLinks from '@/components/TopicLinks';
+import { topicSlugsForLocale, type TopicLocale } from '@/lib/topics';
 
 export default async function HomePage({
   params,
@@ -60,6 +62,10 @@ export default async function HomePage({
         <FAQ />
         <SourcesSection />
         <MapEmbed />
+        <TopicLinks
+          locale={locale as 'el' | 'en' | 'zh'}
+          slugs={topicSlugsForLocale(locale as TopicLocale)}
+        />
       </main>
       <Footer />
     </>

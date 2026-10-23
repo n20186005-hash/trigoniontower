@@ -54,17 +54,16 @@ export const siteConfig = {
   // Contact, rating
   phone: '+302313310400',
   rating: '4.7',
-  reviewCount: '7,862',
+  reviewCount: '7,951',
 
   /**
    * Opening hours.
-   * Source: Thessaloniki Tourism Organisation (official city tourism body).
-   * The viewing terrace is open around the clock; the tower interior keeps
-   * limited hours and closes on Mondays. Always re-verify with the Ephorate of
+   * The open ramparts and exterior viewing area are freely accessible at any
+   * time. Entry into the tower interior is organised by the Hellenic Heritage
+   * organisation (full €5 / reduced €3; Friday by reservation) and follows its
+   * own schedule, which can change — always re-verify with the Ephorate of
    * Antiquities of Thessaloniki City before travelling.
    */
-  towerOpens: '09:00',
-  towerCloses: '15:00',
 
   // Assets
   heroImage: '/gallery/trigonion-tower-01.jpg',
