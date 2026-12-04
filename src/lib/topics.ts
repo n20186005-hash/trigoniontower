@@ -1,8 +1,4 @@
-// Content registry for the expanded "Trigonion Tower + Ano Poli" guide.
-// Topic slugs are language-agnostic and reused across locales (see the brief:
-// English under /en/, Greek under /el/). Chinese is intentionally not expanded
-// yet (see editorial decision), so topic pages are published only for locales
-// that have content below.
+import { addNearbyTopics, nearbySlugs } from './nearby';
 
 export type TopicLocale = 'el' | 'en' | 'zh';
 
@@ -173,7 +169,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         {
           id: 'tickets',
           title: 'Interior tickets',
-          body: 'According to the Hellenic Heritage page, interior visits are full €5 / reduced €3, and on Fridays they are by reservation. Because this arrangement can change, confirm the current days, hours and price with the Ephorate of Antiquities of Thessaloniki City before you travel.',
+          body: 'According to the Hellenic Heritage page, interior visits are full €5 / reduced €3, and from November through March Friday visits are by appointment. Because this arrangement can change, confirm the current days, hours and price with the Ephorate of Antiquities of Thessaloniki City before you travel.',
         },
         {
           id: 'hours',
@@ -187,8 +183,8 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         },
       ],
       faq: [
-        { q: 'Is Trigonion Tower free?', a: 'The open ramparts and exterior viewing area are free and open at all times. The tower interior is ticketed (€5 / €3) and organised by Hellenic Heritage.' },
-        { q: 'How much is the interior?', a: 'Full €5, reduced €3 per the Hellenic Heritage listing; Friday visits are by reservation. Confirm before travelling.' },
+        { q: 'Is Trigonion Tower free?', a: 'The open ramparts and exterior viewing area are free and open at all times. The tower interior is ticketed (€5 / €3) with winter appointments handled by the city’s Ephorate of Antiquities.' },
+        { q: 'How much is the interior?', a: 'Full €5, reduced €3 per the Hellenic Heritage listing; From November through March, Friday visits are by appointment.' },
         { q: 'Can you go inside the tower?', a: 'Interior access is arranged by Hellenic Heritage with its own days, hours and ticketing — verify the current schedule with the Ephorate.' },
         { q: 'When is the best time to go?', a: 'Daylight hours, late afternoon or early morning in summer. The exterior area is open 24 hours.' },
       ],
@@ -210,7 +206,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         {
           id: 'tickets',
           title: 'Εισιτήρια εσωτερικού',
-          body: 'Σύμφωνα με τη σελίδα της Ελληνικής Εταιρείας Πολιτισμού, οι επισκέψεις στο εσωτερικό είναι πλήρες €5 / μειωμένο €3, και την Παρασκευή γίνονται με κράτηση. Καθώς η ρύθμιση μπορεί να αλλάξει, επιβεβαιώστε τις τρέχουσες ημέρες, ώρες και τιμή με την Εφορεία Αρχαιοτήτων Πόλης Θεσσαλονίκης πριν ταξιδέψετε.',
+          body: 'Σύμφωνα με τη σελίδα της Ελληνικής Εταιρείας Πολιτισμού, οι επισκέψεις στο εσωτερικό είναι πλήρες €5 / μειωμένο €3, και από Νοέμβριο έως Μάρτιο γίνονται τις Παρασκευές με ραντεβού. Καθώς η ρύθμιση μπορεί να αλλάξει, επιβεβαιώστε τις τρέχουσες ημέρες, ώρες και τιμή με την Εφορεία Αρχαιοτήτων Πόλης Θεσσαλονίκης πριν ταξιδέψετε.',
         },
         {
           id: 'hours',
@@ -224,8 +220,8 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         },
       ],
       faq: [
-        { q: 'Είναι δωρεάν ο Πύργος Τριγωνίου;', a: 'Τα ανοιχτά τείχη και η εξωτερική περιοχή θέας είναι δωρεάν και ανοιχτά όλες τις ώρες. Το εσωτερικό είναι επί πληρωμή (€5 / €3) και οργανώνεται από την Ελληνική Εταιρεία Πολιτισμού.' },
-        { q: 'Πόσο κοστίζει το εσωτερικό;', a: 'Πλήρες €5, μειωμένο €3 βάσει της Ελληνικής Εταιρείας Πολιτισμού· την Παρασκευή με κράτηση. Επιβεβαιώστε πριν ταξιδέψετε.' },
+        { q: 'Είναι δωρεάν ο Πύργος Τριγωνίου;', a: 'Τα ανοιχτά τείχη και η εξωτερική περιοχή θέας είναι δωρεάν και ανοιχτά όλες τις ώρες. Το εσωτερικό είναι επί πληρωμή (€5 / €3) και τα χειμερινά ραντεβού κλείνονται με την Εφορεία Αρχαιοτήτων Πόλης Θεσσαλονίκης.' },
+        { q: 'Πόσο κοστίζει το εσωτερικό;', a: 'Πλήρες €5, μειωμένο €3 βάσει της Ελληνικής Εταιρείας Πολιτισμού· από Νοέμβριο έως Μάρτιο, Παρασκευές με ραντεβού.' },
         { q: 'Μπορείς να μπεις μέσα στον πύργο;', a: 'Η πρόσβαση στο εσωτερικό ρυθμίζεται από την Ελληνική Εταιρεία Πολιτισμού με δικές της ημέρες, ώρες και εισιτήρια — επιβεβαιώστε το τρέχον πρόγραμμα με την Εφορεία.' },
         { q: 'Πότε είναι η καλύτερη ώρα;', a: 'Ώρες ημέρας, αργά το απόγευμα ή νωρίς το πρωί το καλοκαίρι. Η εξωτερική περιοχή είναι ανοιχτή 24 ώρες.' },
       ],
@@ -641,7 +637,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         {
           id: 'see',
           title: 'What to see',
-          body: 'From outside, the massive walls and towers are the main spectacle, with wide views over the city and the bay. Interior access has been limited and is being restored; verify whether interior visits are open on the day of your visit.',
+          body: 'From outside, the massive walls and towers are the main spectacle, with wide views over the city and the bay. Enter through the visitor gate on Eptapyrgiou Street during published hours.',
         },
         {
           id: 'route',
@@ -656,9 +652,9 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       ],
       faq: [
         { q: 'What does Heptapyrgion mean?', a: 'It means "Seven Towers" in Greek; it is also called Yedi Kule in Turkish.' },
-        { q: 'Can you go inside?', a: 'Interior access has been limited and is under restoration; confirm whether it is open on your visit day.' },
+        { q: 'Can you go inside?', a: 'Yes. Use the ticketed entrance on Eptapyrgiou Street during opening hours.' },
         { q: 'How long from the tower?', a: 'About 20–35 minutes on foot with a climb along the walls.' },
-        { q: 'Is it free?', a: 'The exterior is public; interior visiting, when available, follows the heritage organisation’s arrangement.' },
+        { q: 'Is it free?', a: 'The outer view is free. Admission to the archaeological site is €10 full or €5 reduced.' },
       ],
       related: ['nearby', 'nearby/vlatadon-monastery', 'nearby/thessaloniki-walls', 'ano-poli'],
     },
@@ -678,7 +674,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         {
           id: 'see',
           title: 'Τι να δείτε',
-          body: 'Από έξω, τα επιβλητικά τείχη και οι πύργοι είναι το κύριο θέαμα, με ευρεία θέα πάνω από την πόλη και τον κόλπο. Η εσωτερική πρόσβαση έχει περιοριστεί και αποκαθίσταται· επιβεβαιώστε αν είναι ανοιχτή την ημέρα της επίσκεψης.',
+          body: 'Από έξω, τα επιβλητικά τείχη και οι πύργοι είναι το κύριο θέαμα, με ευρεία θέα πάνω από την πόλη και τον κόλπο. Η είσοδος επισκεπτών βρίσκεται στην οδό Επταπυργίου και λειτουργεί στο αναγραφόμενο ωράριο.',
         },
         {
           id: 'route',
@@ -693,11 +689,57 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       ],
       faq: [
         { q: 'Τι σημαίνει Επταπύργιο;', a: 'Σημαίνει «Επτά Πύργοι» στα ελληνικά· λέγεται και Yedi Kule στα τουρκικά.' },
-        { q: 'Μπορείς να μπεις μέσα;', a: 'Η εσωτερική πρόσβαση έχει περιοριστεί και αποκαθίσταται· επιβεβαιώστε αν είναι ανοιχτή την ημέρα της επίσκεψης.' },
+        { q: 'Μπορείς να μπεις μέσα;', a: 'Η είσοδος επισκεπτών βρίσκεται στην οδό Επταπυργίου και λειτουργεί στο αναγραφόμενο ωράριο.' },
         { q: 'Πόση ώρα από τον πύργο;', a: 'Περίπου 20–35 λεπτά με τα πόδια με ανηφόρα κατά μήκος των τειχών.' },
-        { q: 'Είναι δωρεάν;', a: 'Το εξωτερικό είναι δημόσιο· η εσωτερική επίσκεψη, όταν διατίθεται, ακολουθεί τη ρύθμιση του φορέα πολιτιστικής κληρονομιάς.' },
+        { q: 'Είναι δωρεάν;', a: 'Η εξωτερική θέα είναι δωρεάν. Η είσοδος στον χώρο κοστίζει 10 € ή 5 € με μειωμένο εισιτήριο.' },
       ],
       related: ['nearby', 'nearby/vlatadon-monastery', 'nearby/thessaloniki-walls', 'ano-poli'],
+    },
+    zh: {
+      "title": "七塔堡垒参观指南",
+      "description": "沿着上城区城墙继续上坡，七塔堡垒就出现在山顶。这座堡垒经历过拜占庭城防、奥斯曼驻防和近代监狱三个阶段。",
+      "intro": "沿着上城区城墙继续上坡，七塔堡垒就出现在山顶。这座堡垒经历过拜占庭城防、奥斯曼驻防和近代监狱三个阶段。",
+      "updated": "",
+      "sections": [
+        {
+          "id": "what",
+          "title": "七塔堡垒的来历",
+          "body": "这座设防建筑位于城防东北端，核心为拜占庭遗构，奥斯曼时期增建。19 世纪 90 年代至 1989 年用作监狱，现为受保护遗迹。"
+        },
+        {
+          "id": "see",
+          "title": "外墙、城塔和湾景",
+          "body": "在外侧看厚重城墙与塔身，回身便能望见城区和海湾。入场走埃普塔皮尔吉乌街的访客入口。"
+        },
+        {
+          "id": "route",
+          "title": "从三角塔上坡",
+          "body": "从三角塔沿城墙上坡，经斜路和台阶抵达。上午或傍晚步行更舒适。"
+        },
+        {
+          "id": "practical",
+          "title": "上坡前带水",
+          "body": "沿途遮阴少。可把弗拉塔东修道院安排在同一段上城区路线，少走回头路。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "七塔堡垒的名字是什么意思？",
+          "a": "希腊文名称意为「七座塔」，土耳其语也称 Yedi Kule。"
+        },
+        {
+          "q": "入口在哪里？",
+          "a": "从埃普塔皮尔吉乌街走访客入口。"
+        },
+        {
+          "q": "从三角塔怎么走？",
+          "a": "沿城墙上坡，路上有台阶和斜坡。"
+        },
+        {
+          "q": "外观和内部都收费吗？",
+          "a": "外观可免费观赏，考古区全票 €10、优惠票 €5。"
+        }
+      ]
     },
   },
 
@@ -724,7 +766,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         {
           id: 'visit',
           title: 'Visiting an active monastery',
-          body: 'Dress modestly (shoulders and knees covered) and keep voices low. Opening hours follow the monastery’s own schedule and can change, so confirm before you go. Photography inside the church may be restricted.',
+          body: 'Dress modestly (shoulders and knees covered) and keep voices low. The monastery sets its own visiting hours. Follow the entrance notice for photography inside the church.',
         },
         {
           id: 'route',
@@ -761,7 +803,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         {
           id: 'visit',
           title: 'Επίσκεψη σε ενεργή μονή',
-          body: 'Ντυθείτε με σεμνότητα (καλυμμένους ώμους και γόνατα) και μιλάτε χαμηλόφωνα. Το ωράριο ακολουθεί το δικό της μονής και μπορεί να αλλάξει, οπότε επιβεβαιώστε πριν πάτε. Η φωτογράφηση μέσα στον ναό μπορεί να απαγορεύεται.',
+          body: 'Ντυθείτε με σεμνότητα (καλυμμένους ώμους και γόνατα) και μιλάτε χαμηλόφωνα. Η μονή ορίζει τις ώρες επίσκεψης. Για φωτογράφιση στον ναό ακολουθήστε την ανακοίνωση στην είσοδο.',
         },
         {
           id: 'route',
@@ -776,6 +818,52 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         { q: 'Πόσο μακριά από τον πύργο;', a: 'Περίπου 25–40 λεπτά με τα πόδια με ανηφόρα· συνδυάστε με το Επταπύργιο.' },
       ],
       related: ['nearby', 'nearby/heptapyrgion', 'nearby/thessaloniki-walls', 'ano-poli'],
+    },
+    zh: {
+      "title": "弗拉塔东修道院参观指南",
+      "description": "弗拉塔东修道院仍有修道日常。先从院里看上城区与海湾，再走向保留拜占庭装饰的主教堂。",
+      "intro": "弗拉塔东修道院仍有修道日常。先从院里看上城区与海湾，再走向保留拜占庭装饰的主教堂。",
+      "updated": "",
+      "sections": [
+        {
+          "id": "what",
+          "title": "14 世纪修道院",
+          "body": "修道院建于 14 世纪，所在地与圣保罗传教传统有关，保留了拜占庭时期镶嵌装饰与壁画遗存。"
+        },
+        {
+          "id": "see",
+          "title": "庭院和主教堂",
+          "body": "院内观景平台朝向城区和海湾，天气清朗时可远望奥林匹斯山。主教堂的镶嵌装饰是另一处重点。"
+        },
+        {
+          "id": "visit",
+          "title": "礼拜空间的礼仪",
+          "body": "入内请遮住肩膀和膝盖，放轻声音。教堂拍摄按入口处的规定。"
+        },
+        {
+          "id": "route",
+          "title": "串联七塔堡垒",
+          "body": "用上城区街道连走七塔堡垒和修道院，山坡路段可按地图选择。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "修道院仍在使用吗？",
+          "a": "这里仍是男子修道院，参观时请尊重修道日常。"
+        },
+        {
+          "q": "哪里最值得看？",
+          "a": "主教堂的拜占庭装饰和能眺望城区、海湾的院内平台。"
+        },
+        {
+          "q": "入内有什么着装要求？",
+          "a": "遮住肩膀和膝盖，礼拜空间内放轻声音。"
+        },
+        {
+          "q": "适合搭配哪一站？",
+          "a": "可与七塔堡垒连走，按同页的步行路线安排。"
+        }
+      ]
     },
   },
 
@@ -1256,14 +1344,14 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       sections: [
         { id: 'what', title: 'What to see', body: 'The church is famous for a 5th-century mosaic in the apse showing a vision of Ezekiel and the mystical "closed gates". The building has also served as a mosque, which is reflected in its layered history.' },
         { id: 'history', title: 'History', body: 'Founded as a monastery, the structure was converted to a mosque during Ottoman rule and later returned to Christian use. It is part of the UNESCO-listed Paleochristian and Byzantine monuments of Thessaloniki.' },
-        { id: 'visit', title: 'Visiting', body: 'It is a working religious site, so dress modestly and keep voices low. Opening days and hours can vary, so verify locally before you go; combine it with the Vlatadon Monastery and the walls walk.' },
+        { id: 'visit', title: 'Visiting', body: 'It is a working religious site, so dress modestly and keep voices low. Visit during public opening hours and combine it with the Vlatadon Monastery and the walls walk.' },
         { id: 'location', title: 'Location', body: 'Hosios David sits in the heart of Ano Poli, a few minutes on foot from the tower through the lanes. See the Ano Poli and nearby pages for the wider walk.' },
       ],
       faq: [
         { q: 'What is Hosios David known for?', a: 'Its 5th-century apse mosaic of the vision of Ezekiel, part of the UNESCO monuments of Thessaloniki.' },
         { q: 'Is it still a church?', a: 'Yes — it is a working religious site, so dress modestly and be quiet inside.' },
         { q: 'How far from the tower?', a: 'A few minutes on foot through the Ano Poli lanes.' },
-        { q: 'When can I visit?', a: 'Opening days and hours vary; verify locally before you go.' },
+        { q: 'When can I visit?', a: 'Plan your visit during public opening hours and give worship priority.' },
       ],
       related: ['nearby/vlatadon-monastery', 'ano-poli', 'history'],
     },
@@ -1277,16 +1365,62 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       sections: [
         { id: 'what', title: 'Τι να δείτε', body: 'Η εκκλησία φημίζεται για ένα ψηφιδωτό του 5ου αιώνα στο ιερό, που δείχνει το όραμα του Ιεζεκιήλ και τις μυστικές «κλειστές πύλες». Το κτίσμα έχει λειτουργήσει και ως τζαμί, κάτι που αποτυπώνεται στη στρωματωμένη ιστορία του.' },
         { id: 'history', title: 'Ιστορία', body: 'Ιδρύθηκε ως μονή, μετατράπηκε σε τζαμί την οθωμανική περίοδο και αργότερα επέστρεψε στη χριστιανική λατρεία. Ανήκει στα μνημεία Παλαιοχριστιανικής και Βυζαντινής Θεσσαλονίκης της UNESCO.' },
-        { id: 'visit', title: 'Επίσκεψη', body: 'Είναι ενεργός θρησκευτικός χώρος, οπότε ντυθείτε με σεμνότητα και μιλήστε χαμηλόφωνα. Οι ημέρες και ώρες λειτουργίας μπορεί να διαφέρουν, οπότε επιβεβαιώστε τοπικά πριν πάτε· συνδυάστε το με τη Μονή Βλατάδων και τον περίπατο στα τείχη.' },
+        { id: 'visit', title: 'Επίσκεψη', body: 'Είναι ενεργός θρησκευτικός χώρος, οπότε ντυθείτε με σεμνότητα και μιλήστε χαμηλόφωνα. Πηγαίνετε κατά τις ώρες επίσκεψης και συνδυάστε το με τη Μονή Βλατάδων και τον περίπατο στα τείχη.' },
         { id: 'location', title: 'Τοποθεσία', body: 'Ο Όσιος Δαβίδ βρίσκεται στην καρδιά της Άνω Πόλης, λίγα λεπτά με τα πόδια από τον πύργο μέσα από τα δρομάκια. Δείτε τις σελίδες Άνω Πόλη και κοντινά για την ευρύτερη βόλτα.' },
       ],
       faq: [
         { q: 'Με τι είναι γνωστός ο Όσιος Δαβίδ;', a: 'Με το ψηφιδωτό του 5ου αιώνα στο ιερό (όραμα Ιεζεκιήλ), μέρος των μνημείων UNESCO της Θεσσαλονίκης.' },
         { q: 'Είναι ακόμα εκκλησία;', a: 'Ναι — είναι ενεργός θρησκευτικός χώρος, οπότε ντυθείτε σεμνά και μιλήστε χαμηλόφωνα.' },
         { q: 'Πόσο μακριά από τον πύργο;', a: 'Λίγα λεπτά με τα πόδια μέσα από τα δρομάκια της Άνω Πόλης.' },
-        { q: 'Πότε μπορώ να τον επισκεφθώ;', a: 'Οι ημέρες και ώρες λειτουργίας διαφέρουν· επιβεβαιώστε τοπικά πριν πάτε.' },
+        { q: 'Πότε μπορώ να τον επισκεφθώ;', a: 'Πηγαίνετε κατά τις ώρες επίσκεψης και δώστε προτεραιότητα στη λατρεία.' },
       ],
       related: ['nearby/vlatadon-monastery', 'ano-poli', 'history'],
+    },
+    zh: {
+      "title": "圣大卫教堂与拉托穆修道院",
+      "description": "圣大卫教堂是拉托穆修道院的遗存。从上城区小巷走进来，后殿的早期基督教镶嵌画最值得停留。",
+      "intro": "圣大卫教堂是拉托穆修道院的遗存。从上城区小巷走进来，后殿的早期基督教镶嵌画最值得停留。",
+      "updated": "",
+      "sections": [
+        {
+          "id": "what",
+          "title": "后殿镶嵌画",
+          "body": "画面以以西结的异象为主题。进入光线较暗的后殿一带后，慢慢辨认半穹顶上的人物。"
+        },
+        {
+          "id": "history",
+          "title": "从修道院到教堂",
+          "body": "建筑最初是修道院的一部分，奥斯曼时期改作清真寺，后来恢复基督教礼拜。现属塞萨洛尼基早期基督教与拜占庭世界遗产。"
+        },
+        {
+          "id": "visit",
+          "title": "安排上城区古迹路线",
+          "body": "这里仍用于礼拜，入内穿着得体并放轻声音，可和弗拉塔东修道院及城墙同游。"
+        },
+        {
+          "id": "location",
+          "title": "上城区小巷",
+          "body": "教堂在上城区内，按专属地图从三角塔穿过巷道到达。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "圣大卫教堂以什么出名？",
+          "a": "后殿描绘以西结异象的早期基督教镶嵌画。"
+        },
+        {
+          "q": "教堂还在使用吗？",
+          "a": "仍用于宗教活动，入内注意衣着和音量。"
+        },
+        {
+          "q": "如何从三角塔过来？",
+          "a": "穿过上城区巷道，按本页的步行导航到入口。"
+        },
+        {
+          "q": "想进去看镶嵌画怎么排？",
+          "a": "把后殿放在访客开放时段内，礼拜期间优先让出通道。"
+        }
+      ]
     },
   },
 
@@ -1300,13 +1434,13 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         'The Anna Palaiologina Gate is the landmark gate of the Upper Town walls right by Trigonion Tower. It is the natural reference point when you arrive and a good place to start the walls walk.',
       updated: 'October 2026',
       sections: [
-        { id: 'what', title: 'What it is', body: 'The gate is part of the late-Byzantine fortification of Thessaloniki, named after Anna Palaiologina, a Byzantine empress. It sits at the southern end of the Upper Town walls, adjacent to Trigonion Tower.' },
+        { id: 'what', title: 'What it is', body: 'The gate is part of the late-Byzantine fortification of Thessaloniki, named after Anna Palaiologina, a Byzantine empress. It sits by Trigonion Tower on the Upper Town walls.' },
         { id: 'walls', title: 'Part of the walls', body: 'From the gate you can follow the open ramparts west toward the acropolis and east along the wall line. The walking stretch is the most scenic part of the Upper Town and is open to all at no charge.' },
         { id: 'visit', title: 'Visiting', body: 'There is no ticket for the open ramparts; you simply arrive on foot through Ano Poli. Combine the gate, the tower viewpoint and the walls walk in one short loop.' },
         { id: 'photos', title: 'For photos', body: 'The gate and the tower together frame one of the classic Upper Town compositions, with the city and the Thermaic Gulf behind. See the photography and viewpoints pages for angles.' },
       ],
       faq: [
-        { q: 'Where is the Anna Palaiologina Gate?', a: 'At the southern end of the Upper Town walls, right next to Trigonion Tower.' },
+        { q: 'Where is the Anna Palaiologina Gate?', a: 'On the Upper Town walls, right next to Trigonion Tower.' },
         { q: 'Do I need a ticket?', a: 'No — the open ramparts and the gate area are freely accessible on foot.' },
         { q: 'Who was Anna Palaiologina?', a: 'A Byzantine empress after whom the late-Byzantine gate is named.' },
         { q: 'How do I include it?', a: 'Start your walls walk here and loop the tower viewpoint and ramparts together.' },
@@ -1321,18 +1455,64 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         'Η Πύλη Άννας Παλαιολογίνας είναι η χαρακτηριστική πύλη των τειχών της Άνω Πόλης ακριβώς δίπλα στον Πύργο Τριγωνίου. Είναι το φυσικό σημείο αναφοράς όταν φτάνετε και καλό μέρος για να ξεκινήσετε τον περίπατο στα τείχη.',
       updated: 'Οκτώβριος 2026',
       sections: [
-        { id: 'what', title: 'Τι είναι', body: 'Η πύλη ανήκει στην υστεροβυζαντινή οχύρωση της Θεσσαλονίκης και πήρε το όνομά της από την Άννα Παλαιολογίνα, βυζαντινή αυτοκράτειρα. Βρίσκεται στο νότιο άκρο των τειχών της Άνω Πόλης, δίπλα στον Πύργο Τριγωνίου.' },
+        { id: 'what', title: 'Τι είναι', body: 'Η πύλη ανήκει στην υστεροβυζαντινή οχύρωση της Θεσσαλονίκης και πήρε το όνομά της από την Άννα Παλαιολογίνα, βυζαντινή αυτοκράτειρα. Βρίσκεται στα τείχη της Άνω Πόλης, δίπλα στον Πύργο Τριγωνίου.' },
         { id: 'walls', title: 'Μέρος των τειχών', body: 'Από την πύλη μπορείτε να ακολουθήσετε τα ανοιχτά τείχη δυτικά προς την ακρόπολη και ανατολικά κατά μήκος της γραμμής του τείχους. Το τμήμα περιπάτου είναι το πιο γραφικό της Άνω Πόλης και είναι ανοιχτό σε όλους χωρίς χρέωση.' },
         { id: 'visit', title: 'Επίσκεψη', body: 'Δεν υπάρχει εισιτήριο για τα ανοιχτά τείχη· απλώς φτάνετε με τα πόδια μέσα από την Άνω Πόλη. Συνδυάστε την πύλη, τη θέα του πύργου και τον περίπατο στα τείχη σε έναν σύντομο βρόχο.' },
         { id: 'photos', title: 'Για φωτογραφίες', body: 'Η πύλη και ο πύργος μαζί πλαισιώνουν μία από τις κλασικές συνθέσεις της Άνω Πόλης, με την πόλη και τον Θερμαϊκό από πίσω. Δείτε τις σελίδες φωτογραφίας και σημεία θέας για γωνίες.' },
       ],
       faq: [
-        { q: 'Πού βρίσκεται η Πύλη Άννας Παλαιολογίνας;', a: 'Στο νότιο άκρο των τειχών της Άνω Πόλης, δίπλα ακριβώς στον Πύργο Τριγωνίου.' },
+        { q: 'Πού βρίσκεται η Πύλη Άννας Παλαιολογίνας;', a: 'Στα τείχη της Άνω Πόλης, δίπλα στον Πύργο Τριγωνίου.' },
         { q: 'Χρειάζομαι εισιτήριο;', a: 'Όχι — τα ανοιχτά τείχη και η περιοχή της πύλης είναι ελεύθερα προσβάσιμα με τα πόδια.' },
         { q: 'Ποια ήταν η Άννα Παλαιολογίνα;', a: 'Βυζαντινή αυτοκράτειρα, από την οποία πήρε το όνομά της η υστεροβυζαντινή πύλη.' },
         { q: 'Πώς να την εντάξω;', a: 'Ξεκινήστε τον περίπατο στα τείχη από εδώ και κάντε βρόχο με τη θέα του πύργου και τα τείχη.' },
       ],
       related: ['nearby/thessaloniki-walls', 'nearby', 'experiences/photography'],
+    },
+    zh: {
+      "title": "安娜·帕莱奥洛吉娜城门",
+      "description": "城门就在三角塔附近，是辨认上城区城墙走向和开始散步的地标。",
+      "intro": "城门就在三角塔附近，是辨认上城区城墙走向和开始散步的地标。",
+      "updated": "",
+      "sections": [
+        {
+          "id": "what",
+          "title": "城门由来",
+          "body": "这处晚期拜占庭城门以皇后安娜·帕莱奥洛吉娜命名，紧邻三角塔。"
+        },
+        {
+          "id": "walls",
+          "title": "沿城墙走",
+          "body": "从门旁的公共道路向七塔堡垒方向走，可以连续看城墙和塔楼。"
+        },
+        {
+          "id": "visit",
+          "title": "一段短环线",
+          "body": "城门外观和附近公共步道可免费游览，把城门、三角塔观景区和城墙放在一段短线内。"
+        },
+        {
+          "id": "photos",
+          "title": "城门和城塔同框",
+          "body": "从门外退到步道边，可同时拍到城门、塔身与城市背景。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "城门在哪里？",
+          "a": "在上城区城墙三角塔一带。"
+        },
+        {
+          "q": "需要买票吗？",
+          "a": "城门附近的公共步道和外部观景区免费。"
+        },
+        {
+          "q": "安娜·帕莱奥洛吉娜是谁？",
+          "a": "城门以这位拜占庭皇后命名。"
+        },
+        {
+          "q": "怎样串进城墙路线？",
+          "a": "从此处沿公共道路走城墙，再绕回三角塔观景区。"
+        }
+      ]
     },
   },
 
@@ -1380,6 +1560,52 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       ],
       related: ['nearby/anna-paleologina-gate', 'nearby/heptapyrgion', 'experiences/sunset'],
     },
+    zh: {
+      "title": "塞萨洛尼基拜占庭城墙步行指南",
+      "description": "拜占庭城墙勾勒出上城区的边界。三角塔附近可从公共步道沿城墙步行，并俯瞰塞尔迈湾。",
+      "intro": "拜占庭城墙勾勒出上城区的边界。三角塔附近可从公共步道沿城墙步行，并俯瞰塞尔迈湾。",
+      "updated": "",
+      "sections": [
+        {
+          "id": "route",
+          "title": "城墙步行段",
+          "body": "从安娜城门一带沿公共步道走向七塔堡垒，下面的巷道以坡道和台阶接上城墙段。"
+        },
+        {
+          "id": "views",
+          "title": "城区与海湾",
+          "body": "塔楼一段适合望下城屋顶与塞尔迈湾，天气清朗时可远望奥林匹斯山。"
+        },
+        {
+          "id": "history",
+          "title": "城防沿革",
+          "body": "拜占庭、奥斯曼和近代均有修筑，围合上城区的现存墙体保留了不同阶段的防御构造。"
+        },
+        {
+          "id": "practical",
+          "title": "走城墙时留意边缘",
+          "body": "穿抓地好的鞋，孩子在开敞边缘附近要跟紧成人。日间走公共步道更容易看清路面。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "沿城墙走要买票吗？",
+          "a": "三角塔和安娜城门旁的公共步道免费。"
+        },
+        {
+          "q": "天黑后照明怎样？",
+          "a": "一些路段照明有限，可在日落前确定下坡路线。"
+        },
+        {
+          "q": "城墙经历哪些时期？",
+          "a": "拜占庭、奥斯曼和近代均有修建。"
+        },
+        {
+          "q": "哪里能看日落？",
+          "a": "三角塔附近的公开观景区可以望向城区与海湾。"
+        }
+      ]
+    },
   },
 
 
@@ -1395,14 +1621,14 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       sections: [
         { id: 'what', title: 'What to see', body: 'The interior is covered with vivid 14th-century frescoes — scenes from the life of Christ, saints and vivid detail — considered among the finest of their period in the city.' },
         { id: 'history', title: 'History', body: 'The church dates to the early 14th century and was once part of a monastery. It is included in the UNESCO World Heritage listing of the Paleochristian and Byzantine monuments of Thessaloniki.' },
-        { id: 'visit', title: 'Visiting', body: 'It is a revered working church, so dress modestly and speak quietly. Opening days and hours can vary; verify locally and pair it with Hosios David and Vlatadon Monastery on a monuments walk.' },
+        { id: 'visit', title: 'Visiting', body: 'It is a revered working church, so dress modestly and speak quietly. Visit during public opening hours and pair it with Hosios David and Vlatadon Monastery on a monuments walk.' },
         { id: 'location', title: 'Location', body: 'It sits in the lanes of Ano Poli, a short walk from Trigonion Tower. See the Ano Poli and nearby pages for the wider route.' },
       ],
       faq: [
         { q: 'Why is Agios Nikolaos Orfanos famous?', a: 'For its exceptionally rich and vivid 14th-century frescoes, among the finest in Thessaloniki.' },
         { q: 'Is it a museum or a church?', a: 'A working church that is also a UNESCO monument; dress modestly and be quiet.' },
         { q: 'How far from the tower?', a: 'A short walk through the Ano Poli lanes.' },
-        { q: 'When can I visit?', a: 'Days and hours vary; verify locally before going.' },
+        { q: 'When can I visit?', a: 'Plan your visit during public opening hours and give worship priority.' },
       ],
       related: ['nearby/hosios-david', 'nearby/vlatadon-monastery', 'history'],
     },
@@ -1416,16 +1642,62 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       sections: [
         { id: 'what', title: 'Τι να δείτε', body: 'Ο εσωτερικός χώρος καλύπτεται από ζωηρές τοιχογραφίες του 14ου αιώνα — σκηνές από τη ζωή του Χριστού, αγίους και λεπτομέρειες — που θεωρούνται από τις καλύτερες της περιόδου τους στην πόλη.' },
         { id: 'history', title: 'Ιστορία', body: 'Η εκκλησία χρονολογείται στις αρχές του 14ου αιώνα και υπήρξε τμήμα μονής. Περιλαμβάνεται στον κατάλογο Παγκόσμιας Κληρονομιάς της UNESCO για τα Παλαιοχριστιανικά και Βυζαντινά μνημεία της Θεσσαλονίκης.' },
-        { id: 'visit', title: 'Επίσκεψη', body: 'Είναι σεβαστός ενεργός ναός, οπότε ντυθείτε με σεμνότητα και μιλήστε χαμηλόφωνα. Οι ημέρες και ώρες λειτουργίας μπορεί να διαφέρουν· επιβεβαιώστε τοπικά και συνδυάστε τον με τον Όσιο Δαβίδ και τη Μονή Βλατάδων σε μια βόλτα μνημείων.' },
+        { id: 'visit', title: 'Επίσκεψη', body: 'Είναι σεβαστός ενεργός ναός, οπότε ντυθείτε με σεμνότητα και μιλήστε χαμηλόφωνα. Πηγαίνετε κατά τις ώρες επίσκεψης και συνδυάστε τον με τον Όσιο Δαβίδ και τη Μονή Βλατάδων σε μια βόλτα μνημείων.' },
         { id: 'location', title: 'Τοποθεσία', body: 'Βρίσκεται στα δρομάκια της Άνω Πόλης, λίγα λεπτά με τα πόδια από τον Πύργο Τριγωνίου. Δείτε τις σελίδες Άνω Πόλη και κοντινά για την ευρύτερη διαδρομή.' },
       ],
       faq: [
         { q: 'Γιατί είναι γνωστός ο Άγιος Νικόλαος ο Ορφανός;', a: 'Για τις εξαιρετικά πλούσιες και ζωηρές τοιχογραφίες του 14ου αιώνα, από τις καλύτερες της Θεσσαλονίκης.' },
         { q: 'Είναι μουσείο ή εκκλησία;', a: 'Ενεργός ναός που είναι ταυτόχρονα μνημείο UNESCO· ντυθείτε σεμνά και μιλήστε χαμηλόφωνα.' },
         { q: 'Πόσο μακριά από τον πύργο;', a: 'Λίγα λεπτά με τα πόδια μέσα από τα δρομάκια της Άνω Πόλης.' },
-        { q: 'Πότε μπορώ να τον επισκεφθώ;', a: 'Οι ημέρες και ώρες διαφέρουν· επιβεβαιώστε τοπικά πριν πάτε.' },
+        { q: 'Πότε μπορώ να τον επισκεφθώ;', a: 'Πηγαίνετε κατά τις ώρες επίσκεψης και δώστε προτεραιότητα στη λατρεία.' },
       ],
       related: ['nearby/hosios-david', 'nearby/vlatadon-monastery', 'history'],
+    },
+    zh: {
+      "title": "圣尼古拉斯奥尔法诺斯教堂壁画",
+      "description": "圣尼古拉斯奥尔法诺斯教堂藏在上城区巷道里，从院子转入室内，最引人停留的是 14 世纪壁画。",
+      "intro": "圣尼古拉斯奥尔法诺斯教堂藏在上城区巷道里，从院子转入室内，最引人停留的是 14 世纪壁画。",
+      "updated": "",
+      "sections": [
+        {
+          "id": "what",
+          "title": "14 世纪壁画",
+          "body": "壁画绘有基督生平、圣徒和叙事场景，值得按墙面顺序看，而不是只停在入口。"
+        },
+        {
+          "id": "history",
+          "title": "原属修道院建筑群",
+          "body": "教堂建于 14 世纪初，曾属于一座修道院，现属塞萨洛尼基早期基督教与拜占庭世界遗产。"
+        },
+        {
+          "id": "visit",
+          "title": "按礼拜场所参观",
+          "body": "衣着得体、放轻声音。可与圣大卫教堂和弗拉塔东修道院一起走。"
+        },
+        {
+          "id": "location",
+          "title": "由上城区巷道到达",
+          "body": "从三角塔沿小巷前往，最后一段按本页的地点专属导航。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "教堂以什么出名？",
+          "a": "室内保存的一组丰富的 14 世纪壁画。"
+        },
+        {
+          "q": "这里是博物馆还是教堂？",
+          "a": "这里仍作教堂使用，同时是一处世界遗产。"
+        },
+        {
+          "q": "从三角塔如何到达？",
+          "a": "沿上城区巷道步行，按导航找院入口。"
+        },
+        {
+          "q": "什么时候适合看壁画？",
+          "a": "在教堂对访客开放的时段入内，礼拜时给信众留出通道。"
+        }
+      ]
     },
   },
 
@@ -1441,12 +1713,12 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       sections: [
         { id: 'what', title: 'What remains', body: 'The standing structure preserves the characteristic vaulted rooms and heating system of a Byzantine bath. It is small and best appreciated as a piece of everyday medieval urban life rather than a grand monument.' },
         { id: 'history', title: 'History', body: 'Dating to the Byzantine period and later reused, the bath reflects how the Upper Town’s residents lived. Its plain masonry makes it easy to miss among the lanes, which is part of its quiet charm.' },
-        { id: 'visit', title: 'Visiting', body: 'Opening days and hours can vary, and the interior may be periodically closed for conservation. Verify locally and treat it as a quick stop on a wider Ano Poli walk.' },
+        { id: 'visit', title: 'Visiting', body: 'The Ephorate of Antiquities arranges Wednesday visits. For an exterior stop, include it in a wider Ano Poli walk.' },
         { id: 'location', title: 'Location', body: 'It lies in the lanes of Ano Poli near the foot of the walls, a few minutes from the tower. See the Ano Poli page for the surrounding route.' },
       ],
       faq: [
         { q: 'What is the Byzantine Bath?', a: 'A rare surviving medieval public bath in the Upper Town, with vaulted rooms and a heating system.' },
-        { q: 'Can you go inside?', a: 'Opening days and hours vary and it may close for conservation; verify locally.' },
+        { q: 'Can you go inside?', a: 'Arrange a Wednesday visit with the Ephorate of Antiquities.' },
         { q: 'How far from the tower?', a: 'A few minutes on foot through the Ano Poli lanes near the walls.' },
         { q: 'Is it worth visiting?', a: 'As a short, atmospheric stop that shows medieval everyday life — yes, if you are already walking the area.' },
       ],
@@ -1462,16 +1734,62 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       sections: [
         { id: 'what', title: 'Τι σώζεται', body: 'Το όρθιο κτίσμα διατηρεί τα χαρακτηριστικά θολωτά δωμάτια και το σύστημα θέρμανσης ενός βυζαντινού λουτρού. Είναι μικρό και εκτιμάται καλύτερα ως κομμάτι της καθημερινής μεσαιωνικής αστικής ζωής παρά ως μεγαλειώδες μνημείο.' },
         { id: 'history', title: 'Ιστορία', body: 'Χρονολογούμενο στη βυζαντινή περίοδο και επαναχρησιμοποιημένο αργότερα, το λουτρό αντικατοπτρίζει πώς έζησαν οι κάτοικοι της Άνω Πόλης. Η λιτή του τοιχοποιία το κάνει εύκολο να περάσει απαρατήρητο ανάμεσα στα δρομάκια — που είναι μέρος της ήσυχης γοητείας του.' },
-        { id: 'visit', title: 'Επίσκεψη', body: 'Οι ημέρες και ώρες λειτουργίας μπορεί να διαφέρουν και ο εσωτερικός χώρος ενδέχεται να κλείνει περιοδικά για συντήρηση. Επιβεβαιώστε τοπικά και αντιμετωπίστε το ως σύντομη στάση σε μια ευρύτερη βόλτα στην Άνω Πόλη.' },
+        { id: 'visit', title: 'Επίσκεψη', body: 'Η Εφορεία Αρχαιοτήτων οργανώνει επισκέψεις την Τετάρτη κατόπιν συνεννόησης. Δείτε το εξωτερικό ως σύντομη στάση σε περίπατο της Άνω Πόλης.' },
         { id: 'location', title: 'Τοποθεσία', body: 'Βρίσκεται στα δρομάκια της Άνω Πόλης κοντά στη βάση των τειχών, λίγα λεπτά από τον πύργο. Δείτε τη σελίδα Άνω Πόλη για τη γύρω διαδρομή.' },
       ],
       faq: [
         { q: 'Τι είναι το Βυζαντινό Λουτρό;', a: 'Ένα σπάνιο σωζόμενο μεσαιωνικό δημόσιο λουτρό στην Άνω Πόλη, με θολωτά δωμάτια και σύστημα θέρμανσης.' },
-        { q: 'Μπαίνεις μέσα;', a: 'Οι ημέρες και ώρες διαφέρουν και μπορεί να κλείνει για συντήρηση· επιβεβαιώστε τοπικά.' },
+        { q: 'Μπαίνεις μέσα;', a: 'Κανονίστε επίσκεψη Τετάρτης με την Εφορεία Αρχαιοτήτων.' },
         { q: 'Πόσο μακριά από τον πύργο;', a: 'Λίγα λεπτά με τα πόδια μέσα από τα δρομάκια της Άνω Πόλης κοντά στα τείχη.' },
         { q: 'Αξίζει η επίσκεψη;', a: 'Ως σύντομη, ατμοσφαιρική στάση που δείχνει τη μεσαιωνική καθημερινότητα — ναι, αν ήδη περπατάτε την περιοχή.' },
       ],
       related: ['ano-poli', 'nearby/anna-paleologina-gate', 'history'],
+    },
+    zh: {
+      "title": "上城区拜占庭浴场",
+      "description": "拜占庭浴场藏在上城区民居之间。小小的建筑保存着能读出中世纪公共浴场动线的房间和拱顶。",
+      "intro": "拜占庭浴场藏在上城区民居之间。小小的建筑保存着能读出中世纪公共浴场动线的房间和拱顶。",
+      "updated": "",
+      "sections": [
+        {
+          "id": "what",
+          "title": "拱顶房间与供暖",
+          "body": "浴场保留了拱顶房间与供暖构造，能从房间顺序理解当时洗浴的流程。"
+        },
+        {
+          "id": "history",
+          "title": "上城区日常生活遗迹",
+          "body": "浴场始于拜占庭时期，后来继续使用。朴素的砌体与周围巷道和民居相接。"
+        },
+        {
+          "id": "visit",
+          "title": "周三预约",
+          "body": "周三可联系塞萨洛尼基市文物局预约入内。外部可在上城区散步时顺路看。"
+        },
+        {
+          "id": "location",
+          "title": "从墙脚附近的巷道进入",
+          "body": "沿上城区小巷走到浴场外，房子尺度较小，认准本页地图上的希腊文名称。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "这里保存了什么？",
+          "a": "拱顶房间和供暖构造，是少见的中世纪公共浴场遗存。"
+        },
+        {
+          "q": "想入内怎么办？",
+          "a": "联系市文物局预约周三参观。"
+        },
+        {
+          "q": "从三角塔怎样去？",
+          "a": "沿城墙脚附近的上城区巷道步行。"
+        },
+        {
+          "q": "只看外面值得吗？",
+          "a": "可以作为一站短停，观察浴场如何嵌在民居之间。"
+        }
+      ]
     },
   },
 
@@ -2186,7 +2504,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       faq: [
         { q: 'Which UNESCO monuments are in Ano Poli?', a: 'Hosios David, Agios Nikolaos Orfanos and Vlatadon Monastery, plus the Walls.' },
         { q: 'Can I walk them all?', a: 'Yes — they are a short walk apart through the Upper Town lanes.' },
-        { q: 'Are they open?', a: 'Days and hours vary; verify locally before going.' },
+        { q: 'Are they open?', a: 'Plan your visit during public opening hours and give worship priority.' },
         { q: 'Is the tower part of UNESCO?', a: 'The Walls are; the tower is part of that fortification system rather than a separately listed monument.' },
       ],
       related: ['history', 'nearby/vlatadon-monastery', 'nearby/hosios-david'],
@@ -2207,7 +2525,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       faq: [
         { q: 'Ποια μνημεία UNESCO είναι στην Άνω Πόλη;', a: 'Ο Όσιος Δαβίδ, ο Άγιος Νικόλαος ο Ορφανός και η Μονή Βλατάδων, συν τα Τείχη.' },
         { q: 'Μπορώ να τα περπατήσω όλα;', a: 'Ναι — απέχουν λίγα λεπτά μεταξύ τους μέσα από τα δρομάκια της Άνω Πόλης.' },
-        { q: 'Είναι ανοιχτά;', a: 'Οι ημέρες και ώρες διαφέρουν· επιβεβαιώστε τοπικά πριν πάτε.' },
+        { q: 'Είναι ανοιχτά;', a: 'Πηγαίνετε κατά τις ώρες επίσκεψης και δώστε προτεραιότητα στη λατρεία.' },
         { q: 'Ο πύργος ανήκει στην UNESCO;', a: 'Τα Τείχη ανήκουν· ο πύργος είναι μέρος εκείνου του οχυρωματικού συστήματος παρά ξεχωριστό μνημείο.' },
       ],
       related: ['history', 'nearby/vlatadon-monastery', 'nearby/hosios-david'],
@@ -2307,6 +2625,11 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
   },
 
 };
+
+addNearbyTopics(CONTENT);
+for (const slug of nearbySlugs) {
+  if (!TOPIC_SLUGS.includes(slug)) TOPIC_SLUGS.push(slug);
+}
 
 export function getTopic(slug: string, locale: TopicLocale): TopicContent | undefined {
   return CONTENT[slug]?.[locale];

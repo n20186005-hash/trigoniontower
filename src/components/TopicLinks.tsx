@@ -1,3 +1,4 @@
+import { nearbyLabels } from '@/lib/nearby';
 import { CONTENT, type TopicContent, type TopicLocale } from '@/lib/topics';
 
 const HEADINGS: Record<TopicLocale, string> = {
@@ -9,9 +10,11 @@ const HEADINGS: Record<TopicLocale, string> = {
 export default function TopicLinks({
   locale,
   slugs,
+  nearby = false,
 }: {
   locale: TopicLocale;
   slugs: string[];
+  nearby?: boolean;
 }) {
   const items = slugs
     .map((slug) => ({ slug, content: CONTENT[slug]?.[locale] as TopicContent | undefined }))
@@ -19,15 +22,17 @@ export default function TopicLinks({
 
   if (items.length === 0) return null;
 
+  const headingId = nearby ? 'nearby-attractions-heading' : 'topic-links-heading';
+
   return (
-    <section className="section-padding" aria-labelledby="topic-links-heading">
+    <section className="section-padding" aria-labelledby={headingId}>
       <div className="max-w-5xl mx-auto">
         <h2
-          id="topic-links-heading"
+          id={headingId}
           className="font-display text-2xl sm:text-3xl font-semibold mb-6"
           style={{ color: 'var(--text-primary)' }}
         >
-          {HEADINGS[locale]}
+          {nearby ? nearbyLabels[locale].nearby : HEADINGS[locale]}
         </h2>
         <div className="w-12 h-0.5 mb-8" style={{ background: 'var(--accent)' }} />
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">

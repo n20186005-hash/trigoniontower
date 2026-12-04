@@ -1,0 +1,1562 @@
+{
+  "heptapyrgion": {
+    "name": {
+      "en": "Heptapyrgion Fortress",
+      "el": "Επταπύργιο",
+      "zh": "七塔堡垒"
+    },
+    "area": "upper",
+    "kind": "site",
+    "address": "Επταπυργίου 40",
+    "tip": {
+      "en": "Walk from the outer ramparts into the courtyard and look for prison-era additions against the older masonry.",
+      "el": "Από τις επάλξεις περάστε στην αυλή και αναζητήστε τις προσθήκες της φυλακής δίπλα στην παλαιότερη τοιχοποιία.",
+      "zh": "从外围城垛走进院子，看看监狱时期增建的部分如何接在旧城墙上。"
+    },
+    "image": {
+      "src": "/gallery/nearby/heptapyrgion.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:THES-Heptapyrgion_entrance.jpg"
+    },
+    "history": {
+      "en": "The hilltop stronghold combines Byzantine defenses, Ottoman rebuilding and the layout of a prison that closed in 1989.",
+      "el": "Το οχυρό συνδυάζει βυζαντινή οχύρωση, οθωμανικές επεμβάσεις και τη διάταξη της φυλακής που έκλεισε το 1989.",
+      "zh": "山顶堡垒叠加了拜占庭防御工事、奥斯曼时期的改建和1989年关闭的监狱格局。"
+    },
+    "photo": {
+      "en": "From the uphill approach, frame the gateway between the stone walls before entering the courtyard.",
+      "el": "Από την ανηφορική πρόσβαση καδράρετε την πύλη ανάμεσα στα τείχη, πριν μπείτε στην αυλή.",
+      "zh": "在上坡的入口外，把墙体与正门一起拍下，再进院看监狱部分。"
+    },
+    "visit": {
+      "en": "Start at the fortified gate before going into the prison wing. Do the uphill stretch in the morning and keep time for the return along the wall.",
+      "el": "Αρχίστε από την οχυρωμένη πύλη πριν μπείτε στην πτέρυγα της φυλακής. Κάντε την ανηφόρα το πρωί και κρατήστε χρόνο για την επιστροφή δίπλα στο τείχος.",
+      "zh": "上午上坡到堡垒，先从正门辨认外墙与门洞，再去看监狱翼楼。回程留点时间沿城墙慢走。"
+    },
+    "detail": {
+      "en": "Compare the large external defensive masonry with the narrow openings of the prison buildings. The change in scale shows how the fortress was reused.",
+      "el": "Συγκρίνετε την ογκώδη εξωτερική οχύρωση με τα στενά ανοίγματα των κτιρίων της φυλακής. Η κλίμακα δείχνει την αλλαγή χρήσης.",
+      "zh": "对照外侧厚重的防御墙体和监狱楼狭小的开口，空间尺度的变化正是堡垒后来改作监狱的线索。"
+    }
+  },
+  "vlatadon-monastery": {
+    "name": {
+      "en": "Vlatadon Monastery",
+      "el": "Μονή Βλατάδων",
+      "zh": "弗拉塔东修道院"
+    },
+    "area": "upper",
+    "kind": "church",
+    "address": "Επταπυργίου 64",
+    "tip": {
+      "en": "Pause in the courtyard for a view over the roofs, then visit the katholikon when it is open for visitors.",
+      "el": "Σταθείτε στην αυλή για τη θέα πάνω από τις στέγες και μπείτε στο καθολικό κατά τις ώρες επίσκεψης.",
+      "zh": "先在院里看一眼顺坡铺开的屋顶，再按访客时段进入主教堂。"
+    },
+    "image": {
+      "src": "/gallery/nearby/vlatadon-monastery.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Monastery_of_the_Vlatades_09.jpg"
+    },
+    "history": {
+      "en": "This late Byzantine monastery retains its katholikon, the main church around which the religious complex developed.",
+      "el": "Η υστεροβυζαντινή μονή διατηρεί το καθολικό, τον κεντρικό ναό γύρω από τον οποίο οργανώθηκε το συγκρότημα.",
+      "zh": "这座晚期拜占庭修道院保留着作为建筑群中心的主教堂。"
+    },
+    "photo": {
+      "en": "From the courtyard edge, compose the tiled roofs with the city below. Leave the church doorway clear.",
+      "el": "Από την άκρη της αυλής καδράρετε τις κεραμοσκεπές με την πόλη στο βάθος, αφήνοντας ελεύθερη την είσοδο.",
+      "zh": "在院子边缘把瓦屋顶和下方城区拍进同一画面，给教堂出入口留出通道。"
+    },
+    "visit": {
+      "en": "Give yourself two stops here, first at the overlook and then at the main church. Keep the courtyard portion of the visit flexible around worship.",
+      "el": "Χωρίστε τη στάση στα δύο, πρώτα στο σημείο θέας και έπειτα στο καθολικό. Προσαρμόστε την επίσκεψη στην αυλή στις ακολουθίες.",
+      "zh": "把修道院分两站慢看，先在院边看屋顶与港湾，再进主教堂。碰上礼拜，就把时间留给院景与外墙。"
+    },
+    "detail": {
+      "en": "Look at how the church and the places for daily life are gathered around the courtyard, then compare that sheltered space with the open view over the city.",
+      "el": "Δείτε πώς ο ναός και οι χώροι της καθημερινής ζωής συγκεντρώνονται γύρω από την αυλή, πριν συγκρίνετε τον περίκλειστο χώρο με τη θέα της πόλης.",
+      "zh": "看主教堂和日常活动空间如何围绕庭院布置，再对比院内的围合感与向城区敞开的视野。"
+    }
+  },
+  "hosios-david": {
+    "name": {
+      "en": "Church of Hosios David",
+      "el": "Όσιος Δαβίδ – Μονή Λατόμου",
+      "zh": "圣大卫教堂"
+    },
+    "area": "upper",
+    "kind": "church",
+    "address": "Τιμοθέου",
+    "tip": {
+      "en": "Head to the apse when the church is open. The mosaic shows Christ above four rivers, framed by figures from a prophetic vision.",
+      "el": "Όταν ο ναός είναι ανοιχτός, πλησιάστε την αψίδα. Στο ψηφιδωτό ο Χριστός εμφανίζεται πάνω από τέσσερις ποταμούς, ανάμεσα σε μορφές προφητικού οράματος.",
+      "zh": "开门时径直去看后殿镶嵌画，画面中的基督位于四条河流上方，两侧是先知异象中的人物。"
+    },
+    "image": {
+      "src": "/gallery/nearby/hosios-david.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Latomou_Monastery_View.jpg"
+    },
+    "history": {
+      "en": "The small surviving church of the Latomou Monastery preserves an early Christian apse mosaic from the era when Thessaloniki was an important ecclesiastical centre.",
+      "el": "Ο σωζόμενος μικρός ναός της Μονής Λατόμου διατηρεί παλαιοχριστιανικό ψηφιδωτό στην αψίδα, από την εποχή που η πόλη ήταν σημαντικό εκκλησιαστικό κέντρο.",
+      "zh": "拉托穆修道院留存的小教堂保存着早期基督教后殿镶嵌画，见证了塞萨洛尼基作为教会中心的时期。"
+    },
+    "photo": {
+      "en": "Back up within the forecourt for a frame of the low roof and entrance together.",
+      "el": "Κάντε λίγα βήματα πίσω στην αυλή για να χωρέσουν η χαμηλή στέγη και η είσοδος στο ίδιο κάδρο.",
+      "zh": "在小院内向后退几步，把低屋顶和门廊装入同一画面。"
+    },
+    "visit": {
+      "en": "Save the apse for last. Pause at the entrance so your eyes adjust and then look for the mosaic’s figures against the darker interior.",
+      "el": "Κρατήστε την αψίδα για το τέλος. Σταθείτε στην είσοδο ώσπου να συνηθίσουν τα μάτια και μετά αναζητήστε τις μορφές του ψηφιδωτού.",
+      "zh": "把后殿留到最后。进门先站一会儿适应光线，再在较暗的室内辨认镶嵌画里的人物。"
+    },
+    "detail": {
+      "en": "The apse mosaic uses the curve of the wall as part of the composition. Watch how the figures follow the half-dome instead of a flat picture plane.",
+      "el": "Το ψηφιδωτό αξιοποιεί την καμπύλη της αψίδας. Οι μορφές ακολουθούν το ημιθόλιο σαν μέρος της αρχιτεκτονικής.",
+      "zh": "后殿镶嵌画借用了墙体曲面。观察人物怎样顺着半穹顶排开，画面和建筑在这里是连在一起的。"
+    }
+  },
+  "anna-paleologina-gate": {
+    "name": {
+      "en": "Gate of Anna Palaiologina",
+      "el": "Πύλη Άννας Παλαιολογίνας",
+      "zh": "安娜·帕莱奥洛吉娜城门"
+    },
+    "area": "upper",
+    "kind": "outside",
+    "address": "Επταπυργίου",
+    "tip": {
+      "en": "Stand back on the approach to see how the arched passage cuts through the northern wall, then read the masonry around the opening.",
+      "el": "Σταθείτε στο πλάτωμα για να δείτε πώς η τοξωτή δίοδος διαπερνά το βόρειο τείχος και παρατηρήστε την τοιχοποιία γύρω από το άνοιγμα.",
+      "zh": "在城门前稍退几步，看拱形通道如何穿过北城墙，再走近辨认门洞周边的不同砌法。"
+    },
+    "image": {
+      "src": "/gallery/nearby/anna-paleologina-gate.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Gate_of_Anna_Palaiologina_eastern_arch.jpg"
+    },
+    "history": {
+      "en": "The gate takes its name from Anna Palaiologina, the Byzantine empress associated with the fortification of this section of the Upper Town.",
+      "el": "Η πύλη φέρει το όνομα της βυζαντινής αυτοκράτειρας Άννας Παλαιολογίνας, που συνδέεται με την οχύρωση αυτού του τμήματος της Άνω Πόλης.",
+      "zh": "城门以拜占庭皇后安娜·帕莱奥洛吉娜命名，她与上城区这段城防的修筑有关。"
+    },
+    "photo": {
+      "en": "Shoot toward the inner face of the arch from the side of the passage, clear of anyone walking through.",
+      "el": "Φωτογραφίστε την εσωτερική όψη του τόξου από το πλάι, αφήνοντας ελεύθερη τη δίοδο.",
+      "zh": "从门洞侧面拍内侧石拱，避开正中供行人通过的路线。"
+    },
+    "visit": {
+      "en": "Read the gate from both sides. On the inside, turn around to see how its narrow passage interrupts the line of the wall.",
+      "el": "Δείτε την πύλη και από τις δύο πλευρές. Από μέσα γυρίστε για να δείτε πώς η στενή δίοδος διακόπτει τη γραμμή του τείχους.",
+      "zh": "门洞值得从两侧各看一次。走到城内回头，就能看清狭窄通道怎样切进整段城墙。"
+    },
+    "detail": {
+      "en": "At the threshold, follow the arch stones outward until they meet the straight courses of the wall, then notice how the passage aligns with the street.",
+      "el": "Στο κατώφλι ακολουθήστε τις πέτρες του τόξου ως τις οριζόντιες σειρές του τείχους και δείτε πώς η δίοδος συνεχίζει τον δρόμο.",
+      "zh": "站到门槛边，沿拱石看到它与城墙平砌石层相接的位置，再观察门洞如何顺接街道。"
+    }
+  },
+  "thessaloniki-walls": {
+    "name": {
+      "en": "Byzantine Walls of Thessaloniki",
+      "el": "Βυζαντινά Τείχη Θεσσαλονίκης",
+      "zh": "塞萨洛尼基拜占庭城墙"
+    },
+    "area": "upper",
+    "kind": "outside",
+    "address": "Επταπυργίου",
+    "tip": {
+      "en": "Follow the public streets between the eastern towers to see rounded and angular stretches of fortification from ground level.",
+      "el": "Ακολουθήστε τους δημόσιους δρόμους ανάμεσα στους ανατολικούς πύργους για να δείτε καμπύλα και γωνιώδη τμήματα του τείχους από το έδαφος.",
+      "zh": "沿东侧城塔之间的公共道路走，从地面观察墙体的弧形段与转角。"
+    },
+    "image": {
+      "src": "/gallery/nearby/thessaloniki-walls.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Saloniki_City_Walls_2.jpg"
+    },
+    "history": {
+      "en": "Successive rebuilding left Roman and Byzantine masonry and later defensive additions in the surviving circuit of walls.",
+      "el": "Οι διαδοχικές οικοδομικές φάσεις άφησαν ρωμαϊκή και βυζαντινή τοιχοποιία και μεταγενέστερες προσθήκες στον σωζόμενο περίβολο.",
+      "zh": "现存城墙经历过多次修筑，可以看到罗马、拜占庭砌体和后期增筑的防御构造。"
+    },
+    "photo": {
+      "en": "Find a bend in the public path where the wall recedes diagonally. Include one tower for scale.",
+      "el": "Στη στροφή του δημόσιου μονοπατιού καδράρετε διαγώνια το τείχος με έναν πύργο για κλίμακα.",
+      "zh": "在公共步道的转弯处取景，让墙体沿斜线向远处延伸，并纳入一座城塔作为尺度参照。"
+    },
+    "visit": {
+      "en": "Pick one stretch beside the public path instead of attempting the entire surviving circuit. Look closely where masonry changes between sections.",
+      "el": "Διαλέξτε ένα τμήμα δίπλα στο δημόσιο μονοπάτι. Προσέξτε τα σημεία όπου αλλάζει η τοιχοποιία.",
+      "zh": "选公共步道旁的一段细看即可。经过墙体接缝时停一下，比较石块大小和排列的变化。"
+    },
+    "detail": {
+      "en": "A projecting tower changes what can be seen along the wall. View the angle from the public side to understand that defensive advantage.",
+      "el": "Ένας προεξέχων πύργος αλλάζει το οπτικό πεδίο κατά μήκος του τείχους. Δείτε τη γωνία από τη δημόσια πλευρά για να καταλάβετε το αμυντικό πλεονέκτημα.",
+      "zh": "一座向外突出的城塔改变了沿墙的视线。从公共步道看突出部分与墙身形成的角度，就明白这种防御布置的用处。"
+    }
+  },
+  "agios-nikolaos-orphanos": {
+    "name": {
+      "en": "Church of Agios Nikolaos Orphanos",
+      "el": "Άγιος Νικόλαος Ορφανός",
+      "zh": "圣尼古拉斯奥尔法诺斯教堂"
+    },
+    "area": "upper",
+    "kind": "church",
+    "address": "Ηροδότου",
+    "tip": {
+      "en": "The courtyard softens the transition from the street. When the nave is open, give your eyes time to adjust before looking up at its fresco cycles.",
+      "el": "Η αυλή απομονώνει τον θόρυβο του δρόμου. Όταν ο ναός είναι ανοιχτός, αφήστε τα μάτια σας να συνηθίσουν στο φως πριν κοιτάξετε τους κύκλους τοιχογραφιών.",
+      "zh": "穿过小院，街上的声音就轻了。进殿后先让眼睛适应暗处，再抬头看成组的壁画。"
+    },
+    "image": {
+      "src": "/gallery/nearby/agios-nikolaos-orphanos.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Agios_Nikolaos_Orfanos_-_panoramio.jpg"
+    },
+    "history": {
+      "en": "The church survives from a Byzantine monastic complex, and its painted interior preserves a major early fourteenth-century fresco cycle.",
+      "el": "Ο ναός προέρχεται από βυζαντινό μοναστηριακό συγκρότημα και διατηρεί σημαντικό κύκλο τοιχογραφιών των αρχών του 14ου αιώνα.",
+      "zh": "教堂是拜占庭修道院建筑群的遗存，殿内保留着14世纪初成组的壁画。"
+    },
+    "photo": {
+      "en": "Use the courtyard path to frame the low roof and garden. Keep the flash off around the frescoes.",
+      "el": "Από το μονοπάτι της αυλής πλαισιώστε τη χαμηλή στέγη με τον κήπο. Κρατήστε κλειστό το φλας κοντά στις τοιχογραφίες.",
+      "zh": "在院内小径把低屋顶与花园一同取景，靠近壁画时关掉闪光灯。"
+    },
+    "visit": {
+      "en": "Leave time to look at the frescoes in sequence instead of stopping at the first panel. Visit quietly and give worshippers room.",
+      "el": "Δώστε χρόνο στη διαδοχή των τοιχογραφιών. Κινηθείτε ήσυχα και αφήστε χώρο στους πιστούς.",
+      "zh": "别只停在第一幅壁画前，留点时间按墙面顺序看完整组。参观时放轻脚步，给礼拜者让出空间。"
+    },
+    "detail": {
+      "en": "The small exterior keeps the height of the painted interior a surprise. Once inside, look for how successive scenes are arranged in horizontal bands.",
+      "el": "Η χαμηλή όψη κρύβει το ύψος του ζωγραφισμένου εσωτερικού. Μέσα δείτε πώς οι σκηνές διατάσσονται σε οριζόντιες ζώνες.",
+      "zh": "外面看起来不高，进去后视线会被成组壁画带向上方。留意不同场景怎样按水平画带排列。"
+    }
+  },
+  "byzantine-bath": {
+    "name": {
+      "en": "Byzantine Bath of Ano Poli",
+      "el": "Βυζαντινό Λουτρό Άνω Πόλης",
+      "zh": "上城区拜占庭浴场"
+    },
+    "area": "upper",
+    "kind": "site",
+    "address": "Θεοτοκοπούλου",
+    "tip": {
+      "en": "At the entrance, notice the bathhouse’s low profile among nearby homes. Inside, the sequence of rooms traces the progression from changing to bathing.",
+      "el": "Στην είσοδο παρατηρήστε το χαμηλό κτίριο ανάμεσα στις κατοικίες. Στο εσωτερικό η διαδοχή των χώρων ακολουθεί την πορεία από την αλλαγή ρούχων στο λουτρό.",
+      "zh": "到门口先看它嵌在民居之间的低矮轮廓。入内后沿房间顺序走，便能看出从更衣到沐浴的动线。"
+    },
+    "image": {
+      "src": "/gallery/nearby/byzantine-bath.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:%CE%92%CF%85%CE%B6%CE%B1%CE%BD%CF%84%CE%B9%CE%BD%CE%AC_%CE%BB%CE%BF%CF%85%CF%84%CF%81%CE%AC_%CE%86%CE%BD%CF%89_%CE%A0%CF%8C%CE%BB%CE%B7%CF%82_1799.jpg"
+    },
+    "history": {
+      "en": "The compact building preserves a rare example of a public Byzantine bath. Its rooms were arranged for changing, warming up and bathing.",
+      "el": "Το μικρό κτίριο διατηρεί ένα σπάνιο δημόσιο βυζαντινό λουτρό, με διαδοχικούς χώρους αλλαγής ρούχων, προθέρμανσης και λουσίματος.",
+      "zh": "这座紧凑的建筑是一处少见的拜占庭公共浴场遗存，房间按更衣、暖身和沐浴排列。"
+    },
+    "photo": {
+      "en": "Frame the entrance from the lane with neighbouring houses still in view, to show the building’s scale.",
+      "el": "Από το στενό καδράρετε την είσοδο μαζί με τα γειτονικά σπίτια για να φανεί η κλίμακα.",
+      "zh": "在巷道中把入口与邻房一起拍下，能看出浴场嵌在街区里的真实尺度。"
+    },
+    "visit": {
+      "en": "Follow the order of the rooms. Compare the room scale before and after the warm section and look up for the roof openings.",
+      "el": "Ακολουθήστε τη διαδοχή των χώρων. Συγκρίνετε το μέγεθος των δωματίων γύρω από το χλιαρό τμήμα και δείτε τα ανοίγματα της στέγης.",
+      "zh": "按浴场的房间顺序走，比较暖身区前后空间的大小，再抬头找屋顶采光孔。"
+    },
+    "detail": {
+      "en": "The small roof openings explain how light entered rooms with limited outside walls. The changing ceiling height helps you distinguish the bathing spaces.",
+      "el": "Τα μικρά ανοίγματα της στέγης φωτίζουν τους εσωτερικούς χώρους. Οι αλλαγές στο ύψος βοηθούν να διακρίνετε τα διαφορετικά δωμάτια.",
+      "zh": "屋顶小孔让外墙开窗有限的房间也能进光。看天花高度的变化，可以辨认不同的沐浴空间。"
+    }
+  },
+  "pasha-gardens": {
+    "name": {
+      "en": "Pasha Gardens",
+      "el": "Κήποι του Πασά",
+      "zh": "帕夏花园"
+    },
+    "area": "upper",
+    "kind": "outside",
+    "address": "ΟΧΙ",
+    "tip": {
+      "en": "Take the garden paths slowly to see how rough stone, openings and curves shape the small structures on the hillside.",
+      "el": "Περπατήστε αργά στα μονοπάτια και δείτε πώς η αδρή πέτρα, τα ανοίγματα και οι καμπύλες σχηματίζουν τις μικρές κατασκευές της πλαγιάς.",
+      "zh": "放慢脚步沿花园小径走，观察粗石、孔洞和曲线在坡地上组成的小型建筑。"
+    },
+    "image": {
+      "src": "/gallery/nearby/pasha-gardens.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Pasha%27s_Garden_2022_01.jpg"
+    },
+    "history": {
+      "en": "The early twentieth-century garden sits below the eastern walls. Its sculptural stonework makes the structures look closer to grottoes than garden pavilions.",
+      "el": "Ο κήπος των αρχών του 20ού αιώνα βρίσκεται κάτω από τα ανατολικά τείχη. Οι πέτρινες κατασκευές θυμίζουν σπήλαια μέσα στον κήπο.",
+      "zh": "这座20世纪初的花园坐落在东城墙下，凹凸的石构筑物像散落在坡上的洞龛。"
+    },
+    "photo": {
+      "en": "From the path beside a stone opening, use the rough edge as a foreground frame for the planted slope.",
+      "el": "Από το μονοπάτι πλάι σε ένα πέτρινο άνοιγμα χρησιμοποιήστε την αδρή ακμή ως πλαίσιο για τη φυτεμένη πλαγιά.",
+      "zh": "在石洞旁的步道上，把粗糙的洞口边缘当作前景，框住后方的植被坡面。"
+    },
+    "visit": {
+      "en": "This is a better short stop on the way downhill from the walls. Walk around a stone structure before moving on to see how its openings line up.",
+      "el": "Σταματήστε για λίγο κατεβαίνοντας από τα τείχη. Κάντε τον γύρο μιας πέτρινης κατασκευής για να δείτε τη διάταξη των ανοιγμάτων.",
+      "zh": "从城墙下坡顺路来最省力。选一座石构筑物绕一圈，看洞口从不同角度如何对齐。"
+    },
+    "detail": {
+      "en": "Look for gaps in the rough stonework where planted ground shows through. These small views make the structures feel part of the slope.",
+      "el": "Αναζητήστε ανοίγματα ανάμεσα στις αδρές πέτρες από όπου φαίνεται η φυτεμένη πλαγιά. Έτσι οι κατασκευές εντάσσονται στο τοπίο.",
+      "zh": "找找粗石之间露出植被的孔隙。几处小小的透景，让构筑物像是从坡地里长出来的。"
+    }
+  },
+  "agia-aikaterini": {
+    "name": {
+      "en": "Church of Saint Catherine",
+      "el": "Αγία Αικατερίνη",
+      "zh": "圣凯瑟琳教堂"
+    },
+    "area": "upper",
+    "kind": "church",
+    "address": "Τσαμαδού",
+    "tip": {
+      "en": "Circle the exterior first. The patterned brickwork and articulated apses are especially easy to read in side light.",
+      "el": "Κάντε πρώτα τον γύρο του ναού. Ο πλάγιος φωτισμός αναδεικνύει τα πλίνθινα σχέδια και τις κόγχες του ιερού.",
+      "zh": "先绕教堂走一圈，侧光下能更清楚地看见砖纹与逐层突出的后殿。"
+    },
+    "image": {
+      "src": "/gallery/nearby/agia-aikaterini.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Church_of_Saint_Catherine_from_the_southwest.jpg"
+    },
+    "history": {
+      "en": "This late Byzantine church is best read from the outside first. Its brick patterns articulate the walls around the clustered domes.",
+      "el": "Ο υστεροβυζαντινός ναός διαβάζεται πρώτα εξωτερικά. Τα πλίνθινα μοτίβα οργανώνουν τους τοίχους γύρω από τους τρούλους.",
+      "zh": "这座晚期拜占庭教堂适合先绕外墙看，砖饰顺着成组穹顶下的墙面展开。"
+    },
+    "photo": {
+      "en": "Walk around toward the sanctuary end and use side light to bring out the brick decoration.",
+      "el": "Περπατήστε προς την πλευρά του ιερού και αξιοποιήστε τον πλάγιο φωτισμό για τον πλίνθινο διάκοσμο.",
+      "zh": "绕到后殿一侧，用侧光拍出砖饰的凹凸。"
+    },
+    "visit": {
+      "en": "Do a slow outside circuit before approaching the entrance. Stop at the sanctuary end for the strongest contrast of brickwork and dome profiles.",
+      "el": "Κάντε αργά τον εξωτερικό γύρο πριν πλησιάσετε την είσοδο. Σταθείτε στο ιερό για τις αντιθέσεις της πλινθοδομής και των τρούλων.",
+      "zh": "进门前慢慢绕一圈。走到后殿一侧停下，这里最容易看出红砖纹样与几座穹顶的层次。"
+    },
+    "detail": {
+      "en": "Read the outer walls from bottom to top. The brick decoration becomes more intricate around the window arches and the roofline.",
+      "el": "Διαβάστε τις όψεις από κάτω προς τα πάνω. Η πλινθοδομή γίνεται πιο περίτεχνη γύρω από τα τόξα των παραθύρων και τη στέγη.",
+      "zh": "外墙由下往上看，窗拱和接近屋顶的位置砖饰更细密。"
+    }
+  },
+  "profitis-ilias": {
+    "name": {
+      "en": "Church of Prophet Elijah",
+      "el": "Προφήτης Ηλίας",
+      "zh": "先知以利亚教堂"
+    },
+    "area": "upper",
+    "kind": "church",
+    "address": "Ολυμπιάδος",
+    "tip": {
+      "en": "Watch for the clustered domes above Olympiados Street. From the street edge you can study the stepped silhouette before approaching the church.",
+      "el": "Αναζητήστε τους τρούλους πάνω από την Ολυμπιάδος. Από τον δρόμο φαίνεται καθαρά η κλιμακωτή σιλουέτα πριν πλησιάσετε τον ναό.",
+      "zh": "在奥林匹阿多斯街抬头找成组的穹顶，先看清高低错落的屋顶轮廓，再走到教堂门前。"
+    },
+    "image": {
+      "src": "/gallery/nearby/profitis-ilias.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Church_of_Prophet_Elias_01.jpg"
+    },
+    "history": {
+      "en": "The fourteenth-century church rises above Olympiados and is recognisable by the way its smaller domes gather around the central dome.",
+      "el": "Ο ναός του 14ου αιώνα υψώνεται πάνω από την Ολυμπιάδος, με τους μικρότερους τρούλους γύρω από τον κεντρικό.",
+      "zh": "这座14世纪教堂高出奥林匹阿多斯街，中央穹顶周围聚着一圈较小的穹顶。"
+    },
+    "photo": {
+      "en": "On the pavement below the church, tilt up just far enough to keep the base of the building under the domes.",
+      "el": "Από το πεζοδρόμιο χαμηλότερα καδράρετε τους τρούλους μαζί με τη βάση του ναού.",
+      "zh": "在教堂下方的人行道仰拍，保留建筑基座，让穹顶的层次更明显。"
+    },
+    "visit": {
+      "en": "Use the lower pavement for the overall profile and only then climb toward the church. The view from below shows how the domes step up.",
+      "el": "Δείτε πρώτα το περίγραμμα από το χαμηλό πεζοδρόμιο και μετά ανεβείτε στον ναό. Από κάτω φαίνονται καθαρά οι διαδοχικές στάθμες των τρούλων.",
+      "zh": "先在低处人行道看全貌，再上坡靠近教堂。从下方看，穹顶高低错落的关系最清楚。"
+    },
+    "detail": {
+      "en": "Use the smaller domes as reference points and look for the taller central one above them. The profile changes noticeably when you move uphill.",
+      "el": "Χρησιμοποιήστε τους μικρούς τρούλους ως σημεία αναφοράς και εντοπίστε τον κεντρικό ψηλότερα. Η σιλουέτα αλλάζει όσο ανεβαίνετε.",
+      "zh": "以小穹顶为参照向上找主穹顶，沿街上坡时能明显看到多层轮廓的变化。"
+    }
+  },
+  "holy-archangels": {
+    "name": {
+      "en": "Church of the Holy Archangels",
+      "el": "Ιερός Ναός Ταξιαρχών Άνω Πόλης",
+      "zh": "圣天使长教堂"
+    },
+    "area": "upper",
+    "kind": "church",
+    "address": "Θεοτοκοπούλου",
+    "tip": {
+      "en": "Look for the red brick and stone set into the exterior before stepping inside. The hillside setting helps explain why the building reads differently from each approach.",
+      "el": "Δείτε τα κόκκινα τούβλα και την πέτρα στην όψη πριν μπείτε. Η κλίση της γειτονιάς αλλάζει την εικόνα του ναού ανάλογα με την προσέγγιση.",
+      "zh": "进门前先看外墙上相间的红砖与石块。这里地面有坡度，从不同方向走来，建筑的高低关系很不一样。"
+    },
+    "image": {
+      "src": "/gallery/nearby/holy-archangels.webp",
+      "file": "https://www.thebyzantinelegacy.com/taxiarches-thessaloniki"
+    },
+    "history": {
+      "en": "The Byzantine Church of the Taxiarches stands on the Upper Town slope, with a lower crypt and a worship space above.",
+      "el": "Ο βυζαντινός ναός των Ταξιαρχών βρίσκεται στην πλαγιά της Άνω Πόλης, με κρύπτη χαμηλά και χώρο λατρείας ψηλότερα.",
+      "zh": "拜占庭时期的圣天使长教堂依坡而建，地下圣室在下，礼拜空间在上。"
+    },
+    "photo": {
+      "en": "In the forecourt, frame the stairs and the edge of the building together to show its two levels.",
+      "el": "Στον περίβολο καδράρετε μαζί τη σκάλα και την άκρη του κτιρίου ώστε να φανούν τα δύο επίπεδα.",
+      "zh": "在院中横拍，把台阶与建筑侧边同时纳入，交代上下两层的关系。"
+    },
+    "visit": {
+      "en": "Approach from the uphill side of the neighbourhood and take the forecourt slowly. Use the stairs and lower level to read how the church fits the slope.",
+      "el": "Πλησιάστε από την ανηφορική πλευρά και περιηγηθείτε ήρεμα στον περίβολο. Η σκάλα και το χαμηλό επίπεδο δείχνουν πώς προσαρμόζεται ο ναός στην πλαγιά.",
+      "zh": "从街区上坡一侧接近，进院后慢一点。对照台阶与底层，就能看出建筑怎样顺着坡地布置。"
+    },
+    "detail": {
+      "en": "The slope exposes how the lower crypt and upper church are stacked. Look for the change in wall height as you walk from one side to the other.",
+      "el": "Η πλαγιά αποκαλύπτει τη διάταξη της κρύπτης κάτω από τον ναό. Παρατηρήστε την αλλαγή ύψους της όψης καθώς περνάτε από τη μία πλευρά στην άλλη.",
+      "zh": "坡地让地下圣室与上层教堂的叠置关系显现出来，从一侧走到另一侧，比较外墙露出的高度。"
+    }
+  },
+  "alatza-imaret": {
+    "name": {
+      "en": "Alatza Imaret",
+      "el": "Αλατζά Ιμαρέτ",
+      "zh": "阿拉察伊马雷特"
+    },
+    "area": "upper",
+    "kind": "exhibit",
+    "address": "Κασσάνδρου 91–93",
+    "tip": {
+      "en": "Start at the entrance porch and count the low domes behind it. An exhibition visit gives a closer look at how the former Ottoman charitable complex was laid out.",
+      "el": "Ξεκινήστε από το προστώο και μετρήστε τους χαμηλούς τρούλους πίσω του. Με μια έκθεση θα δείτε από κοντά τη διάταξη του πρώην οθωμανικού κοινωφελούς συγκροτήματος.",
+      "zh": "从入口门廊开始，数一数后方排列的低穹顶。赶上开放展览，还能进屋看这座奥斯曼慈善建筑的空间布局。"
+    },
+    "image": {
+      "src": "/gallery/nearby/alatza-imaret.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Imaret%2C_Alatza.JPG"
+    },
+    "history": {
+      "en": "The Ottoman charitable complex has a broad entrance porch leading into a building made up of domed spaces. It now hosts cultural exhibitions.",
+      "el": "Το οθωμανικό κοινωφελές συγκρότημα έχει πλατύ προστώο και θολοσκεπείς χώρους. Σήμερα φιλοξενεί πολιτιστικές εκθέσεις.",
+      "zh": "这座奥斯曼慈善建筑从宽门廊进入数间穹顶厅室，如今用于文化展览。"
+    },
+    "photo": {
+      "en": "Rather than shoot straight on, step to the side of the porch so the row of domes stays visible behind it.",
+      "el": "Μετακινηθείτε στο πλάι του προστώου ώστε να φαίνεται πίσω του η σειρά των τρούλων.",
+      "zh": "站在门廊斜侧取景，让后方一排穹顶露出来。"
+    },
+    "visit": {
+      "en": "Allow time for both the exhibition and the building. Pause under the porch to compare its wide span with the smaller domed rooms behind it.",
+      "el": "Κρατήστε χρόνο για την έκθεση και το κτίριο. Σταθείτε στο προστώο και συγκρίνετε το πλάτος του με τους μικρότερους θολωτούς χώρους πίσω.",
+      "zh": "看展之外给建筑留点时间。站在门廊下，对照宽阔门廊与后方几个尺度更小的穹顶房间。"
+    },
+    "detail": {
+      "en": "Compare the wide porch, which addresses the street, with the separate interior rooms. The route helps explain how an Ottoman charitable complex could serve multiple functions.",
+      "el": "Συγκρίνετε το πλατύ προστώο προς τον δρόμο με τα χωριστά εσωτερικά δωμάτια. Η διάταξη δείχνει τις διαφορετικές χρήσεις του κοινωφελούς συγκροτήματος.",
+      "zh": "比较朝街展开的宽门廊与内部彼此分隔的厅室，这种布局能看出慈善建筑兼有多种用途。"
+    }
+  },
+  "ataturk-museum": {
+    "name": {
+      "en": "Atatürk Museum",
+      "el": "Μουσείο Ατατούρκ",
+      "zh": "阿塔图尔克博物馆"
+    },
+    "area": "center",
+    "kind": "museum",
+    "address": "Αποστόλου Παύλου 17",
+    "tip": {
+      "en": "Use the entrance on Apostolou Pavlou Street. The restored household rooms put the building’s connection to Mustafa Kemal Atatürk into the context of a late Ottoman neighbourhood.",
+      "el": "Χρησιμοποιήστε την είσοδο στην Αποστόλου Παύλου. Τα αποκατεστημένα δωμάτια συνδέουν τον Μουσταφά Κεμάλ Ατατούρκ με τη ζωή μιας ύστερης οθωμανικής γειτονιάς.",
+      "zh": "从阿波斯托卢·帕夫卢街进馆，沿复原的居室看穆斯塔法·凯末尔·阿塔图尔克与这片奥斯曼晚期街区的联系。"
+    },
+    "image": {
+      "src": "/gallery/nearby/ataturk-museum.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Turkishcon_Salonika.jpg"
+    },
+    "history": {
+      "en": "The house preserves the domestic setting of Mustafa Kemal Atatürk’s childhood in the late Ottoman city. The rooms are the focus of the visit.",
+      "el": "Η οικία διατηρεί το οικιακό περιβάλλον των παιδικών χρόνων του Μουσταφά Κεμάλ Ατατούρκ στην ύστερη οθωμανική πόλη. Εστιάστε στα δωμάτια.",
+      "zh": "这栋房子呈现了穆斯塔法·凯末尔·阿塔图尔克童年所处的奥斯曼晚期城市住宅环境，参观重点是各室陈设。"
+    },
+    "photo": {
+      "en": "From the public pavement, include the upper windows and the relationship of the house to the inclined street.",
+      "el": "Από το δημόσιο πεζοδρόμιο καδράρετε τα πάνω παράθυρα μαζί με την κλίση του δρόμου.",
+      "zh": "站在公共人行道上，把上层窗户与街道坡度一起收入照片。"
+    },
+    "visit": {
+      "en": "Leave the street façade until after the interior visit. Seeing the windows from the furnished rooms makes the exterior easier to read.",
+      "el": "Δείτε την όψη του δρόμου μετά την επίσκεψη. Τα παράθυρα των επιπλωμένων δωματίων βοηθούν να διαβάσετε την εξωτερική όψη.",
+      "zh": "先看有陈设的房间，再退到街上看立面。从屋里看过窗户的位置后，更容易理解这栋住宅的布局。"
+    },
+    "detail": {
+      "en": "The house is easiest to understand by following its domestic scale, from the rooms facing the street to the more sheltered interiors.",
+      "el": "Η οικιακή κλίμακα φαίνεται στη διαδρομή από τα δωμάτια του δρόμου προς τους πιο προστατευμένους εσωτερικούς χώρους.",
+      "zh": "从临街房间走到内侧较安静的房间，留意日常活动空间如何随着街道方向而变化。"
+    }
+  },
+  "rotunda": {
+    "name": {
+      "en": "Rotunda of Galerius",
+      "el": "Ροτόντα",
+      "zh": "加列里乌斯圆形大厅"
+    },
+    "area": "center",
+    "kind": "site",
+    "address": "Πλατεία Αγίου Γεωργίου",
+    "tip": {
+      "en": "Start outside with the broad circular wall, then look up from the centre of the interior to locate the surviving mosaic bands high above you.",
+      "el": "Δείτε πρώτα τον κυκλικό τοίχο από την πλατεία και ύστερα κοιτάξτε από το κέντρο του εσωτερικού τις σωζόμενες ζώνες ψηφιδωτών ψηλά στον θόλο.",
+      "zh": "先在广场看厚实的环形外墙，再走到大厅中央抬头，找穹顶上仍保存的几带镶嵌画。"
+    },
+    "image": {
+      "src": "/gallery/nearby/rotunda.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Saint_George_Rotunda_from_the_southwest.jpg"
+    },
+    "history": {
+      "en": "A late Roman building linked to Galerius became a Christian church and later a mosque. The mosaics and the minaret preserve evidence of those different uses.",
+      "el": "Το υστερορωμαϊκό κτίριο που συνδέεται με τον Γαλέριο έγινε χριστιανικός ναός και αργότερα τέμενος. Τα ψηφιδωτά και ο μιναρές θυμίζουν τις διαφορετικές χρήσεις.",
+      "zh": "与加列里乌斯有关的这座晚期罗马建筑后来先后用作教堂和清真寺，镶嵌画与宣礼塔留下了不同用途的痕迹。"
+    },
+    "photo": {
+      "en": "From the edge of the square, leave room for the minaret beside the round drum. Inside, aim upward from the centre.",
+      "el": "Από την άκρη της πλατείας αφήστε χώρο για τον μιναρέ δίπλα στον κυλινδρικό όγκο. Μέσα σηκώστε τον φακό από το κέντρο.",
+      "zh": "在广场边缘为圆形主体旁的宣礼塔留出画面，入内后再从大厅中央向上拍。"
+    },
+    "visit": {
+      "en": "Walk around the outside before going in so the minaret and the round drum make sense together. Indoors, spend a few minutes looking upward from the centre.",
+      "el": "Κάντε πρώτα τον γύρο για να δείτε μαζί τον μιναρέ και τον κυλινδρικό όγκο. Μέσα, αφιερώστε λίγα λεπτά κοιτάζοντας ψηλά από το κέντρο.",
+      "zh": "入内前先绕外侧看一圈，找宣礼塔和圆形主体的位置。进大厅后从中央抬头，给穹顶镶嵌画多留几分钟。"
+    },
+    "detail": {
+      "en": "Compare the solid Roman walls with the detailed mosaics above. The contrast is the clearest way to read the shift from the late Roman shell to the Christian interior.",
+      "el": "Συγκρίνετε τους συμπαγείς ρωμαϊκούς τοίχους με τα ψηφιδωτά ψηλά, για να διακρίνετε το υστερορωμαϊκό κέλυφος από το χριστιανικό εσωτερικό.",
+      "zh": "把厚实的罗马墙体与头顶细致的镶嵌画对照来看，最容易辨认晚期罗马建筑与教堂内部装饰的两层历史。"
+    }
+  },
+  "arch-of-galerius": {
+    "name": {
+      "en": "Arch of Galerius",
+      "el": "Αψίδα του Γαλερίου – Καμάρα",
+      "zh": "加列里乌斯凯旋门"
+    },
+    "area": "center",
+    "kind": "outside",
+    "address": "Εγνατία και Δημητρίου Γούναρη",
+    "tip": {
+      "en": "From the pedestrian side of Kamara, pick out soldiers, horses and carved borders on the surviving piers. Walk uphill along Gounari to see the Rotunda.",
+      "el": "Από την πλευρά των πεζών στην Καμάρα διακρίνονται στρατιώτες, άλογα και ανάγλυφα πλαίσια στους σωζόμενους πεσσούς. Συνεχίστε ανηφορικά προς τη Ροτόντα.",
+      "zh": "站在凯旋门旁的步行区，寻找石墩浮雕里的士兵、马匹和边框，再沿古纳里街上坡去圆形大厅。"
+    },
+    "image": {
+      "src": "/gallery/nearby/arch-of-galerius.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Arch_of_Galerius_(%22Kamara%22),_Thessaloniki,_Greece_(3332897943).jpg"
+    },
+    "history": {
+      "en": "Galerius’s triumphal arch commemorated his victory over Persia. The relief panels tell the story through ranks of figures rather than a single scene.",
+      "el": "Η θριαμβική αψίδα του Γαλερίου τιμούσε τη νίκη του κατά των Περσών. Τα ανάγλυφα αφηγούνται την ιστορία σε επάλληλες ζώνες μορφών.",
+      "zh": "凯旋门纪念加列里乌斯对波斯的胜利，石墩上层层排列的浮雕比单张全景更能读出内容。"
+    },
+    "photo": {
+      "en": "Stand in the pedestrian area and photograph one relief band in side light before taking a wider view of both piers.",
+      "el": "Μείνετε στον πεζόδρομο και φωτογραφίστε μία ζώνη ανάγλυφων με πλάγιο φως, έπειτα τους δύο πεσσούς μαζί.",
+      "zh": "在人行区域先借侧光拍一层浮雕，再后退拍两座石墩。"
+    },
+    "visit": {
+      "en": "Temporarily step back to orient yourself, then read one band of reliefs from end to end. Continue up Gounari toward the Rotunda.",
+      "el": "Κάντε λίγα βήματα πίσω και έπειτα παρακολουθήστε μία ζώνη αναγλύφων από άκρη σε άκρη. Συνεχίστε στη Γούναρη προς τη Ροτόντα.",
+      "zh": "先退到能看清双墩的位置，再挑一层浮雕从头看到尾。看完沿古纳里街上坡去圆形大厅。"
+    },
+    "detail": {
+      "en": "Look for different scales of figures in the reliefs. The carving uses size and placement to direct attention toward the imperial figures.",
+      "el": "Αναζητήστε μορφές διαφορετικού μεγέθους στα ανάγλυφα. Η κλίμακα και η θέση στρέφουν την προσοχή στις αυτοκρατορικές μορφές.",
+      "zh": "浮雕里的人物有大有小，观察雕刻怎样用大小与位置突出皇帝一方。"
+    }
+  },
+  "galerius-palace": {
+    "name": {
+      "en": "Palace of Galerius",
+      "el": "Ανάκτορο Γαλερίου",
+      "zh": "加列里乌斯宫殿遗址"
+    },
+    "area": "center",
+    "kind": "site",
+    "address": "Πλατεία Ναυαρίνου",
+    "tip": {
+      "en": "Start at Navarinou Square’s street-level edge to see how the excavated rooms fit between modern blocks. Inside the site, follow the marked paths to read the floor plans.",
+      "el": "Από το επίπεδο της πλατείας Ναυαρίνου φαίνονται τα ανασκαμμένα δωμάτια ανάμεσα στις πολυκατοικίες. Στον αρχαιολογικό χώρο ακολουθήστε τις σημασμένες διαδρομές για να διαβάσετε τις κατόψεις.",
+      "zh": "先站在纳瓦里努广场边缘俯看现代街区夹着的古代房间，再按遗址内标示路线辨认各处平面。"
+    },
+    "image": {
+      "src": "/gallery/nearby/galerius-palace.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Galerius_Palace_2.jpg"
+    },
+    "history": {
+      "en": "The excavations at Navarinou formed part of the imperial residence of Galerius. Changes in wall alignment help distinguish the rooms in the complex.",
+      "el": "Η ανασκαφή στη Ναυαρίνου ανήκε στην αυτοκρατορική κατοικία του Γαλερίου. Οι αλλαγές στην κατεύθυνση των τοίχων βοηθούν να ξεχωρίσουν τα δωμάτια.",
+      "zh": "纳瓦里努广场的考古遗址属于加列里乌斯皇宫，沿墙基转向看，可以辨认不同房间的界线。"
+    },
+    "photo": {
+      "en": "From the square’s perimeter, look diagonally across multiple walls so successive rooms read clearly in one frame.",
+      "el": "Από την περίμετρο της πλατείας φωτογραφίστε διαγώνια τους τοίχους για να ξεχωρίζουν τα διαδοχικά δωμάτια.",
+      "zh": "从广场边沿斜拍多道墙基，同一张照片能看清相邻房间。"
+    },
+    "visit": {
+      "en": "Survey the walls from Navarinou Square first to understand the room outlines. Then use the ticketed entrance to see the masonry at closer range.",
+      "el": "Δείτε πρώτα τις κατόψεις από την πλατεία Ναυαρίνου. Έπειτα μπείτε από την είσοδο του αρχαιολογικού χώρου για την τοιχοποιία από κοντά.",
+      "zh": "先在纳瓦里努广场边俯看墙基，认清房间轮廓，再从售票入口进入近看砌体。"
+    },
+    "detail": {
+      "en": "Trace the stone lines along the excavated floor. They mark transitions between rooms more clearly than standing above just one wall.",
+      "el": "Ακολουθήστε τις πέτρινες γραμμές στο δάπεδο της ανασκαφής. Ξεχωρίζουν τα περάσματα ανάμεσα στα δωμάτια καλύτερα από έναν μεμονωμένο τοίχο.",
+      "zh": "沿发掘地面上的石线看，房间之间的过渡比单看一堵墙更清楚。"
+    }
+  },
+  "roman-forum": {
+    "name": {
+      "en": "Roman Forum",
+      "el": "Ρωμαϊκή Αγορά Θεσσαλονίκης",
+      "zh": "塞萨洛尼基罗马广场"
+    },
+    "area": "center",
+    "kind": "site",
+    "address": "Ολύμπου και Αγνώστου Στρατιώτου",
+    "tip": {
+      "en": "Walk the perimeter above the excavations to pick out the open forum and the curve of the odeon before going down to the archaeological level.",
+      "el": "Περπατήστε περιμετρικά πάνω από την ανασκαφή για να ξεχωρίσετε την ανοιχτή αγορά και την καμπύλη του ωδείου πριν κατεβείτε στον αρχαιολογικό χώρο.",
+      "zh": "沿遗址上方的街道找出广场空地和小剧场弧形轮廓，再下到考古区看细节。"
+    },
+    "image": {
+      "src": "/gallery/nearby/roman-forum.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:The_Roman_forum.jpg"
+    },
+    "history": {
+      "en": "The Roman Forum was a civic centre. The open square and the curve of the odeon are the easiest elements to identify from the modern street above.",
+      "el": "Η Ρωμαϊκή Αγορά ήταν κέντρο του δημόσιου βίου. Από τον σύγχρονο δρόμο ξεχωρίζουν η ανοιχτή πλατεία και η καμπύλη του ωδείου.",
+      "zh": "罗马广场曾是市民公共生活的中心，从今天的街面俯看，最容易辨认广场空地和小剧场的弧线。"
+    },
+    "photo": {
+      "en": "From the public perimeter, shoot across the excavation with the odeon curve on one side and the open forum on the other.",
+      "el": "Από τον δημόσιο περίγυρο βάλτε στο κάδρο την καμπύλη του ωδείου στη μία πλευρά και την αγορά στην άλλη.",
+      "zh": "从公共街道俯拍，把小剧场弧线与广场空地分置画面两边。"
+    },
+    "visit": {
+      "en": "Start at street level and pick out the odeon curve. Inside, leave time for both the archaeological site and the museum included in the admission.",
+      "el": "Από τον δρόμο εντοπίστε πρώτα την καμπύλη του ωδείου. Με το εισιτήριο κρατήστε χρόνο για τον χώρο και το μουσείο.",
+      "zh": "先从街面辨认小剧场的弧线。买票进去后给考古遗址区和门票包含的博物馆分别留时间。"
+    },
+    "detail": {
+      "en": "The odeon curves inward around its performance space, while the open forum spreads out. Compare the two outlines from the modern pavement.",
+      "el": "Το ωδείο καμπυλώνει γύρω από τον χώρο των παραστάσεων ενώ η αγορά ανοίγεται. Συγκρίνετε τα δύο περιγράμματα από το σύγχρονο πεζοδρόμιο.",
+      "zh": "小剧场看台内收，广场则向四周展开。从街面俯瞰可对照两种空间轮廓。"
+    }
+  },
+  "agios-dimitrios": {
+    "name": {
+      "en": "Church of Agios Dimitrios",
+      "el": "Ιερός Ναός Αγίου Δημητρίου",
+      "zh": "圣德米特里教堂"
+    },
+    "area": "center",
+    "kind": "church",
+    "address": "Αγίου Δημητρίου 97",
+    "tip": {
+      "en": "Walk the central aisle to get a sense of the basilica’s scale. Look for the mosaics near the sanctuary and set aside separate time for the crypt.",
+      "el": "Περπατήστε στο κεντρικό κλίτος για να αντιληφθείτε την κλίμακα της βασιλικής. Αναζητήστε τα ψηφιδωτά κοντά στο ιερό και κρατήστε ξεχωριστό χρόνο για την κρύπτη.",
+      "zh": "从中殿走进去感受巴西利卡的尺度，留意圣坛旁的镶嵌画，再单独留一点时间给地下圣室。"
+    },
+    "image": {
+      "src": "/gallery/nearby/agios-dimitrios.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%94%CE%B7%CE%BC%CE%B7%CF%84%CF%81%CE%AF%CE%BF%CF%85%2C_%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7_3785.jpg"
+    },
+    "history": {
+      "en": "The basilica honours Thessaloniki’s patron saint. Its five aisles and underground crypt illustrate two very different scales of early Christian architecture.",
+      "el": "Η βασιλική τιμά τον πολιούχο της Θεσσαλονίκης. Τα πέντε κλίτη και η υπόγεια κρύπτη δείχνουν δύο διαφορετικές κλίμακες παλαιοχριστιανικής αρχιτεκτονικής.",
+      "zh": "巴西利卡供奉塞萨洛尼基主保圣人，五条纵向空间与下方幽窄的圣室形成鲜明对照。"
+    },
+    "photo": {
+      "en": "From inside the entrance, frame the repeated columns along the central aisle between services.",
+      "el": "Στο εσωτερικό της εισόδου καδράρετε τις κιονοστοιχίες του κεντρικού κλίτους ανάμεσα στις ακολουθίες.",
+      "zh": "避开礼拜时段，从入口内侧沿中轴拍柱列的纵深。"
+    },
+    "visit": {
+      "en": "See the mosaics from the aisle before looking for the crypt. The basilica and the underground rooms work best as two separate parts of the visit.",
+      "el": "Δείτε τα ψηφιδωτά από το κλίτος πριν αναζητήσετε την κρύπτη. Χωρίστε τον χρόνο ανάμεσα στη βασιλική και τους υπόγειους χώρους.",
+      "zh": "先从侧边通道看镶嵌画，再找地下圣室。上层巴西利卡和地下空间适合分成两段参观。"
+    },
+    "detail": {
+      "en": "The central aisle is broad and ceremonial. Going below to the crypt changes the scale to smaller chambers and short sight lines.",
+      "el": "Το κεντρικό κλίτος είναι πλατύ και επιβλητικό. Στην κρύπτη η κλίμακα αλλάζει σε μικρούς χώρους και σύντομες οπτικές φυγές.",
+      "zh": "上层中殿宽阔，进入下方圣室后则是小室与短小视线，两层空间的尺度对比鲜明。"
+    }
+  },
+  "acheiropoietos": {
+    "name": {
+      "en": "Church of the Acheiropoietos",
+      "el": "Παναγία Αχειροποίητος",
+      "zh": "圣母阿希罗皮伊托斯教堂"
+    },
+    "area": "center",
+    "kind": "church",
+    "address": "Αγίας Σοφίας 56",
+    "tip": {
+      "en": "Step down from the modern pavement to the church precinct. Inside, follow the rows of columns and look closely at the arches for early Christian decoration.",
+      "el": "Κατεβείτε από το σημερινό πεζοδρόμιο στον περίβολο. Στο εσωτερικό ακολουθήστε τις κιονοστοιχίες και παρατηρήστε τον παλαιοχριστιανικό διάκοσμο στα τόξα.",
+      "zh": "从现代路面下到教堂院落，进门后沿成排柱子往前，看拱券上的早期基督教装饰。"
+    },
+    "image": {
+      "src": "/gallery/nearby/acheiropoietos.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Thessaloniki%2C_Panagia_Acheiropoietos_%CE%A0%CE%B1%CE%BD%CE%B1%CE%B3%CE%AF%CE%B1_%CE%91%CF%87%CE%B5%CE%B9%CF%81%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%84%CE%BF%CF%82_%285._Jhdt.%29_%2846896510045%29.jpg"
+    },
+    "history": {
+      "en": "This early Christian basilica sits below the present street level. Inside, the rows of columns and arch mosaics show the original breadth of the building.",
+      "el": "Η παλαιοχριστιανική βασιλική βρίσκεται χαμηλότερα από τον σημερινό δρόμο. Οι κιονοστοιχίες και τα ψηφιδωτά των τόξων δείχνουν την έκτασή της.",
+      "zh": "这座早期基督教巴西利卡低于今天的街面。入内后，柱列与拱下镶嵌装饰展现了原有空间的开阔。"
+    },
+    "photo": {
+      "en": "Photograph the drop from pavement to forecourt from outside, then use a side aisle for a view across the columns.",
+      "el": "Φωτογραφίστε εξωτερικά τη διαφορά στάθμης με τον δρόμο και έπειτα τις κολόνες από ένα πλάγιο κλίτος.",
+      "zh": "在外面先拍人行道与院落的高差，入内后从侧廊横看柱列。"
+    },
+    "visit": {
+      "en": "Enter from the lower forecourt and linger in a side aisle. From there you can see across the rows of columns rather than only along the main axis.",
+      "el": "Μπείτε από τη χαμηλή αυλή και σταθείτε στο πλάγιο κλίτος. Από εκεί φαίνονται εγκάρσια οι κιονοστοιχίες.",
+      "zh": "从较低的院落进入，在侧廊多停一会儿。从这里可以横向看几排柱列。"
+    },
+    "detail": {
+      "en": "Look across the arches from the side aisle. Repeated columns show the width of the basilica more clearly than a straight view from the doorway.",
+      "el": "Από το πλάγιο κλίτος κοιτάξτε εγκάρσια τα τόξα. Οι επαναλαμβανόμενες κολόνες δείχνουν το πλάτος της βασιλικής.",
+      "zh": "从侧廊横向看拱券，反复出现的柱列比正门直看更能交代巴西利卡的宽度。"
+    }
+  },
+  "agia-sofia": {
+    "name": {
+      "en": "Hagia Sophia of Thessaloniki",
+      "el": "Αγία Σοφία Θεσσαλονίκης",
+      "zh": "塞萨洛尼基圣索菲亚教堂"
+    },
+    "area": "center",
+    "kind": "church",
+    "address": "Πλατεία Αγίας Σοφίας",
+    "tip": {
+      "en": "Cross the square for a full view of the church mass, then look up at the Ascension mosaic in the dome when you enter.",
+      "el": "Διασχίστε την πλατεία για να δείτε το σύνολο του ναού και, στο εσωτερικό, σηκώστε το βλέμμα στο ψηφιδωτό της Ανάληψης στον τρούλο.",
+      "zh": "先走到广场对面看教堂全貌，进门后再抬头找穹顶上的《升天》镶嵌画。"
+    },
+    "image": {
+      "src": "/gallery/nearby/agia-sofia.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:%D0%A5%D1%80%D0%B0%D0%BC_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B9_%D0%A1%D0%BE%D1%84%D0%B8%D0%B8_-_panoramio_%281%29.jpg"
+    },
+    "history": {
+      "en": "The church is one of the city’s major Byzantine monuments. Its central dome preserves an Ascension mosaic that rewards a slow look from below.",
+      "el": "Ο ναός είναι ένα από τα σημαντικότερα βυζαντινά μνημεία της πόλης. Στον κεντρικό τρούλο σώζεται το ψηφιδωτό της Ανάληψης.",
+      "zh": "教堂是城市重要的拜占庭遗迹之一，中央穹顶的《升天》镶嵌画值得站在下方慢慢看。"
+    },
+    "photo": {
+      "en": "Use the far side of the square for the exterior, and stand off the aisle when looking up inside.",
+      "el": "Χρησιμοποιήστε την απέναντι πλευρά της πλατείας για την όψη και κρατήστε ελεύθερο τον διάδρομο στο εσωτερικό.",
+      "zh": "从广场对面拍外观，入内仰拍时站在通道一侧。"
+    },
+    "visit": {
+      "en": "Pause in the square first, then head inside to match the outer dome to the Ascension above the nave. Keep the passage clear during services.",
+      "el": "Σταθείτε πρώτα στην πλατεία και μπείτε για να συνδέσετε τον εξωτερικό τρούλο με την Ανάληψη στο εσωτερικό. Αφήστε ελεύθερη τη δίοδο στις ακολουθίες.",
+      "zh": "先站在广场看穹顶轮廓，再进殿对应上方的《升天》镶嵌画。礼拜时保持通道畅通。"
+    },
+    "detail": {
+      "en": "Watch how the Ascension mosaic wraps across the dome. The position of the figures follows the shape of the ceiling and is easiest to read from below.",
+      "el": "Δείτε πώς η Ανάληψη ακολουθεί την καμπύλη του τρούλου. Η διάταξη των μορφών διαβάζεται καλύτερα από κάτω.",
+      "zh": "看《升天》镶嵌画如何沿穹顶展开，人物的位置呼应了天花曲面，站在下方最容易辨认。"
+    }
+  },
+  "panagia-chalkeon": {
+    "name": {
+      "en": "Church of Panagia Chalkeon",
+      "el": "Παναγία Χαλκέων",
+      "zh": "铜匠圣母教堂"
+    },
+    "area": "center",
+    "kind": "church",
+    "address": "Χαλκέων",
+    "tip": {
+      "en": "The low forecourt and deep red brick are easy to spot near the market. Look at how the domes are set above the patterned walls.",
+      "el": "Η χαμηλή αυλή και η βαθυκόκκινη πλινθοδομή ξεχωρίζουν δίπλα στην αγορά. Παρατηρήστε πώς οι τρούλοι υψώνονται πάνω από τους διακοσμημένους τοίχους.",
+      "zh": "市场附近很容易认出下沉院落和深红砖墙。走到院边，看看穹顶怎样从带有砖饰的墙面上层层升起。"
+    },
+    "image": {
+      "src": "/gallery/nearby/panagia-chalkeon.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:THES_Panaghia_Chalkeon_5944.JPG"
+    },
+    "history": {
+      "en": "The church dates to 1028 and stands near the historic metalworking and market district. Its red brickwork gave it a distinctive local profile.",
+      "el": "Ο ναός χρονολογείται στο 1028 και βρίσκεται κοντά στην παλιά συνοικία των χαλκουργών και της αγοράς. Ξεχωρίζει για την κόκκινη πλινθοδομή του.",
+      "zh": "教堂建于1028年，邻近旧时铜匠与市场街区，深红砖墙在周围建筑间很好辨认。"
+    },
+    "photo": {
+      "en": "From the market side of the enclosure, use a low angle to bring the red walls and domes together.",
+      "el": "Από την πλευρά της αγοράς καδράρετε χαμηλά ώστε να φανούν μαζί τα κόκκινα τοιχώματα και οι τρούλοι.",
+      "zh": "从靠市场的一侧压低机位，把红砖墙和穹顶拍进同一个画面。"
+    },
+    "visit": {
+      "en": "Approach from the market side and stop where the courtyard drops below the modern street. The lower view lets the red brick stand out.",
+      "el": "Πλησιάστε από την αγορά και σταθείτε εκεί όπου η αυλή χαμηλώνει σε σχέση με τον δρόμο. Από εκεί ξεχωρίζει η κόκκινη πλινθοδομή.",
+      "zh": "从市场一侧过来，在院落低于当代路面的地方停一下。低处视角最能凸显红砖墙。"
+    },
+    "detail": {
+      "en": "Follow the shadows between the patterned courses. Side light reveals relief in the brickwork that can disappear in a straight-on view.",
+      "el": "Ακολουθήστε τις σκιές ανάμεσα στις σειρές τούβλων. Το πλάγιο φως αναδεικνύει το ανάγλυφο της πλινθοδομής.",
+      "zh": "顺着砖饰之间的阴影看，侧光能显出正面平看时容易忽略的砖面起伏。"
+    }
+  },
+  "agios-panteleimon": {
+    "name": {
+      "en": "Church of Saint Panteleimon",
+      "el": "Άγιος Παντελεήμων Θεσσαλονίκης",
+      "zh": "圣潘捷列伊蒙教堂"
+    },
+    "area": "center",
+    "kind": "church",
+    "address": "Ιασωνίδου και Εγνατία",
+    "tip": {
+      "en": "Turn off busy Egnatia for a closer view of the church exterior. Inside, look toward the sanctuary for the surviving wall paintings.",
+      "el": "Βγείτε από την πολυσύχναστη Εγνατία για να δείτε την όψη από κοντά. Στο εσωτερικό κοιτάξτε προς το ιερό για τις σωζόμενες τοιχογραφίες.",
+      "zh": "从繁忙的埃格纳蒂亚大道拐进去看外墙，进殿后朝圣坛方向找保留下来的壁画。"
+    },
+    "image": {
+      "src": "/gallery/nearby/agios-panteleimon.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Saint_Panteleimon_Thessaloniki_cropped.jpg"
+    },
+    "history": {
+      "en": "A late Byzantine building survives here beside Egnatia. The exterior is especially useful for reading how a small church occupies a tight urban parcel.",
+      "el": "Δίπλα στην Εγνατία σώζεται αυτός ο υστεροβυζαντινός ναός. Εξωτερικά φαίνεται πώς εντάσσεται στο στενό οικόπεδο της πόλης.",
+      "zh": "埃格纳蒂亚大道边保留着这座晚期拜占庭教堂，从街上就能观察小教堂如何嵌进紧凑的街块。"
+    },
+    "photo": {
+      "en": "Turn into Iasonidou and use the quieter side of the building for an oblique view away from Egnatia traffic.",
+      "el": "Στρίψτε στην Ιασωνίδου και φωτογραφίστε λοξά από την πιο ήσυχη πλευρά, μακριά από την κίνηση της Εγνατίας.",
+      "zh": "拐进伊阿索尼杜街，从较安静的一侧斜拍，避开大道车流。"
+    },
+    "visit": {
+      "en": "Take the side street for a calmer approach. Spend the extra minute comparing the corners and wall faces of this compact building.",
+      "el": "Προτιμήστε τον παράδρομο για πιο ήσυχη πρόσβαση. Συγκρίνετε τις γωνίες και τις όψεις του μικρού ναού.",
+      "zh": "走旁边的小街接近会安静些，围着小教堂比较各转角和墙面。"
+    },
+    "detail": {
+      "en": "Use the change from the noisy main avenue to the side lane to read the building’s scale. The short façades come into view one after another.",
+      "el": "Από τη θορυβώδη Εγνατία περάστε στον παράδρομο για να αντιληφθείτε την κλίμακα. Οι μικρές όψεις εμφανίζονται διαδοχικά.",
+      "zh": "从热闹的大道拐进侧巷再回望，几面短外墙依次进入视野，教堂的尺度也更清楚。"
+    }
+  },
+  "transfiguration-church": {
+    "name": {
+      "en": "Church of the Transfiguration",
+      "el": "Μεταμόρφωση του Σωτήρος Θεσσαλονίκης",
+      "zh": "基督显圣容教堂"
+    },
+    "area": "center",
+    "kind": "church",
+    "address": "Εγνατία και Παλαιών Πατρών Γερμανού",
+    "tip": {
+      "en": "Look below street level for the little chapel. Walk to the side of the precinct for a better view of the compact plan and high dome.",
+      "el": "Αναζητήστε το μικρό παρεκκλήσι χαμηλότερα από τον δρόμο. Από την πλευρά του περιβόλου φαίνονται καλύτερα η μικρή κάτοψη και ο ψηλός τρούλος.",
+      "zh": "小教堂低于现在的街面，从院落侧边看，紧凑的平面和高耸的小穹顶尤其显眼。"
+    },
+    "image": {
+      "src": "/gallery/nearby/transfiguration-church.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Church_of_Metamorphosis_tou_Sotiros_%28Thessaloniki%29_by_Joy_of_Museums_2.jpg"
+    },
+    "history": {
+      "en": "This compact late Byzantine chapel occupies a recessed plot off Egnatia. Its tall dome gives the small building an unexpectedly vertical profile.",
+      "el": "Το μικρό υστεροβυζαντινό παρεκκλήσι βρίσκεται χαμηλότερα από την Εγνατία. Ο ψηλός τρούλος δίνει έμφαση στην κατακόρυφη γραμμή του.",
+      "zh": "这座紧凑的晚期拜占庭小教堂低于埃格纳蒂亚大道路面，高穹顶让短小的建筑显得格外挺拔。"
+    },
+    "photo": {
+      "en": "Stand back near the edge of the enclosure so the full dome and the lower courtyard fit vertically.",
+      "el": "Σταθείτε κοντά στην άκρη του περιβόλου για κατακόρυφο κάδρο με τον τρούλο και τη χαμηλή αυλή.",
+      "zh": "在院栏边后退，用竖幅把穹顶和下沉院落完整收入。"
+    },
+    "visit": {
+      "en": "A short stop works well here. Look down toward the courtyard from street level before moving to the side to read the dome against the surrounding buildings.",
+      "el": "Αρκεί μια σύντομη στάση. Κοιτάξτε την αυλή από τον δρόμο και μετακινηθείτε στο πλάι για τον τρούλο ανάμεσα στα κτίρια.",
+      "zh": "这站适合短停。先从街面俯看下沉院子，再移到侧边比较小教堂穹顶和周围楼房的关系。"
+    },
+    "detail": {
+      "en": "The high dome is the dominant feature. Compare its rise above the roof with the short base of the chapel sitting below the street.",
+      "el": "Ο ψηλός τρούλος κυριαρχεί. Συγκρίνετε το ύψος του πάνω από τη στέγη με τη χαμηλή βάση του παρεκκλησιού κάτω από τον δρόμο.",
+      "zh": "穹顶是小教堂最抢眼的部分，对照它在屋顶上拔高的高度与下沉院里的低矮基部。"
+    }
+  },
+  "holy-apostles": {
+    "name": {
+      "en": "Church of the Holy Apostles",
+      "el": "Ιερός Ναός Αγίων Αποστόλων",
+      "zh": "圣使徒教堂"
+    },
+    "area": "center",
+    "kind": "church",
+    "address": "Ολύμπου 1",
+    "tip": {
+      "en": "Walk around the church to read the changing brick patterns. Leave time for the interior mosaics and wall paintings if the church is open.",
+      "el": "Κάντε τον γύρο του ναού για τα διαφορετικά πλίνθινα σχέδια. Αν είναι ανοιχτός, αφιερώστε χρόνο στα ψηφιδωτά και τις τοιχογραφίες.",
+      "zh": "绕教堂一圈看各面变化的砖纹，赶上开门就进去慢慢看镶嵌画和壁画。"
+    },
+    "image": {
+      "src": "/gallery/nearby/holy-apostles.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Church_of_the_Apostles%2C_Thessaloniki._Photo_by_Giovanni_Dall%27Orto%2C_April_16_2024_1.jpg"
+    },
+    "history": {
+      "en": "The church preserves traces of a late Byzantine monastery. Its intricate brickwork outside and the decoration inside reward separate stops.",
+      "el": "Ο ναός διατηρεί ίχνη υστεροβυζαντινής μονής. Ο πλίνθινος διάκοσμος έξω και οι παραστάσεις μέσα αξίζουν χωριστές στάσεις.",
+      "zh": "教堂保存着晚期拜占庭修道院的痕迹，外墙精细的砖饰与室内装饰值得分两次停下来细看。"
+    },
+    "photo": {
+      "en": "Start from the east side and shoot obliquely across the apses to separate the overlapping brick patterns.",
+      "el": "Ξεκινήστε από τα ανατολικά και φωτογραφίστε λοξά τις κόγχες ώστε να ξεχωρίζουν τα πλίνθινα μοτίβα.",
+      "zh": "从东侧斜拍几座后殿，让重叠的砖饰错开。"
+    },
+    "visit": {
+      "en": "Start outside at the east end. Then devote a separate part of the visit to the paintings and mosaics indoors if the church is open.",
+      "el": "Ξεκινήστε εξωτερικά στα ανατολικά. Αν ο ναός είναι ανοιχτός, αφιερώστε χωριστό χρόνο στις τοιχογραφίες και τα ψηφιδωτά.",
+      "zh": "先绕东端看外墙，开门时再进殿，把壁画和镶嵌画单独留出来慢看。"
+    },
+    "detail": {
+      "en": "The sanctuary end has several overlapping masses. Follow the outline of each apse to separate adjacent walls and their brick patterns.",
+      "el": "Στην ανατολική πλευρά διακρίνονται πολλοί όγκοι. Ακολουθήστε τις γραμμές κάθε κόγχης για να ξεχωρίσετε τους τοίχους και τα πλίνθινα μοτίβα.",
+      "zh": "后殿一侧几个建筑体块互相叠合。顺着每座后殿单独看，就能理清相邻墙面各自的砖饰。"
+    }
+  },
+  "bey-hamam": {
+    "name": {
+      "en": "Bey Hamam",
+      "el": "Μπέη Χαμάμ",
+      "zh": "贝伊浴场"
+    },
+    "area": "center",
+    "kind": "exhibit",
+    "address": "Εγνατία 84",
+    "tip": {
+      "en": "From Egnatia, follow the roofline and pick out the domes that cover the bath chambers. Use a scheduled opening to see how the vaults filter daylight inside.",
+      "el": "Από την Εγνατία παρατηρήστε τους τρούλους πάνω από τους θαλάμους του λουτρού. Σε προγραμματισμένο άνοιγμα δείτε πώς περνά το φως από τους θόλους.",
+      "zh": "从埃格纳蒂亚大道沿屋顶轮廓辨认各浴室的穹顶。遇到预约开放，再进去看天光如何穿过拱顶。"
+    },
+    "image": {
+      "src": "/gallery/nearby/bey-hamam.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:MakThessalonikiH01.jpg"
+    },
+    "history": {
+      "en": "Murad II built the baths in 1444. Parallel suites housed separate sections for men and women, each under a series of domes.",
+      "el": "Ο Μουράτ Β΄ έκτισε το λουτρό το 1444. Παράλληλες πτέρυγες στέγαζαν χωριστά τμήματα ανδρών και γυναικών, με διαδοχικούς τρούλους.",
+      "zh": "穆拉德二世于1444年建造这座浴场，男女两套空间平行布置，分别覆有一系列穹顶。"
+    },
+    "photo": {
+      "en": "From Egnatia, use a wider frame for the roofline. During an open visit, look for light falling below a dome.",
+      "el": "Από την Εγνατία πάρτε ευρύ κάδρο της στέγης. Σε ανοικτή επίσκεψη δείτε πού πέφτει το φως κάτω από έναν τρούλο.",
+      "zh": "在埃格纳蒂亚大道上广角拍屋顶轮廓，入内再观察天光落到穹顶下的哪一处。"
+    },
+    "visit": {
+      "en": "Try to trace the two bath wings from the line of the roof. Inside, compare a cold room with one of the smaller chambers further in.",
+      "el": "Ακολουθήστε τις δύο πτέρυγες από τη γραμμή της στέγης. Μέσα συγκρίνετε τον ψυχρό χώρο με έναν μικρότερο θάλαμο βαθύτερα.",
+      "zh": "沿屋顶轮廓找男女两套浴室的位置。入内后对比靠外的冷室与深处较小的房间。"
+    },
+    "detail": {
+      "en": "Look for circular skylights in the domes and relief decoration near their bases. The two features show how decoration and daylight worked together.",
+      "el": "Αναζητήστε τους κυκλικούς φεγγίτες και τον ανάγλυφο διάκοσμο στη βάση των τρούλων. Το φως και ο διάκοσμος λειτουργούν μαζί.",
+      "zh": "找找穹顶圆形天窗和穹顶底部的浮雕装饰，天光和装饰在浴室里是一起发挥作用的。"
+    }
+  },
+  "hamza-bey-mosque": {
+    "name": {
+      "en": "Hamza Bey Mosque",
+      "el": "Χαμζά Μπέη Τζαμί – Αλκαζάρ",
+      "zh": "哈姆扎贝伊清真寺"
+    },
+    "area": "center",
+    "kind": "outside",
+    "address": "Εγνατία και Βενιζέλου",
+    "tip": {
+      "en": "Use the pavement at the Venizelou junction to see the mosque in the busy shopping district. The exterior lets you trace the older building line amid the modern street fronts.",
+      "el": "Από το πεζοδρόμιο στη Βενιζέλου δείτε το τέμενος μέσα στην εμπορική κίνηση. Η όψη δείχνει πώς η παλιά οικοδομική γραμμή συναντά τα σύγχρονα μέτωπα του δρόμου.",
+      "zh": "在韦尼泽卢街交叉口的人行道上看清真寺，顺着外墙看老建筑如何嵌在现代商铺之间。"
+    },
+    "image": {
+      "src": "/gallery/nearby/hamza-bey-mosque.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Hamza_Mosque%2C_Thessaloniki.JPG"
+    },
+    "history": {
+      "en": "The Ottoman mosque later housed the Alcazar cinema, a name that still identifies the building at Venizelou and Egnatia.",
+      "el": "Στο οθωμανικό τέμενος λειτούργησε αργότερα ο κινηματογράφος Αλκαζάρ. Το όνομα παραμένει σημείο αναφοράς στη διασταύρωση Βενιζέλου και Εγνατίας.",
+      "zh": "这座奥斯曼清真寺后来曾用作阿尔卡扎尔电影院，老名字仍能帮你在韦尼泽卢街口认出它。"
+    },
+    "photo": {
+      "en": "Where the public pavement widens, frame the old masonry against the newer buildings around the junction.",
+      "el": "Όπου φαρδαίνει το πεζοδρόμιο καδράρετε την παλιά τοιχοποιία με τα νεότερα κτίρια της διασταύρωσης.",
+      "zh": "在较宽的人行道上，把旧砌体和路口的新建筑同时入镜。"
+    },
+    "visit": {
+      "en": "Approach from the Venizelou side; the junction gives enough distance to see how the former mosque sits among later commercial façades.",
+      "el": "Πλησιάστε από τη Βενιζέλου. Η διασταύρωση δίνει απόσταση για να δείτε το πρώην τέμενος ανάμεσα στις νεότερες εμπορικές όψεις.",
+      "zh": "从韦尼泽卢街一侧过来，路口的视距足以看清旧清真寺和周围商业建筑的关系。"
+    },
+    "detail": {
+      "en": "The Alcazar name comes from the cinema once installed in the courtyard. Look for the colonnade when viewing the space during a cultural opening.",
+      "el": "Το όνομα Αλκαζάρ προέρχεται από τον κινηματογράφο της αυλής. Σε πολιτιστική επίσκεψη αναζητήστε την κιονοστοιχία του χώρου.",
+      "zh": "阿尔卡扎尔是曾设在院内的电影院名称。文化活动开放时，留意旧院的柱廊。"
+    }
+  },
+  "pazar-hamam": {
+    "name": {
+      "en": "Pazar Hamam",
+      "el": "Παζάρ Χαμάμ – Λουλουδάδικα",
+      "zh": "帕扎尔浴场"
+    },
+    "area": "center",
+    "kind": "outside",
+    "address": "Κομνηνών και Βασιλέως Ηρακλείου",
+    "tip": {
+      "en": "Approach from the flower stalls and look above shopfront height for the domes of the old bathhouse. The market lanes are a natural continuation on foot.",
+      "el": "Πλησιάστε από τα ανθοπωλεία και κοιτάξτε πάνω από τις βιτρίνες για τους τρούλους του λουτρού. Συνεχίστε με τα πόδια στα στενά της αγοράς.",
+      "zh": "从花摊一侧走近，视线越过铺面找老浴场的穹顶，看完可以顺着市场巷道继续散步。"
+    },
+    "image": {
+      "src": "/gallery/nearby/pazar-hamam.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Yahudi_Hamam_from_the_south.jpg"
+    },
+    "history": {
+      "en": "This Ottoman double bath was tied to the bazaar district. Today the small domes rise directly behind the flower shops.",
+      "el": "Το διπλό οθωμανικό λουτρό συνδεόταν με τη συνοικία της αγοράς. Οι μικροί τρούλοι υψώνονται σήμερα πίσω από τα ανθοπωλεία.",
+      "zh": "这座双空间奥斯曼浴场原属市场街区，如今从花店背后仍能看到成组的小穹顶。"
+    },
+    "photo": {
+      "en": "Look along the flower stalls from Komninon to keep the old roofline and present-day market in one frame.",
+      "el": "Κοιτάξτε κατά μήκος των ανθοπωλείων από την Κομνηνών για να χωρέσουν μαζί η παλιά στέγη και η σημερινή αγορά.",
+      "zh": "在科姆尼农街沿花摊方向拍，让老屋顶与今天的市场同框。"
+    },
+    "visit": {
+      "en": "Start on Komninon and look above the flowers for the bathhouse domes. Leave the narrow stall entrances clear as you move along the row.",
+      "el": "Ξεκινήστε από την Κομνηνών και κοιτάξτε πάνω από τα λουλούδια για τους τρούλους. Αφήστε ελεύθερες τις στενές εισόδους των πάγκων.",
+      "zh": "从科姆尼农街看向花摊上方去找浴场小穹顶，沿摊位慢走时给狭窄入口留出通道。"
+    },
+    "detail": {
+      "en": "The flower-trade frontage sits directly against the old bathhouse. Look at how the modern stalls follow the historic building line.",
+      "el": "Τα ανθοπωλεία εφάπτονται στο παλιό λουτρό. Δείτε πώς οι σύγχρονοι πάγκοι ακολουθούν την ιστορική οικοδομική γραμμή.",
+      "zh": "今天的花摊紧贴老浴场，顺着摊位看，仍可以读出老建筑原来的外墙边线。"
+    }
+  },
+  "yeni-mosque": {
+    "name": {
+      "en": "Yeni Mosque",
+      "el": "Γενί Τζαμί Θεσσαλονίκης",
+      "zh": "耶尼清真寺"
+    },
+    "area": "east",
+    "kind": "exhibit",
+    "address": "Αρχαιολογικού Μουσείου 30",
+    "tip": {
+      "en": "Take in the striped masonry and symmetrical façade from the entrance side. During exhibitions, set aside time to see how the displays sit within the former prayer hall.",
+      "el": "Από την είσοδο δείτε τις εναλλαγές της τοιχοποιίας και τη συμμετρική πρόσοψη. Στις εκθέσεις παρατηρήστε πώς τα έργα εντάσσονται στον πρώην χώρο προσευχής.",
+      "zh": "从入口一侧看有条带的墙面和对称立面。遇上展览，可以进旧礼拜大厅看看展品和建筑如何搭配。"
+    },
+    "image": {
+      "src": "/gallery/nearby/yeni-mosque.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:20121020_exterior_of_Yeni_Mosque_Thessaloniki_Greece.jpg"
+    },
+    "history": {
+      "en": "Built in 1902, the former mosque brings together Ottoman and eclectic architectural details. It is now used for exhibitions.",
+      "el": "Το πρώην τέμενος του 1902 συνδυάζει οθωμανικά και εκλεκτικιστικά αρχιτεκτονικά στοιχεία. Σήμερα χρησιμοποιείται για εκθέσεις.",
+      "zh": "这座1902年的旧清真寺融合奥斯曼和折衷主义细部，如今用于展览。"
+    },
+    "photo": {
+      "en": "Centre the entrance in a frontal shot, then step to one side to show how the striped masonry wraps around the building.",
+      "el": "Καδράρετε κεντρικά την είσοδο και έπειτα μετακινηθείτε στο πλάι για να φανεί η ταινιωτή τοιχοποιία.",
+      "zh": "先正面居中拍入口，再到侧边看条纹墙面怎样延伸。"
+    },
+    "visit": {
+      "en": "Spend the first few minutes outside looking at the full entrance façade. The striped work and symmetry are easiest to see before going into an exhibition.",
+      "el": "Δείτε για λίγα λεπτά ολόκληρη την πρόσοψη. Οι ταινίες της τοιχοποιίας και η συμμετρία φαίνονται καλύτερα πριν μπείτε στην έκθεση.",
+      "zh": "进展厅前先在门外看完整立面，墙面的条带和对称布局在正面最清楚。"
+    },
+    "detail": {
+      "en": "Compare the banded outer walls with the symmetry of the main entrance. That pairing makes the building easy to recognise from the street.",
+      "el": "Συγκρίνετε τις ζώνες της τοιχοποιίας με τη συμμετρία της κύριας εισόδου. Ο συνδυασμός ξεχωρίζει από τον δρόμο.",
+      "zh": "把分带砌筑的外墙和对称入口放在一起看，这是走在街上最容易辨认这座建筑的两处细节。"
+    }
+  },
+  "aristotelous-square": {
+    "name": {
+      "en": "Aristotelous Square",
+      "el": "Πλατεία Αριστοτέλους",
+      "zh": "亚里士多德广场"
+    },
+    "area": "waterfront",
+    "kind": "outside",
+    "address": "Λεωφόρος Νίκης και Αριστοτέλους",
+    "tip": {
+      "en": "Start at the seafront and look inland along the broad axis. The curved façades frame the opening to the sea as you turn back toward the gulf.",
+      "el": "Ξεκινήστε από την παραλία και κοιτάξτε προς τον φαρδύ άξονα της πόλης. Όταν γυρίσετε προς τον Θερμαϊκό, οι καμπύλες προσόψεις πλαισιώνουν τη θάλασσα.",
+      "zh": "从海滨往市内看宽阔的中轴线，再回身面向海湾，广场两道弧形立面正好框住海面。"
+    },
+    "image": {
+      "src": "/gallery/nearby/aristotelous-square.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Aristotelous_Plateia_2006_%28cropped%29.jpg"
+    },
+    "history": {
+      "en": "The square forms the seaward end of the urban axis replanned after the 1917 fire. Its curved frontage gives the open space its distinctive shape.",
+      "el": "Η πλατεία καταλήγει στη θάλασσα στον άξονα που ανασχεδιάστηκε μετά την πυρκαγιά του 1917. Οι καμπύλες προσόψεις καθορίζουν το σχήμα της.",
+      "zh": "这里是1917年大火后重新规划的城市中轴在海边的一端，弧形立面围合出广场的轮廓。"
+    },
+    "photo": {
+      "en": "At the seafront edge, shoot inland from the centre line so the two curves mirror each other.",
+      "el": "Στην παραλία σταθείτε στον κεντρικό άξονα και κοιτάξτε προς την πόλη για συμμετρικό κάδρο των δύο καμπυλών.",
+      "zh": "从海滨端站到中轴线上向城内拍，两边弧线能对称入镜。"
+    },
+    "visit": {
+      "en": "Use the square as the hinge of a walk between the waterfront and the markets. Walk inland on the axis, then turn to see the opening toward the gulf.",
+      "el": "Χρησιμοποιήστε την πλατεία ως σύνδεσμο αγοράς και παραλίας. Ανεβείτε στον άξονα και γυρίστε να δείτε το άνοιγμα προς τον Θερμαϊκό.",
+      "zh": "把广场当作海滨与市场之间的转折点。沿中轴往城内走一段，再回头看广场朝海湾打开的角度。"
+    },
+    "detail": {
+      "en": "The arcades offer a shaded view of the façades. Step out at the seaward end to see how the axis opens into the gulf.",
+      "el": "Οι στοές προσφέρουν σκιερή θέα στις όψεις. Στο άκρο προς τη θάλασσα δείτε πώς ο άξονας ανοίγει στον Θερμαϊκό.",
+      "zh": "从拱廊下看一遍两侧立面，再走到靠海一端，观察城市中轴怎样打开到海湾。"
+    }
+  },
+  "kapani-market": {
+    "name": {
+      "en": "Kapani Market",
+      "el": "Αγορά Καπάνι",
+      "zh": "卡帕尼市场"
+    },
+    "area": "center",
+    "kind": "market",
+    "address": "Βλάλη",
+    "tip": {
+      "en": "Enter on Vlali Street and take one row of stalls at a time. The produce, fish and spice displays change the character of the lanes as you walk.",
+      "el": "Μπείτε από τη Βλάλη και εξερευνήστε διαδοχικά τους πάγκους. Τα φρούτα, τα ψάρια και τα μπαχαρικά δίνουν διαφορετικό χαρακτήρα σε κάθε στενό.",
+      "zh": "从弗拉利街走进市场，一排摊位一排摊位逛，从果蔬、鱼货走到香料，巷子里的气味和声音一路在变。"
+    },
+    "image": {
+      "src": "/gallery/nearby/kapani-market.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Kapani_Market_covered_arcade.jpg"
+    },
+    "history": {
+      "en": "A long-running food market, Kapani is organised into lanes of produce, fish and spices near the historic commercial core.",
+      "el": "Η παλιά αγορά τροφίμων Καπάνι οργανώνεται σε στενά με λαχανικά, ψάρια και μπαχαρικά κοντά στο ιστορικό εμπορικό κέντρο.",
+      "zh": "卡帕尼是老商业中心的传统食品市场，穿过相邻巷子就能从蔬果走到鱼摊和香料铺。"
+    },
+    "photo": {
+      "en": "Take an aisle-length shot from the end of a row. Ask before taking close-ups of traders at work.",
+      "el": "Φωτογραφίστε κατά μήκος του διαδρόμου από την άκρη της σειράς. Ρωτήστε πριν από κοντινά πορτρέτα των εμπόρων.",
+      "zh": "站在摊道末端拍纵深，想拍摊主的近景先征得同意。"
+    },
+    "visit": {
+      "en": "Go earlier for groceries and fish. Stop at the end of each aisle before choosing a side lane so you stay out of the busiest crossing.",
+      "el": "Πηγαίνετε νωρίς για τρόφιμα και ψάρια. Σταθείτε στην άκρη κάθε διαδρόμου πριν επιλέξετε στενό, έξω από το πολυσύχναστο πέρασμα.",
+      "zh": "想看食材与鱼货就早一点去。走到摊道末端再挑下一条支巷，别停在最繁忙的交叉口。"
+    },
+    "detail": {
+      "en": "The changing smells and sounds signal the change between produce, fish and spice lanes. Read the market in short segments instead of trying to find a single main hall.",
+      "el": "Οι μυρωδιές και οι ήχοι αλλάζουν ανάμεσα στα στενά λαχανικών, ψαριών και μπαχαρικών. Δείτε την αγορά σε μικρές ενότητες.",
+      "zh": "从蔬菜到鱼货再到香料，巷道的声音和气味会跟着变。这座市场适合按相邻摊巷分段逛。"
+    }
+  },
+  "modiano-market": {
+    "name": {
+      "en": "Modiano Market",
+      "el": "Αγορά Μοδιάνο",
+      "zh": "莫迪亚诺市场"
+    },
+    "area": "center",
+    "kind": "market",
+    "address": "Βασιλέως Ηρακλείου 24",
+    "tip": {
+      "en": "Start at the main entrance on Vasileos Irakleiou and look up at the glazed roof before choosing a stall. Walk the central aisle first to get your bearings.",
+      "el": "Μπείτε από τη Βασιλέως Ηρακλείου και σηκώστε το βλέμμα στη γυάλινη στέγη προτού διαλέξετε πάγκο. Ο κεντρικός διάδρομος βοηθά στον προσανατολισμό.",
+      "zh": "从瓦西莱奥斯·伊拉克利乌街主入口进场，先抬头看玻璃顶，再走一遍主通道，挑一家想停留的摊位。"
+    },
+    "image": {
+      "src": "/gallery/nearby/modiano-market.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:%CE%91%CE%B3%CE%BF%CF%81%CE%AC_%CE%9C%CE%BF%CE%B4%CE%B9%CE%AC%CE%BD%CE%BF_%CE%91%CE%BD%CE%B1%CE%BA%CE%B1%CE%B9%CE%BD%CE%B9%CF%83%CE%BC%CE%AD%CE%BD%CE%B7.jpg"
+    },
+    "history": {
+      "en": "Designed by Eli Modiano and completed around 1930, the covered market still centres on a long internal aisle beneath a glazed roof.",
+      "el": "Η στεγασμένη αγορά σχεδιάστηκε από τον Ελί Μοδιάνο και ολοκληρώθηκε γύρω στο 1930. Ο μακρύς διάδρομος κάτω από τη γυάλινη στέγη οργανώνει ακόμη τον χώρο.",
+      "zh": "这座由埃利·莫迪亚诺设计、约1930年完工的室内市场，至今仍以玻璃屋顶下的长通道为主轴。"
+    },
+    "photo": {
+      "en": "From the central aisle, angle up to put the glass roof and the two rows of shop fronts in the same shot.",
+      "el": "Από τον κεντρικό διάδρομο σηκώστε τον φακό για να χωρέσουν η γυάλινη στέγη και οι δύο σειρές καταστημάτων.",
+      "zh": "在主通道稍微仰拍，把玻璃屋顶和两侧店面一同收入。"
+    },
+    "visit": {
+      "en": "Start in the central aisle and look up before settling on a counter. Walk to the far end for a better view of the market’s internal proportions.",
+      "el": "Ξεκινήστε από τον κεντρικό διάδρομο και κοιτάξτε ψηλά πριν διαλέξετε πάγκο. Στο βάθος φαίνονται καλύτερα οι εσωτερικές αναλογίες.",
+      "zh": "先走主通道并抬头看屋顶，再挑店铺。走到通道另一端回头，可以更完整地看清内部尺度。"
+    },
+    "detail": {
+      "en": "The glazed roof brings daylight into the central aisle while the counters face inward. That arrangement gives the building a clear focus even when the stalls are busy.",
+      "el": "Η γυάλινη στέγη φωτίζει τον κεντρικό διάδρομο και οι πάγκοι στρέφονται προς αυτόν. Η διάταξη παραμένει ευανάγνωστη και με κίνηση.",
+      "zh": "玻璃屋顶把光带进主通道，摊位朝向中间。人多时沿着这条主轴也容易辨认方向。"
+    }
+  },
+  "jewish-museum": {
+    "name": {
+      "en": "Jewish Museum of Thessaloniki",
+      "el": "Εβραϊκό Μουσείο Θεσσαλονίκης",
+      "zh": "塞萨洛尼基犹太博物馆"
+    },
+    "area": "center",
+    "kind": "museum",
+    "address": "Αγίου Μηνά 11",
+    "tip": {
+      "en": "Follow the exhibits chronologically to connect the city’s Sephardic history to surviving records, photographs and material from community life.",
+      "el": "Ακολουθήστε τις ενότητες χρονολογικά για να συνδέσετε την ιστορία των Σεφαραδιτών με τα αρχεία, τις φωτογραφίες και τα τεκμήρια της κοινότητας.",
+      "zh": "按时间顺序看档案、照片和社群生活遗物，更容易把塞法迪犹太人的历史与这座城市联系起来。"
+    },
+    "image": {
+      "src": "/gallery/nearby/jewish-museum.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Jewish_museum_thessaloniki_sign.jpg"
+    },
+    "history": {
+      "en": "A former commercial arcade houses a museum of the city’s Jewish communities. Archives and everyday objects sit alongside exhibits on wartime deportations.",
+      "el": "Μια παλιά εμπορική στοά στεγάζει το μουσείο των εβραϊκών κοινοτήτων της πόλης, με αρχεία, καθημερινά αντικείμενα και ενότητες για τους εκτοπισμούς του πολέμου.",
+      "zh": "旧商业拱廊里呈现这座城市犹太社群的历史，档案、日常器物与战时驱逐展区相互补充。"
+    },
+    "photo": {
+      "en": "Photograph the sign and arch on Agiou Mina before entering. Follow the gallery’s rules inside.",
+      "el": "Φωτογραφίστε την επιγραφή και το τόξο στην Αγίου Μηνά πριν μπείτε. Μέσα ακολουθήστε τους κανόνες του μουσείου.",
+      "zh": "入馆前在圣米纳街拍入口拱门和馆名，馆内按展厅规定拍摄。"
+    },
+    "visit": {
+      "en": "Follow the galleries in order so the wartime material has the context of the earlier community history. Keep large luggage outside the museum.",
+      "el": "Ακολουθήστε τις αίθουσες στη σειρά ώστε οι ενότητες του πολέμου να συνδέονται με την προηγούμενη ιστορία της κοινότητας. Αφήστε τις μεγάλες αποσκευές εκτός μουσείου.",
+      "zh": "按展厅顺序走，先了解社群生活，再看战时展区。大件行李请另行寄存，馆内不接收大包。"
+    },
+    "detail": {
+      "en": "Notice how photographs and family objects sit alongside city records. Together they connect Sephardic life with the places you can still find in central Thessaloniki.",
+      "el": "Δείτε τις φωτογραφίες και τα οικογενειακά αντικείμενα δίπλα στα αρχεία. Συνδέουν τη σεφαραδίτικη ζωή με τόπους που σώζονται στο κέντρο.",
+      "zh": "把家庭物件、照片与城市档案放在一起看，塞法迪社群的历史就能和市中心还找得到的地方联系起来。"
+    }
+  },
+  "white-tower": {
+    "name": {
+      "en": "White Tower",
+      "el": "Λευκός Πύργος",
+      "zh": "塞萨洛尼基白塔"
+    },
+    "area": "waterfront",
+    "kind": "museum",
+    "address": "Λεωφόρος Νίκης",
+    "tip": {
+      "en": "Walk around the base from the promenade, then follow the exhibition floors up the tower. At the top, look back toward the waterfront curve and Ano Poli.",
+      "el": "Κάντε τον γύρο της βάσης από την παραλία και ανεβείτε στους εκθεσιακούς ορόφους. Από ψηλά δείτε την καμπύλη της παραλίας και την Άνω Πόλη.",
+      "zh": "沿海滨绕塔底走一圈，再顺着展览逐层上楼，登顶时回望弯曲的滨海步道和山坡上的上城区。"
+    },
+    "image": {
+      "src": "/gallery/nearby/white-tower.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:WhiteTowerThessaloniki_%283%29.JPG"
+    },
+    "history": {
+      "en": "An Ottoman-era waterfront fortification now houses an exhibition on Thessaloniki. The cylindrical plan determines how visitors climb floor by floor.",
+      "el": "Η οθωμανική παραθαλάσσια οχύρωση στεγάζει πλέον έκθεση για τη Θεσσαλονίκη. Η κυλινδρική κάτοψη καθορίζει την ανάβαση από όροφο σε όροφο.",
+      "zh": "奥斯曼时期的海防塔现在布置着塞萨洛尼基城市展览，圆形塔身给逐层上行的动线定了形。"
+    },
+    "photo": {
+      "en": "From the promenade, frame the curve of the tower against the gulf. At the top look back along the waterfront.",
+      "el": "Από τον περίπατο βάλτε τον κυλινδρικό πύργο μπροστά στον Θερμαϊκό. Στην κορυφή κοιτάξτε κατά μήκος της παραλίας.",
+      "zh": "在海滨步道把圆塔放在海湾背景前，登顶再沿海岸线回拍。"
+    },
+    "visit": {
+      "en": "Do the exhibition on the way up and save the gulf view for the top. Leave extra time for the circular ascent instead of scheduling it as a quick photo stop.",
+      "el": "Δείτε την έκθεση ανεβαίνοντας και κρατήστε τη θέα για την κορυφή. Αφήστε χρόνο για την κυκλική ανάβαση.",
+      "zh": "沿展厅逐层上行，把海湾全景留到塔顶。塔内要沿楼梯上升，别只按路过拍照的时间来排。"
+    },
+    "detail": {
+      "en": "Each exhibition floor takes the shape of the tower’s round plan. At the top, compare the long waterfront with the rising street grid inland.",
+      "el": "Κάθε εκθεσιακός όροφος ακολουθεί την κυκλική κάτοψη. Στην κορυφή συγκρίνετε τη μακριά παραλία με τους δρόμους που ανεβαίνουν προς την πόλη.",
+      "zh": "每层展厅都跟随塔的圆形平面。登顶再对照绵长的海滨和朝城内爬升的街道网。"
+    }
+  },
+  "archaeological-museum": {
+    "name": {
+      "en": "Archaeological Museum of Thessaloniki",
+      "el": "Αρχαιολογικό Μουσείο Θεσσαλονίκης",
+      "zh": "塞萨洛尼基考古博物馆"
+    },
+    "area": "east",
+    "kind": "museum",
+    "address": "Μανόλη Ανδρόνικου 6",
+    "tip": {
+      "en": "Choose a few galleries in advance. The metalwork and burial displays reward a slow look at the small objects alongside the larger finds.",
+      "el": "Διαλέξτε εκ των προτέρων μερικές αίθουσες. Στις ενότητες μεταλλοτεχνίας και ταφής, δείτε προσεκτικά τα μικρά αντικείμενα δίπλα στα μεγάλα ευρήματα.",
+      "zh": "进馆前先挑几间展厅。看金工和墓葬展区时，给大型出土物旁边的小件饰品多留些时间。"
+    },
+    "image": {
+      "src": "/gallery/nearby/archaeological-museum.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Archaeological_Museum%2C_Thessaloniki%2C_Greece_%287457978664%29.jpg"
+    },
+    "history": {
+      "en": "The museum presents ancient Macedonia through objects from settlements and graves. A close look at jewellery and vessels gives context to the larger finds.",
+      "el": "Το μουσείο παρουσιάζει την αρχαία Μακεδονία μέσα από ευρήματα οικισμών και τάφων. Τα κοσμήματα και τα αγγεία συμπληρώνουν τα μεγάλα εκθέματα.",
+      "zh": "博物馆通过聚落和墓葬出土物呈现古代马其顿，细看首饰与器皿有助于理解大型展品。"
+    },
+    "photo": {
+      "en": "Use the entrance forecourt for the building. In permitted galleries, move slightly off-axis to reduce case reflections.",
+      "el": "Χρησιμοποιήστε τον προαύλιο χώρο για το κτίριο. Όπου επιτρέπεται, φωτογραφίστε τις προθήκες λοξά για λιγότερες αντανακλάσεις.",
+      "zh": "馆前院落适合拍建筑，允许拍摄的展厅可稍稍侧站，减少玻璃展柜反光。"
+    },
+    "visit": {
+      "en": "Pick a collection first, such as ancient Macedonian gold or funerary finds, and compare small objects in adjacent displays rather than rushing through every hall.",
+      "el": "Διαλέξτε πρώτα μια συλλογή, όπως τον μακεδονικό χρυσό ή τα ταφικά ευρήματα. Συγκρίνετε μικρά αντικείμενα σε γειτονικές προθήκες.",
+      "zh": "先挑一个主题，比如马其顿黄金或墓葬出土物，在相邻展柜里比较小件器物，别赶着扫完整座馆。"
+    },
+    "detail": {
+      "en": "Compare a finely worked vessel or piece of jewellery with the larger objects nearby. The scale change is a good way to see the skill of individual makers.",
+      "el": "Συγκρίνετε ένα λεπτοδουλεμένο αγγείο ή κόσμημα με τα μεγαλύτερα ευρήματα δίπλα του. Η αλλαγή κλίμακας δείχνει τη δεξιοτεχνία των τεχνιτών.",
+      "zh": "在大件出土物旁找一件细作器皿或首饰，两种尺度并着看，更能看出工匠的手艺。"
+    }
+  },
+  "byzantine-culture-museum": {
+    "name": {
+      "en": "Museum of Byzantine Culture",
+      "el": "Μουσείο Βυζαντινού Πολιτισμού",
+      "zh": "拜占庭文化博物馆"
+    },
+    "area": "east",
+    "kind": "museum",
+    "address": "Λεωφόρος Στρατού 2",
+    "tip": {
+      "en": "Move from early Christian interiors toward later galleries, pausing to compare mosaics, wall painting and objects from daily life.",
+      "el": "Προχωρήστε από τους παλαιοχριστιανικούς χώρους στις νεότερες ενότητες και συγκρίνετε ψηφιδωτά, τοιχογραφίες και αντικείμενα καθημερινής ζωής.",
+      "zh": "从早期基督教展厅一路走到后期展区，对照看镶嵌画、壁画和日常用品在不同时期的变化。"
+    },
+    "image": {
+      "src": "/gallery/nearby/byzantine-culture-museum.webp",
+      "file": "https://tripbucket.com/dreams/dream/visit-museum-of-byzantine-culture-thessaloniki-greece/"
+    },
+    "history": {
+      "en": "The museum covers Byzantine life in the region through mosaics, painting, inscriptions and domestic objects. Its galleries make it easy to compare different settings.",
+      "el": "Το μουσείο παρουσιάζει τη βυζαντινή ζωή μέσα από ψηφιδωτά, ζωγραφική, επιγραφές και καθημερινά αντικείμενα. Οι αίθουσες βοηθούν στη σύγκριση διαφορετικών χρήσεων.",
+      "zh": "馆藏镶嵌画、绘画、铭文和日用品呈现当地拜占庭社会，展厅动线便于对照不同场景。"
+    },
+    "photo": {
+      "en": "From Stratou Avenue, frame the entrance court and the low horizontal façade before entering.",
+      "el": "Από τη λεωφόρο Στρατού καδράρετε το προαύλιο της εισόδου και τη χαμηλή οριζόντια όψη.",
+      "zh": "进馆前从斯特拉图大道一侧把入口院落与低矮的水平立面一起拍下。"
+    },
+    "visit": {
+      "en": "Pair a room of mosaics with a gallery of domestic objects. The contrast makes it easier to see how public worship and private life shared techniques.",
+      "el": "Συνδυάστε μια αίθουσα ψηφιδωτών με μια αίθουσα καθημερινών αντικειμένων για να δείτε τις κοινές τεχνικές στη λατρεία και την ιδιωτική ζωή.",
+      "zh": "把镶嵌画展厅和生活器物展厅放在一起参观，比较公共礼拜与日常生活中共用的材料和技法。"
+    },
+    "detail": {
+      "en": "Set a wall painting beside a mosaic in your mind, then notice how each medium builds colour and outline differently in the galleries.",
+      "el": "Συγκρίνετε μία τοιχογραφία με ένα ψηφιδωτό και δείτε πώς τα δύο μέσα σχηματίζουν διαφορετικά το χρώμα και το περίγραμμα.",
+      "zh": "挑一面壁画和一幅镶嵌画对照，在展厅里看两种材料分别如何构成色块与轮廓。"
+    }
+  },
+  "ote-tower": {
+    "name": {
+      "en": "OTE Tower",
+      "el": "Πύργος ΟΤΕ",
+      "zh": "OTE 通信塔"
+    },
+    "area": "east",
+    "kind": "exhibit",
+    "address": "Εγνατία 154",
+    "tip": {
+      "en": "Look up from the fairgrounds to see the upper viewing room on the slender shaft. Plan interior time around the venue’s service schedule.",
+      "el": "Από τον χώρο της έκθεσης δείτε την αίθουσα θέας στην κορυφή του λεπτού κορμού. Προγραμματίστε την είσοδο ανάλογα με το ωράριο του χώρου.",
+      "zh": "在会展区抬头看细长塔身支起的顶部观景厅，想上楼就按场地营业时间安排。"
+    },
+    "image": {
+      "src": "/gallery/nearby/ote-tower.webp",
+      "file": "https://en.wikipedia.org/wiki/File:OTE_Telecom_tower.jpg"
+    },
+    "history": {
+      "en": "The fairground tower belongs to Thessaloniki’s modern skyline. The elevated viewing floor sits above a slender concrete shaft.",
+      "el": "Ο πύργος της Διεθνούς Έκθεσης ανήκει στον σύγχρονο ορίζοντα της πόλης. Ο χώρος θέας στηρίζεται σε λεπτό κορμό από σκυρόδεμα.",
+      "zh": "会展区的通信塔是现代城市天际线的一部分，观景层由细长的混凝土塔身支起。"
+    },
+    "photo": {
+      "en": "Back away within the public fairground approach to fit both the antenna and the tower base into a vertical shot.",
+      "el": "Στην ελεύθερη πρόσβαση της Έκθεσης κάντε πίσω για κατακόρυφο κάδρο με βάση και κεραία.",
+      "zh": "在会展区公共入口一带向后退，用竖幅同时收入塔基和天线。"
+    },
+    "visit": {
+      "en": "Look at the tower from the fairground approach before going up. Keep time for the viewing floor if you want to see more than one side of the city.",
+      "el": "Δείτε τον πύργο από την πρόσβαση της Έκθεσης πριν ανεβείτε. Αφήστε χρόνο στον χώρο θέας για περισσότερες πλευρές της πόλης.",
+      "zh": "先在会展区入口外看塔身，再上观景层。想看到城市不同方向，就给旋转观景层多留一点时间。"
+    },
+    "detail": {
+      "en": "The narrow shaft makes the elevated room look wide by comparison. A view from the ground explains why it reads so differently from the other city towers.",
+      "el": "Ο λεπτός κορμός κάνει την υπερυψωμένη αίθουσα να φαίνεται πλατύτερη. Από το έδαφος φαίνεται γιατί ο πύργος διαφέρει από τους άλλους της πόλης.",
+      "zh": "细塔身衬得上方观景层更宽，从地面仰看就明白它为何与城里其他塔楼有不同的轮廓。"
+    }
+  },
+  "umbrellas": {
+    "name": {
+      "en": "The Umbrellas by George Zongolopoulos",
+      "el": "Ομπρέλες Ζογγολόπουλου",
+      "zh": "佐戈洛普洛斯雨伞雕塑"
+    },
+    "area": "waterfront",
+    "kind": "outside",
+    "address": "Νέα Παραλία",
+    "tip": {
+      "en": "Approach along the waterfront until the cluster of thin stems lines up against the sea. Walk past and look back for a different arrangement of the umbrellas.",
+      "el": "Πλησιάστε από την παραλία ώσπου τα λεπτά στηρίγματα να φανούν με φόντο τη θάλασσα. Προσπεράστε το γλυπτό και γυρίστε για μια άλλη σύνθεση.",
+      "zh": "沿海滨走到细长伞杆刚好以海面为背景的位置，经过雕塑后再回头，伞面的组合又变了。"
+    },
+    "image": {
+      "src": "/gallery/nearby/umbrellas.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Umbrellas_in_Thessaloniki_%28art%29.jpg"
+    },
+    "history": {
+      "en": "George Zongolopoulos’s sculpture stands on the waterfront as a group of steel umbrellas on slim supports. Its outline changes as you walk past.",
+      "el": "Το γλυπτό του Γιώργου Ζογγολόπουλου αποτελείται από μεταλλικές ομπρέλες σε λεπτά στηρίγματα. Η σιλουέτα αλλάζει καθώς περπατάτε.",
+      "zh": "乔治·佐戈洛普洛斯把一组钢制雨伞架在细杆上，人在步道上移动，伞面的排列也跟着变化。"
+    },
+    "photo": {
+      "en": "Walk past until the stems separate visually, then turn back for an outline against the water.",
+      "el": "Προσπεράστε ώσπου να διαχωρίζονται οπτικά τα στηρίγματα και γυρίστε προς το γλυπτό με φόντο τη θάλασσα.",
+      "zh": "走过雕塑，等几根伞杆在视线里分开后回身，以海面作背景。"
+    },
+    "visit": {
+      "en": "Walk past the sculpture before stopping for photos. Looking back from the other side separates the fine stems and gives the umbrella shapes more space.",
+      "el": "Προσπεράστε το γλυπτό πριν φωτογραφίσετε. Από την άλλη πλευρά ξεχωρίζουν τα λεπτά στηρίγματα και οι ομπρέλες.",
+      "zh": "先走过雕塑再回头拍。换到另一侧后细杆不会挤在一起，伞面也更好辨认。"
+    },
+    "detail": {
+      "en": "The sculpture changes from a dense cluster to distinct silhouettes depending on where the umbrellas overlap against the gulf.",
+      "el": "Το γλυπτό άλλοτε φαίνεται πυκνό και άλλοτε διακρίνεται σε ξεχωριστές σιλουέτες, ανάλογα με την επικάλυψη των ομπρελών μπροστά στον Θερμαϊκό.",
+      "zh": "伞在海湾背景前互相重叠时像一组密集图形，从侧面移开几步就能看到一把把分明的轮廓。"
+    }
+  },
+  "alexander-statue": {
+    "name": {
+      "en": "Alexander the Great Monument",
+      "el": "Άγαλμα Μεγάλου Αλεξάνδρου",
+      "zh": "亚历山大大帝骑马雕像"
+    },
+    "area": "waterfront",
+    "kind": "outside",
+    "address": "Νέα Παραλία",
+    "tip": {
+      "en": "Walk around the equestrian monument to see the horse’s profile against the gulf and the accompanying shield display from the promenade.",
+      "el": "Περπατήστε γύρω από το έφιππο μνημείο για το προφίλ του αλόγου με φόντο τον Θερμαϊκό και τις ασπίδες δίπλα στον περίπατο.",
+      "zh": "绕骑马雕像走一圈，从海湾背景下看马的侧面，也留意步道旁配套布置的盾牌。"
+    },
+    "image": {
+      "src": "/gallery/nearby/alexander-statue.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Equestrian_statue_of_Alexander_the_Great_in_Thessaloniki.jpg"
+    },
+    "history": {
+      "en": "The equestrian monument presents Alexander and his horse on the waterfront, with a grouping of shields nearby that extends the subject into the promenade.",
+      "el": "Το έφιππο μνημείο παρουσιάζει τον Αλέξανδρο και το άλογό του στην παραλία, με ομάδα ασπίδων δίπλα στον περίπατο.",
+      "zh": "海滨骑马像表现亚历山大与坐骑，旁边成组的盾牌把纪念主题延展到步道。"
+    },
+    "photo": {
+      "en": "Use the seaward side of the plinth for the horse’s profile, and a second frame for the shield group.",
+      "el": "Από την πλευρά της θάλασσας φωτογραφίστε το προφίλ του αλόγου και σε δεύτερο κάδρο τις ασπίδες.",
+      "zh": "绕到基座靠海的一侧拍马的侧影，再专门给盾牌群留一张。"
+    },
+    "visit": {
+      "en": "Circle the monument once, then walk over to the shields. Use the promenade edge rather than climbing onto the base.",
+      "el": "Κάντε τον γύρο του μνημείου και μετά κατευθυνθείτε στις ασπίδες. Μείνετε στον περίπατο χωρίς να ανεβείτε στο βάθρο.",
+      "zh": "先绕雕像一圈，再走到盾牌群旁边。沿海滨步道取景，别踩上基座。"
+    },
+    "detail": {
+      "en": "See the horse, rider and separate shield grouping as parts of one composition. The long promenade gives space to see them from different sides.",
+      "el": "Δείτε το άλογο, τον αναβάτη και τις ασπίδες ως μέρη μιας σύνθεσης. Ο παραλιακός περίπατος δίνει χώρο για διαφορετικές οπτικές γωνίες.",
+      "zh": "把马、骑士和旁边的盾牌群当作同一组纪念作品来看，沿宽步道可以绕到几个不同的视角。"
+    }
+  },
+  "cinema-museum": {
+    "name": {
+      "en": "Thessaloniki Cinema Museum",
+      "el": "Μουσείο Κινηματογράφου Θεσσαλονίκης",
+      "zh": "塞萨洛尼基电影博物馆"
+    },
+    "area": "waterfront",
+    "kind": "museum",
+    "address": "Αποθήκη Α, Προβλήτα Α",
+    "tip": {
+      "en": "Walk onto Pier A and look for Warehouse A. Inside, trace the story of Greek cinema through equipment, posters and moving-image material.",
+      "el": "Μπείτε στην πρώτη προβλήτα και αναζητήστε την Αποθήκη Α. Στο εσωτερικό ακολουθήστε την ιστορία του ελληνικού σινεμά μέσα από εξοπλισμό, αφίσες και κινούμενη εικόνα.",
+      "zh": "走上第一码头找 A 仓库，进馆顺着放映设备、海报和影像材料了解希腊电影的发展。"
+    },
+    "image": {
+      "src": "/gallery/nearby/cinema-museum.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7_-_%CE%9C%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE%BF_%CE%9A%CE%B9%CE%BD%CE%B7%CE%BC%CE%B1%CF%84%CE%BF%CE%B3%CF%81%CE%AC%CF%86%CE%BF%CF%85_0894.jpg"
+    },
+    "history": {
+      "en": "Warehouse A on Pier A has become a museum of Greek cinema. Posters, cameras and projection equipment connect the collection to the experience of watching films.",
+      "el": "Η Αποθήκη Α στην πρώτη προβλήτα στεγάζει το μουσείο του ελληνικού κινηματογράφου, με αφίσες, μηχανές λήψης και προβολής.",
+      "zh": "第一码头的A仓库改为希腊电影博物馆，海报、摄影机和放映设备串起观影与制作的历史。"
+    },
+    "photo": {
+      "en": "On the pier, frame the warehouse entrance with an edge of the dock in view to show the building’s original setting.",
+      "el": "Στην προβλήτα καδράρετε την είσοδο της αποθήκης μαζί με την άκρη του λιμανιού.",
+      "zh": "站在码头上拍仓库入口，并留一段船埠边缘，交代建筑原来的港口环境。"
+    },
+    "visit": {
+      "en": "Look for the lantern and projection equipment after orienting yourself inside Warehouse A. Leave time to connect the objects with the film displays.",
+      "el": "Αφού προσανατολιστείτε στην Αποθήκη Α, αναζητήστε το μαγικό φανάρι και τα μηχανήματα προβολής. Συνδέστε τα αντικείμενα με τις κινηματογραφικές ενότητες.",
+      "zh": "进 A 仓库认清展线后，去找幻灯机和放映设备，再对照旁边的电影专题看它们的用途。"
+    },
+    "detail": {
+      "en": "The original warehouse setting and projection equipment show two uses of the same building: storage at the port and exhibition today.",
+      "el": "Η παλιά αποθήκη και ο εξοπλισμός προβολής δείχνουν δύο χρήσεις του κτιρίου, την αποθήκευση στο λιμάνι και τη σημερινή έκθεση.",
+      "zh": "把仓库原有空间和现在展出的放映设备放在一起看，能读出同一建筑从港口储存到电影展览的转变。"
+    }
+  },
+  "villa-bianca": {
+    "name": {
+      "en": "Casa Bianca Municipal Art Gallery",
+      "el": "Κάζα Μπιάνκα – Δημοτική Πινακοθήκη",
+      "zh": "比安卡别墅市立美术馆"
+    },
+    "area": "east",
+    "kind": "exhibit",
+    "address": "Βασιλίσσης Όλγας 180",
+    "tip": {
+      "en": "Look at the balconies and roof details from the garden before seeing the art collection. The rooms retain the scale of a residence.",
+      "el": "Από τον κήπο δείτε τα μπαλκόνια και τις λεπτομέρειες της στέγης πριν από τη συλλογή. Οι αίθουσες διατηρούν την κλίμακα κατοικίας.",
+      "zh": "进馆前先在花园里看阳台和屋顶细部，走进陈列室还能感受到原住宅的房间尺度。"
+    },
+    "image": {
+      "src": "/gallery/nearby/villa-bianca.webp",
+      "file": "https://commons.wikimedia.org/wiki/File:Casa_Bianca_Thessaloniki.jpg"
+    },
+    "history": {
+      "en": "The early twentieth-century Villa Fernandez is now a municipal gallery. Its balcony and roof details still read as part of a private residence.",
+      "el": "Η Βίλα Φερνάντες των αρχών του 20ού αιώνα στεγάζει σήμερα δημοτική πινακοθήκη. Τα μπαλκόνια και η στέγη θυμίζουν την αρχική κατοικία.",
+      "zh": "20世纪初的费尔南德斯别墅现为市立美术馆，阳台和屋顶细节仍保有私人住宅的尺度。"
+    },
+    "photo": {
+      "en": "Take a diagonal view from the garden, where the balcony and the changing outline of the roof are both visible.",
+      "el": "Από τον κήπο πάρτε λοξό κάδρο ώστε να φαίνονται μαζί το μπαλκόνι και το περίγραμμα της στέγης.",
+      "zh": "在花园里斜拍，把阳台和高低起伏的屋顶边缘一同收入。"
+    },
+    "visit": {
+      "en": "Walk the garden approach before entering so you can recognise the former house in the gallery layout. Keep time for both the building and the show.",
+      "el": "Περπατήστε πρώτα στον κήπο για να αναγνωρίσετε την παλιά κατοικία στη διάταξη της πινακοθήκης. Αφιερώστε χρόνο στο κτίριο και στην έκθεση.",
+      "zh": "先进花园绕一下再入馆，能更容易从展厅格局看出原住宅的用途。建筑和展览各留一点时间。"
+    },
+    "detail": {
+      "en": "The gallery still has rooms on a domestic scale. Look at transitions between rooms as well as the balcony and roof details visible outside.",
+      "el": "Οι αίθουσες της πινακοθήκης διατηρούν την οικιακή κλίμακα. Δείτε τα περάσματα ανάμεσα στα δωμάτια και τις λεπτομέρειες του μπαλκονιού και της στέγης.",
+      "zh": "画廊房间仍是住宅尺度。除了外侧阳台和屋顶，顺便看看几个小展厅之间原住宅的过渡空间。"
+    }
+  }
+}

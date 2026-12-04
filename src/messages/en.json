@@ -121,13 +121,13 @@
     "park": "Open ramparts & viewing area",
     "parkTime": "Open around the clock, free of charge",
     "tower": "Tower interior (managed visits)",
-    "towerTime": "Via Hellenic Heritage: full €5 / reduced €3; Friday by reservation. Days & hours vary — confirm with the Ephorate.",
+    "towerTime": "Apr 1–May 31: 08:00–19:00. Jun 1–Oct 31: 10:00–17:00. Closed Tuesdays in both periods. Nov 1–Mar 31: Fridays by appointment.",
     "bestTime": "Best Time to Visit",
     "bestTimeSpring": "Spring: Pleasant weather, clear atmosphere",
     "bestTimeSummer": "Summer: Cooler at morning and sunset, avoid midday heat",
     "bestTimeAutumn": "Autumn: Mild weather, ideal for walking",
     "bestTimeWinter": "Winter: Fewer tourists, clear views",
-    "tip": "No ticket is required for the open ramparts and the exterior viewing area of the tower, which are freely accessible at any time. Entry into the tower interior is organised by the Hellenic Heritage organisation and follows its own arrangement (full ticket €5, reduced €3; on Fridays visits are by reservation). The exact days and hours for interior access can change, so confirm with the Ephorate of Antiquities of Thessaloniki City before travelling. Daylight visits are recommended, as the area has limited lighting after dark."
+    "tip": "The exterior viewing area is free and open around the clock. The Ephorate of Antiquities of Thessaloniki City handles winter appointments at +30 2313 310400–401. In the summer season, last entry is 20 minutes before closing. Daylight visits are best for walking the ramparts."
   },
   "tickets": {
     "title": "Admission Information",
@@ -135,8 +135,8 @@
     "parkPrice": "Free — no ticket needed",
     "parking": "Parking",
     "parkingPrice": "Limited free roadside spaces on the approach roads; paid car parks in the centre",
-    "guided": "Tower interior (Hellenic Heritage)",
-    "guidedPrice": "Full €5 / reduced €3; Friday visits by reservation — confirm days & hours with the Ephorate of Antiquities of Thessaloniki City"
+    "guided": "Tower interior",
+    "guidedPrice": "Full €5 / reduced €3."
   },
   "transport": {
     "title": "Location & How to Reach Trigonion Tower in Thessaloniki",
@@ -262,7 +262,7 @@
   },
   "reviews": {
     "title": "Visitor Reviews",
-    "declaration": "This site does not host visitor reviews. Ratings and individual reviews can be viewed on Google Maps via the link below — we link to Google Maps rather than reproducing its content.",
+    "declaration": "Read the latest ratings and visitor reviews on Google Maps.",
     "moreReviews": "View reviews on Google Maps",
     "items": []
   },
@@ -290,11 +290,11 @@
       },
       {
         "q": "What are the opening hours of Trigonion Tower?",
-        "a": "The open ramparts and the exterior viewing area are accessible around the clock and free of charge. Entry into the tower interior is organised by the Hellenic Heritage organisation and follows its own schedule (full ticket €5, reduced €3; visits on Fridays are by reservation). The exact days and hours for interior access can change, so reconfirm with the Ephorate of Antiquities of Thessaloniki City before travelling."
+        "a": "The exterior viewing area is free and open around the clock. The Ephorate of Antiquities of Thessaloniki City handles winter appointments at +30 2313 310400–401. In the summer season, last entry is 20 minutes before closing. Daylight visits are best for walking the ramparts. Apr 1–May 31: 08:00–19:00. Jun 1–Oct 31: 10:00–17:00. Closed Tuesdays in both periods. Nov 1–Mar 31: Fridays by appointment. Full €5 / reduced €3."
       },
       {
         "q": "Is Trigonion Tower free to visit?",
-        "a": "The open ramparts and the exterior viewing area of the tower are freely accessible at any time and need no ticket. Entry into the tower interior is organised by the Hellenic Heritage organisation and carries a charge (full ticket €5, reduced €3; on Fridays visits are by reservation). Because the interior arrangement can change, confirm the current days and hours with the Ephorate of Antiquities of Thessaloniki City before you travel."
+        "a": "The exterior viewing area is free and open around the clock. The Ephorate of Antiquities of Thessaloniki City handles winter appointments at +30 2313 310400–401. In the summer season, last entry is 20 minutes before closing. Daylight visits are best for walking the ramparts. Apr 1–May 31: 08:00–19:00. Jun 1–Oct 31: 10:00–17:00. Closed Tuesdays in both periods. Nov 1–Mar 31: Fridays by appointment. Full €5 / reduced €3."
       },
       {
         "q": "Where can I park near Trigonion Tower?",
