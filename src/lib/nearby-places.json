@@ -26,6 +26,16 @@
       "en": "From the uphill approach, frame the gateway between the stone walls before entering the courtyard.",
       "el": "Από την ανηφορική πρόσβαση καδράρετε την πύλη ανάμεσα στα τείχη, πριν μπείτε στην αυλή.",
       "zh": "在上坡的入口外，把墙体与正门一起拍下，再进院看监狱部分。"
+    },
+    "visit": {
+      "en": "Start at the fortified gate before going into the prison wing. Do the uphill stretch in the morning and keep time for the return along the wall.",
+      "el": "Αρχίστε από την οχυρωμένη πύλη πριν μπείτε στην πτέρυγα της φυλακής. Κάντε την ανηφόρα το πρωί και κρατήστε χρόνο για την επιστροφή δίπλα στο τείχος.",
+      "zh": "上午上坡到堡垒，先从正门辨认外墙与门洞，再去看监狱翼楼。回程留点时间沿城墙慢走。"
+    },
+    "detail": {
+      "en": "Compare the large external defensive masonry with the narrow openings of the prison buildings. The change in scale shows how the fortress was reused.",
+      "el": "Συγκρίνετε την ογκώδη εξωτερική οχύρωση με τα στενά ανοίγματα των κτιρίων της φυλακής. Η κλίμακα δείχνει την αλλαγή χρήσης.",
+      "zh": "对照外侧厚重的防御墙体和监狱楼狭小的开口，空间尺度的变化正是堡垒后来改作监狱的线索。"
     }
   },
   "vlatadon-monastery": {
@@ -55,6 +65,16 @@
       "en": "From the courtyard edge, compose the tiled roofs with the city below. Leave the church doorway clear.",
       "el": "Από την άκρη της αυλής καδράρετε τις κεραμοσκεπές με την πόλη στο βάθος, αφήνοντας ελεύθερη την είσοδο.",
       "zh": "在院子边缘把瓦屋顶和下方城区拍进同一画面，给教堂出入口留出通道。"
+    },
+    "visit": {
+      "en": "Give yourself two stops here, first at the overlook and then at the main church. Keep the courtyard portion of the visit flexible around worship.",
+      "el": "Χωρίστε τη στάση στα δύο, πρώτα στο σημείο θέας και έπειτα στο καθολικό. Προσαρμόστε την επίσκεψη στην αυλή στις ακολουθίες.",
+      "zh": "把修道院分两站慢看，先在院边看屋顶与港湾，再进主教堂。碰上礼拜，就把时间留给院景与外墙。"
+    },
+    "detail": {
+      "en": "Look at how the church and the places for daily life are gathered around the courtyard, then compare that sheltered space with the open view over the city.",
+      "el": "Δείτε πώς ο ναός και οι χώροι της καθημερινής ζωής συγκεντρώνονται γύρω από την αυλή, πριν συγκρίνετε τον περίκλειστο χώρο με τη θέα της πόλης.",
+      "zh": "看主教堂和日常活动空间如何围绕庭院布置，再对比院内的围合感与向城区敞开的视野。"
     }
   },
   "hosios-david": {
@@ -84,6 +104,16 @@
       "en": "Back up within the forecourt for a frame of the low roof and entrance together.",
       "el": "Κάντε λίγα βήματα πίσω στην αυλή για να χωρέσουν η χαμηλή στέγη και η είσοδος στο ίδιο κάδρο.",
       "zh": "在小院内向后退几步，把低屋顶和门廊装入同一画面。"
+    },
+    "visit": {
+      "en": "Save the apse for last. Pause at the entrance so your eyes adjust and then look for the mosaic’s figures against the darker interior.",
+      "el": "Κρατήστε την αψίδα για το τέλος. Σταθείτε στην είσοδο ώσπου να συνηθίσουν τα μάτια και μετά αναζητήστε τις μορφές του ψηφιδωτού.",
+      "zh": "把后殿留到最后。进门先站一会儿适应光线，再在较暗的室内辨认镶嵌画里的人物。"
+    },
+    "detail": {
+      "en": "The apse mosaic uses the curve of the wall as part of the composition. Watch how the figures follow the half-dome instead of a flat picture plane.",
+      "el": "Το ψηφιδωτό αξιοποιεί την καμπύλη της αψίδας. Οι μορφές ακολουθούν το ημιθόλιο σαν μέρος της αρχιτεκτονικής.",
+      "zh": "后殿镶嵌画借用了墙体曲面。观察人物怎样顺着半穹顶排开，画面和建筑在这里是连在一起的。"
     }
   },
   "anna-paleologina-gate": {
@@ -113,6 +143,16 @@
       "en": "Shoot toward the inner face of the arch from the side of the passage, clear of anyone walking through.",
       "el": "Φωτογραφίστε την εσωτερική όψη του τόξου από το πλάι, αφήνοντας ελεύθερη τη δίοδο.",
       "zh": "从门洞侧面拍内侧石拱，避开正中供行人通过的路线。"
+    },
+    "visit": {
+      "en": "Read the gate from both sides. On the inside, turn around to see how its narrow passage interrupts the line of the wall.",
+      "el": "Δείτε την πύλη και από τις δύο πλευρές. Από μέσα γυρίστε για να δείτε πώς η στενή δίοδος διακόπτει τη γραμμή του τείχους.",
+      "zh": "门洞值得从两侧各看一次。走到城内回头，就能看清狭窄通道怎样切进整段城墙。"
+    },
+    "detail": {
+      "en": "At the threshold, follow the arch stones outward until they meet the straight courses of the wall, then notice how the passage aligns with the street.",
+      "el": "Στο κατώφλι ακολουθήστε τις πέτρες του τόξου ως τις οριζόντιες σειρές του τείχους και δείτε πώς η δίοδος συνεχίζει τον δρόμο.",
+      "zh": "站到门槛边，沿拱石看到它与城墙平砌石层相接的位置，再观察门洞如何顺接街道。"
     }
   },
   "thessaloniki-walls": {
@@ -142,6 +182,16 @@
       "en": "Find a bend in the public path where the wall recedes diagonally. Include one tower for scale.",
       "el": "Στη στροφή του δημόσιου μονοπατιού καδράρετε διαγώνια το τείχος με έναν πύργο για κλίμακα.",
       "zh": "在公共步道的转弯处取景，让墙体沿斜线向远处延伸，并纳入一座城塔作为尺度参照。"
+    },
+    "visit": {
+      "en": "Pick one stretch beside the public path instead of attempting the entire surviving circuit. Look closely where masonry changes between sections.",
+      "el": "Διαλέξτε ένα τμήμα δίπλα στο δημόσιο μονοπάτι. Προσέξτε τα σημεία όπου αλλάζει η τοιχοποιία.",
+      "zh": "选公共步道旁的一段细看即可。经过墙体接缝时停一下，比较石块大小和排列的变化。"
+    },
+    "detail": {
+      "en": "A projecting tower changes what can be seen along the wall. View the angle from the public side to understand that defensive advantage.",
+      "el": "Ένας προεξέχων πύργος αλλάζει το οπτικό πεδίο κατά μήκος του τείχους. Δείτε τη γωνία από τη δημόσια πλευρά για να καταλάβετε το αμυντικό πλεονέκτημα.",
+      "zh": "一座向外突出的城塔改变了沿墙的视线。从公共步道看突出部分与墙身形成的角度，就明白这种防御布置的用处。"
     }
   },
   "agios-nikolaos-orphanos": {
@@ -171,6 +221,16 @@
       "en": "Use the courtyard path to frame the low roof and garden. Keep the flash off around the frescoes.",
       "el": "Από το μονοπάτι της αυλής πλαισιώστε τη χαμηλή στέγη με τον κήπο. Κρατήστε κλειστό το φλας κοντά στις τοιχογραφίες.",
       "zh": "在院内小径把低屋顶与花园一同取景，靠近壁画时关掉闪光灯。"
+    },
+    "visit": {
+      "en": "Leave time to look at the frescoes in sequence instead of stopping at the first panel. Visit quietly and give worshippers room.",
+      "el": "Δώστε χρόνο στη διαδοχή των τοιχογραφιών. Κινηθείτε ήσυχα και αφήστε χώρο στους πιστούς.",
+      "zh": "别只停在第一幅壁画前，留点时间按墙面顺序看完整组。参观时放轻脚步，给礼拜者让出空间。"
+    },
+    "detail": {
+      "en": "The small exterior keeps the height of the painted interior a surprise. Once inside, look for how successive scenes are arranged in horizontal bands.",
+      "el": "Η χαμηλή όψη κρύβει το ύψος του ζωγραφισμένου εσωτερικού. Μέσα δείτε πώς οι σκηνές διατάσσονται σε οριζόντιες ζώνες.",
+      "zh": "外面看起来不高，进去后视线会被成组壁画带向上方。留意不同场景怎样按水平画带排列。"
     }
   },
   "byzantine-bath": {
@@ -200,6 +260,16 @@
       "en": "Frame the entrance from the lane with neighbouring houses still in view, to show the building’s scale.",
       "el": "Από το στενό καδράρετε την είσοδο μαζί με τα γειτονικά σπίτια για να φανεί η κλίμακα.",
       "zh": "在巷道中把入口与邻房一起拍下，能看出浴场嵌在街区里的真实尺度。"
+    },
+    "visit": {
+      "en": "Follow the order of the rooms. Compare the room scale before and after the warm section and look up for the roof openings.",
+      "el": "Ακολουθήστε τη διαδοχή των χώρων. Συγκρίνετε το μέγεθος των δωματίων γύρω από το χλιαρό τμήμα και δείτε τα ανοίγματα της στέγης.",
+      "zh": "按浴场的房间顺序走，比较暖身区前后空间的大小，再抬头找屋顶采光孔。"
+    },
+    "detail": {
+      "en": "The small roof openings explain how light entered rooms with limited outside walls. The changing ceiling height helps you distinguish the bathing spaces.",
+      "el": "Τα μικρά ανοίγματα της στέγης φωτίζουν τους εσωτερικούς χώρους. Οι αλλαγές στο ύψος βοηθούν να διακρίνετε τα διαφορετικά δωμάτια.",
+      "zh": "屋顶小孔让外墙开窗有限的房间也能进光。看天花高度的变化，可以辨认不同的沐浴空间。"
     }
   },
   "pasha-gardens": {
@@ -229,6 +299,16 @@
       "en": "From the path beside a stone opening, use the rough edge as a foreground frame for the planted slope.",
       "el": "Από το μονοπάτι πλάι σε ένα πέτρινο άνοιγμα χρησιμοποιήστε την αδρή ακμή ως πλαίσιο για τη φυτεμένη πλαγιά.",
       "zh": "在石洞旁的步道上，把粗糙的洞口边缘当作前景，框住后方的植被坡面。"
+    },
+    "visit": {
+      "en": "This is a better short stop on the way downhill from the walls. Walk around a stone structure before moving on to see how its openings line up.",
+      "el": "Σταματήστε για λίγο κατεβαίνοντας από τα τείχη. Κάντε τον γύρο μιας πέτρινης κατασκευής για να δείτε τη διάταξη των ανοιγμάτων.",
+      "zh": "从城墙下坡顺路来最省力。选一座石构筑物绕一圈，看洞口从不同角度如何对齐。"
+    },
+    "detail": {
+      "en": "Look for gaps in the rough stonework where planted ground shows through. These small views make the structures feel part of the slope.",
+      "el": "Αναζητήστε ανοίγματα ανάμεσα στις αδρές πέτρες από όπου φαίνεται η φυτεμένη πλαγιά. Έτσι οι κατασκευές εντάσσονται στο τοπίο.",
+      "zh": "找找粗石之间露出植被的孔隙。几处小小的透景，让构筑物像是从坡地里长出来的。"
     }
   },
   "agia-aikaterini": {
@@ -258,6 +338,16 @@
       "en": "Walk around toward the sanctuary end and use side light to bring out the brick decoration.",
       "el": "Περπατήστε προς την πλευρά του ιερού και αξιοποιήστε τον πλάγιο φωτισμό για τον πλίνθινο διάκοσμο.",
       "zh": "绕到后殿一侧，用侧光拍出砖饰的凹凸。"
+    },
+    "visit": {
+      "en": "Do a slow outside circuit before approaching the entrance. Stop at the sanctuary end for the strongest contrast of brickwork and dome profiles.",
+      "el": "Κάντε αργά τον εξωτερικό γύρο πριν πλησιάσετε την είσοδο. Σταθείτε στο ιερό για τις αντιθέσεις της πλινθοδομής και των τρούλων.",
+      "zh": "进门前慢慢绕一圈。走到后殿一侧停下，这里最容易看出红砖纹样与几座穹顶的层次。"
+    },
+    "detail": {
+      "en": "Read the outer walls from bottom to top. The brick decoration becomes more intricate around the window arches and the roofline.",
+      "el": "Διαβάστε τις όψεις από κάτω προς τα πάνω. Η πλινθοδομή γίνεται πιο περίτεχνη γύρω από τα τόξα των παραθύρων και τη στέγη.",
+      "zh": "外墙由下往上看，窗拱和接近屋顶的位置砖饰更细密。"
     }
   },
   "profitis-ilias": {
@@ -287,6 +377,16 @@
       "en": "On the pavement below the church, tilt up just far enough to keep the base of the building under the domes.",
       "el": "Από το πεζοδρόμιο χαμηλότερα καδράρετε τους τρούλους μαζί με τη βάση του ναού.",
       "zh": "在教堂下方的人行道仰拍，保留建筑基座，让穹顶的层次更明显。"
+    },
+    "visit": {
+      "en": "Use the lower pavement for the overall profile and only then climb toward the church. The view from below shows how the domes step up.",
+      "el": "Δείτε πρώτα το περίγραμμα από το χαμηλό πεζοδρόμιο και μετά ανεβείτε στον ναό. Από κάτω φαίνονται καθαρά οι διαδοχικές στάθμες των τρούλων.",
+      "zh": "先在低处人行道看全貌，再上坡靠近教堂。从下方看，穹顶高低错落的关系最清楚。"
+    },
+    "detail": {
+      "en": "Use the smaller domes as reference points and look for the taller central one above them. The profile changes noticeably when you move uphill.",
+      "el": "Χρησιμοποιήστε τους μικρούς τρούλους ως σημεία αναφοράς και εντοπίστε τον κεντρικό ψηλότερα. Η σιλουέτα αλλάζει όσο ανεβαίνετε.",
+      "zh": "以小穹顶为参照向上找主穹顶，沿街上坡时能明显看到多层轮廓的变化。"
     }
   },
   "holy-archangels": {
@@ -316,6 +416,16 @@
       "en": "In the forecourt, frame the stairs and the edge of the building together to show its two levels.",
       "el": "Στον περίβολο καδράρετε μαζί τη σκάλα και την άκρη του κτιρίου ώστε να φανούν τα δύο επίπεδα.",
       "zh": "在院中横拍，把台阶与建筑侧边同时纳入，交代上下两层的关系。"
+    },
+    "visit": {
+      "en": "Approach from the uphill side of the neighbourhood and take the forecourt slowly. Use the stairs and lower level to read how the church fits the slope.",
+      "el": "Πλησιάστε από την ανηφορική πλευρά και περιηγηθείτε ήρεμα στον περίβολο. Η σκάλα και το χαμηλό επίπεδο δείχνουν πώς προσαρμόζεται ο ναός στην πλαγιά.",
+      "zh": "从街区上坡一侧接近，进院后慢一点。对照台阶与底层，就能看出建筑怎样顺着坡地布置。"
+    },
+    "detail": {
+      "en": "The slope exposes how the lower crypt and upper church are stacked. Look for the change in wall height as you walk from one side to the other.",
+      "el": "Η πλαγιά αποκαλύπτει τη διάταξη της κρύπτης κάτω από τον ναό. Παρατηρήστε την αλλαγή ύψους της όψης καθώς περνάτε από τη μία πλευρά στην άλλη.",
+      "zh": "坡地让地下圣室与上层教堂的叠置关系显现出来，从一侧走到另一侧，比较外墙露出的高度。"
     }
   },
   "alatza-imaret": {
@@ -345,6 +455,16 @@
       "en": "Rather than shoot straight on, step to the side of the porch so the row of domes stays visible behind it.",
       "el": "Μετακινηθείτε στο πλάι του προστώου ώστε να φαίνεται πίσω του η σειρά των τρούλων.",
       "zh": "站在门廊斜侧取景，让后方一排穹顶露出来。"
+    },
+    "visit": {
+      "en": "Allow time for both the exhibition and the building. Pause under the porch to compare its wide span with the smaller domed rooms behind it.",
+      "el": "Κρατήστε χρόνο για την έκθεση και το κτίριο. Σταθείτε στο προστώο και συγκρίνετε το πλάτος του με τους μικρότερους θολωτούς χώρους πίσω.",
+      "zh": "看展之外给建筑留点时间。站在门廊下，对照宽阔门廊与后方几个尺度更小的穹顶房间。"
+    },
+    "detail": {
+      "en": "Compare the wide porch, which addresses the street, with the separate interior rooms. The route helps explain how an Ottoman charitable complex could serve multiple functions.",
+      "el": "Συγκρίνετε το πλατύ προστώο προς τον δρόμο με τα χωριστά εσωτερικά δωμάτια. Η διάταξη δείχνει τις διαφορετικές χρήσεις του κοινωφελούς συγκροτήματος.",
+      "zh": "比较朝街展开的宽门廊与内部彼此分隔的厅室，这种布局能看出慈善建筑兼有多种用途。"
     }
   },
   "ataturk-museum": {
@@ -374,6 +494,16 @@
       "en": "From the public pavement, include the upper windows and the relationship of the house to the inclined street.",
       "el": "Από το δημόσιο πεζοδρόμιο καδράρετε τα πάνω παράθυρα μαζί με την κλίση του δρόμου.",
       "zh": "站在公共人行道上，把上层窗户与街道坡度一起收入照片。"
+    },
+    "visit": {
+      "en": "Leave the street façade until after the interior visit. Seeing the windows from the furnished rooms makes the exterior easier to read.",
+      "el": "Δείτε την όψη του δρόμου μετά την επίσκεψη. Τα παράθυρα των επιπλωμένων δωματίων βοηθούν να διαβάσετε την εξωτερική όψη.",
+      "zh": "先看有陈设的房间，再退到街上看立面。从屋里看过窗户的位置后，更容易理解这栋住宅的布局。"
+    },
+    "detail": {
+      "en": "The house is easiest to understand by following its domestic scale, from the rooms facing the street to the more sheltered interiors.",
+      "el": "Η οικιακή κλίμακα φαίνεται στη διαδρομή από τα δωμάτια του δρόμου προς τους πιο προστατευμένους εσωτερικούς χώρους.",
+      "zh": "从临街房间走到内侧较安静的房间，留意日常活动空间如何随着街道方向而变化。"
     }
   },
   "rotunda": {
@@ -403,6 +533,16 @@
       "en": "From the edge of the square, leave room for the minaret beside the round drum. Inside, aim upward from the centre.",
       "el": "Από την άκρη της πλατείας αφήστε χώρο για τον μιναρέ δίπλα στον κυλινδρικό όγκο. Μέσα σηκώστε τον φακό από το κέντρο.",
       "zh": "在广场边缘为圆形主体旁的宣礼塔留出画面，入内后再从大厅中央向上拍。"
+    },
+    "visit": {
+      "en": "Walk around the outside before going in so the minaret and the round drum make sense together. Indoors, spend a few minutes looking upward from the centre.",
+      "el": "Κάντε πρώτα τον γύρο για να δείτε μαζί τον μιναρέ και τον κυλινδρικό όγκο. Μέσα, αφιερώστε λίγα λεπτά κοιτάζοντας ψηλά από το κέντρο.",
+      "zh": "入内前先绕外侧看一圈，找宣礼塔和圆形主体的位置。进大厅后从中央抬头，给穹顶镶嵌画多留几分钟。"
+    },
+    "detail": {
+      "en": "Compare the solid Roman walls with the detailed mosaics above. The contrast is the clearest way to read the shift from the late Roman shell to the Christian interior.",
+      "el": "Συγκρίνετε τους συμπαγείς ρωμαϊκούς τοίχους με τα ψηφιδωτά ψηλά, για να διακρίνετε το υστερορωμαϊκό κέλυφος από το χριστιανικό εσωτερικό.",
+      "zh": "把厚实的罗马墙体与头顶细致的镶嵌画对照来看，最容易辨认晚期罗马建筑与教堂内部装饰的两层历史。"
     }
   },
   "arch-of-galerius": {
@@ -432,6 +572,16 @@
       "en": "Stand in the pedestrian area and photograph one relief band in side light before taking a wider view of both piers.",
       "el": "Μείνετε στον πεζόδρομο και φωτογραφίστε μία ζώνη ανάγλυφων με πλάγιο φως, έπειτα τους δύο πεσσούς μαζί.",
       "zh": "在人行区域先借侧光拍一层浮雕，再后退拍两座石墩。"
+    },
+    "visit": {
+      "en": "Temporarily step back to orient yourself, then read one band of reliefs from end to end. Continue up Gounari toward the Rotunda.",
+      "el": "Κάντε λίγα βήματα πίσω και έπειτα παρακολουθήστε μία ζώνη αναγλύφων από άκρη σε άκρη. Συνεχίστε στη Γούναρη προς τη Ροτόντα.",
+      "zh": "先退到能看清双墩的位置，再挑一层浮雕从头看到尾。看完沿古纳里街上坡去圆形大厅。"
+    },
+    "detail": {
+      "en": "Look for different scales of figures in the reliefs. The carving uses size and placement to direct attention toward the imperial figures.",
+      "el": "Αναζητήστε μορφές διαφορετικού μεγέθους στα ανάγλυφα. Η κλίμακα και η θέση στρέφουν την προσοχή στις αυτοκρατορικές μορφές.",
+      "zh": "浮雕里的人物有大有小，观察雕刻怎样用大小与位置突出皇帝一方。"
     }
   },
   "galerius-palace": {
@@ -461,6 +611,16 @@
       "en": "From the square’s perimeter, look diagonally across multiple walls so successive rooms read clearly in one frame.",
       "el": "Από την περίμετρο της πλατείας φωτογραφίστε διαγώνια τους τοίχους για να ξεχωρίζουν τα διαδοχικά δωμάτια.",
       "zh": "从广场边沿斜拍多道墙基，同一张照片能看清相邻房间。"
+    },
+    "visit": {
+      "en": "Survey the walls from Navarinou Square first to understand the room outlines. Then use the ticketed entrance to see the masonry at closer range.",
+      "el": "Δείτε πρώτα τις κατόψεις από την πλατεία Ναυαρίνου. Έπειτα μπείτε από την είσοδο του αρχαιολογικού χώρου για την τοιχοποιία από κοντά.",
+      "zh": "先在纳瓦里努广场边俯看墙基，认清房间轮廓，再从售票入口进入近看砌体。"
+    },
+    "detail": {
+      "en": "Trace the stone lines along the excavated floor. They mark transitions between rooms more clearly than standing above just one wall.",
+      "el": "Ακολουθήστε τις πέτρινες γραμμές στο δάπεδο της ανασκαφής. Ξεχωρίζουν τα περάσματα ανάμεσα στα δωμάτια καλύτερα από έναν μεμονωμένο τοίχο.",
+      "zh": "沿发掘地面上的石线看，房间之间的过渡比单看一堵墙更清楚。"
     }
   },
   "roman-forum": {
@@ -490,6 +650,16 @@
       "en": "From the public perimeter, shoot across the excavation with the odeon curve on one side and the open forum on the other.",
       "el": "Από τον δημόσιο περίγυρο βάλτε στο κάδρο την καμπύλη του ωδείου στη μία πλευρά και την αγορά στην άλλη.",
       "zh": "从公共街道俯拍，把小剧场弧线与广场空地分置画面两边。"
+    },
+    "visit": {
+      "en": "Start at street level and pick out the odeon curve. Inside, leave time for both the archaeological site and the museum included in the admission.",
+      "el": "Από τον δρόμο εντοπίστε πρώτα την καμπύλη του ωδείου. Με το εισιτήριο κρατήστε χρόνο για τον χώρο και το μουσείο.",
+      "zh": "先从街面辨认小剧场的弧线。买票进去后给考古遗址区和门票包含的博物馆分别留时间。"
+    },
+    "detail": {
+      "en": "The odeon curves inward around its performance space, while the open forum spreads out. Compare the two outlines from the modern pavement.",
+      "el": "Το ωδείο καμπυλώνει γύρω από τον χώρο των παραστάσεων ενώ η αγορά ανοίγεται. Συγκρίνετε τα δύο περιγράμματα από το σύγχρονο πεζοδρόμιο.",
+      "zh": "小剧场看台内收，广场则向四周展开。从街面俯瞰可对照两种空间轮廓。"
     }
   },
   "agios-dimitrios": {
@@ -519,6 +689,16 @@
       "en": "From inside the entrance, frame the repeated columns along the central aisle between services.",
       "el": "Στο εσωτερικό της εισόδου καδράρετε τις κιονοστοιχίες του κεντρικού κλίτους ανάμεσα στις ακολουθίες.",
       "zh": "避开礼拜时段，从入口内侧沿中轴拍柱列的纵深。"
+    },
+    "visit": {
+      "en": "See the mosaics from the aisle before looking for the crypt. The basilica and the underground rooms work best as two separate parts of the visit.",
+      "el": "Δείτε τα ψηφιδωτά από το κλίτος πριν αναζητήσετε την κρύπτη. Χωρίστε τον χρόνο ανάμεσα στη βασιλική και τους υπόγειους χώρους.",
+      "zh": "先从侧边通道看镶嵌画，再找地下圣室。上层巴西利卡和地下空间适合分成两段参观。"
+    },
+    "detail": {
+      "en": "The central aisle is broad and ceremonial. Going below to the crypt changes the scale to smaller chambers and short sight lines.",
+      "el": "Το κεντρικό κλίτος είναι πλατύ και επιβλητικό. Στην κρύπτη η κλίμακα αλλάζει σε μικρούς χώρους και σύντομες οπτικές φυγές.",
+      "zh": "上层中殿宽阔，进入下方圣室后则是小室与短小视线，两层空间的尺度对比鲜明。"
     }
   },
   "acheiropoietos": {
@@ -548,6 +728,16 @@
       "en": "Photograph the drop from pavement to forecourt from outside, then use a side aisle for a view across the columns.",
       "el": "Φωτογραφίστε εξωτερικά τη διαφορά στάθμης με τον δρόμο και έπειτα τις κολόνες από ένα πλάγιο κλίτος.",
       "zh": "在外面先拍人行道与院落的高差，入内后从侧廊横看柱列。"
+    },
+    "visit": {
+      "en": "Enter from the lower forecourt and linger in a side aisle. From there you can see across the rows of columns rather than only along the main axis.",
+      "el": "Μπείτε από τη χαμηλή αυλή και σταθείτε στο πλάγιο κλίτος. Από εκεί φαίνονται εγκάρσια οι κιονοστοιχίες.",
+      "zh": "从较低的院落进入，在侧廊多停一会儿。从这里可以横向看几排柱列。"
+    },
+    "detail": {
+      "en": "Look across the arches from the side aisle. Repeated columns show the width of the basilica more clearly than a straight view from the doorway.",
+      "el": "Από το πλάγιο κλίτος κοιτάξτε εγκάρσια τα τόξα. Οι επαναλαμβανόμενες κολόνες δείχνουν το πλάτος της βασιλικής.",
+      "zh": "从侧廊横向看拱券，反复出现的柱列比正门直看更能交代巴西利卡的宽度。"
     }
   },
   "agia-sofia": {
@@ -577,6 +767,16 @@
       "en": "Use the far side of the square for the exterior, and stand off the aisle when looking up inside.",
       "el": "Χρησιμοποιήστε την απέναντι πλευρά της πλατείας για την όψη και κρατήστε ελεύθερο τον διάδρομο στο εσωτερικό.",
       "zh": "从广场对面拍外观，入内仰拍时站在通道一侧。"
+    },
+    "visit": {
+      "en": "Pause in the square first, then head inside to match the outer dome to the Ascension above the nave. Keep the passage clear during services.",
+      "el": "Σταθείτε πρώτα στην πλατεία και μπείτε για να συνδέσετε τον εξωτερικό τρούλο με την Ανάληψη στο εσωτερικό. Αφήστε ελεύθερη τη δίοδο στις ακολουθίες.",
+      "zh": "先站在广场看穹顶轮廓，再进殿对应上方的《升天》镶嵌画。礼拜时保持通道畅通。"
+    },
+    "detail": {
+      "en": "Watch how the Ascension mosaic wraps across the dome. The position of the figures follows the shape of the ceiling and is easiest to read from below.",
+      "el": "Δείτε πώς η Ανάληψη ακολουθεί την καμπύλη του τρούλου. Η διάταξη των μορφών διαβάζεται καλύτερα από κάτω.",
+      "zh": "看《升天》镶嵌画如何沿穹顶展开，人物的位置呼应了天花曲面，站在下方最容易辨认。"
     }
   },
   "panagia-chalkeon": {
@@ -606,6 +806,16 @@
       "en": "From the market side of the enclosure, use a low angle to bring the red walls and domes together.",
       "el": "Από την πλευρά της αγοράς καδράρετε χαμηλά ώστε να φανούν μαζί τα κόκκινα τοιχώματα και οι τρούλοι.",
       "zh": "从靠市场的一侧压低机位，把红砖墙和穹顶拍进同一个画面。"
+    },
+    "visit": {
+      "en": "Approach from the market side and stop where the courtyard drops below the modern street. The lower view lets the red brick stand out.",
+      "el": "Πλησιάστε από την αγορά και σταθείτε εκεί όπου η αυλή χαμηλώνει σε σχέση με τον δρόμο. Από εκεί ξεχωρίζει η κόκκινη πλινθοδομή.",
+      "zh": "从市场一侧过来，在院落低于当代路面的地方停一下。低处视角最能凸显红砖墙。"
+    },
+    "detail": {
+      "en": "Follow the shadows between the patterned courses. Side light reveals relief in the brickwork that can disappear in a straight-on view.",
+      "el": "Ακολουθήστε τις σκιές ανάμεσα στις σειρές τούβλων. Το πλάγιο φως αναδεικνύει το ανάγλυφο της πλινθοδομής.",
+      "zh": "顺着砖饰之间的阴影看，侧光能显出正面平看时容易忽略的砖面起伏。"
     }
   },
   "agios-panteleimon": {
@@ -635,6 +845,16 @@
       "en": "Turn into Iasonidou and use the quieter side of the building for an oblique view away from Egnatia traffic.",
       "el": "Στρίψτε στην Ιασωνίδου και φωτογραφίστε λοξά από την πιο ήσυχη πλευρά, μακριά από την κίνηση της Εγνατίας.",
       "zh": "拐进伊阿索尼杜街，从较安静的一侧斜拍，避开大道车流。"
+    },
+    "visit": {
+      "en": "Take the side street for a calmer approach. Spend the extra minute comparing the corners and wall faces of this compact building.",
+      "el": "Προτιμήστε τον παράδρομο για πιο ήσυχη πρόσβαση. Συγκρίνετε τις γωνίες και τις όψεις του μικρού ναού.",
+      "zh": "走旁边的小街接近会安静些，围着小教堂比较各转角和墙面。"
+    },
+    "detail": {
+      "en": "Use the change from the noisy main avenue to the side lane to read the building’s scale. The short façades come into view one after another.",
+      "el": "Από τη θορυβώδη Εγνατία περάστε στον παράδρομο για να αντιληφθείτε την κλίμακα. Οι μικρές όψεις εμφανίζονται διαδοχικά.",
+      "zh": "从热闹的大道拐进侧巷再回望，几面短外墙依次进入视野，教堂的尺度也更清楚。"
     }
   },
   "transfiguration-church": {
@@ -664,6 +884,16 @@
       "en": "Stand back near the edge of the enclosure so the full dome and the lower courtyard fit vertically.",
       "el": "Σταθείτε κοντά στην άκρη του περιβόλου για κατακόρυφο κάδρο με τον τρούλο και τη χαμηλή αυλή.",
       "zh": "在院栏边后退，用竖幅把穹顶和下沉院落完整收入。"
+    },
+    "visit": {
+      "en": "A short stop works well here. Look down toward the courtyard from street level before moving to the side to read the dome against the surrounding buildings.",
+      "el": "Αρκεί μια σύντομη στάση. Κοιτάξτε την αυλή από τον δρόμο και μετακινηθείτε στο πλάι για τον τρούλο ανάμεσα στα κτίρια.",
+      "zh": "这站适合短停。先从街面俯看下沉院子，再移到侧边比较小教堂穹顶和周围楼房的关系。"
+    },
+    "detail": {
+      "en": "The high dome is the dominant feature. Compare its rise above the roof with the short base of the chapel sitting below the street.",
+      "el": "Ο ψηλός τρούλος κυριαρχεί. Συγκρίνετε το ύψος του πάνω από τη στέγη με τη χαμηλή βάση του παρεκκλησιού κάτω από τον δρόμο.",
+      "zh": "穹顶是小教堂最抢眼的部分，对照它在屋顶上拔高的高度与下沉院里的低矮基部。"
     }
   },
   "holy-apostles": {
@@ -693,6 +923,16 @@
       "en": "Start from the east side and shoot obliquely across the apses to separate the overlapping brick patterns.",
       "el": "Ξεκινήστε από τα ανατολικά και φωτογραφίστε λοξά τις κόγχες ώστε να ξεχωρίζουν τα πλίνθινα μοτίβα.",
       "zh": "从东侧斜拍几座后殿，让重叠的砖饰错开。"
+    },
+    "visit": {
+      "en": "Start outside at the east end. Then devote a separate part of the visit to the paintings and mosaics indoors if the church is open.",
+      "el": "Ξεκινήστε εξωτερικά στα ανατολικά. Αν ο ναός είναι ανοιχτός, αφιερώστε χωριστό χρόνο στις τοιχογραφίες και τα ψηφιδωτά.",
+      "zh": "先绕东端看外墙，开门时再进殿，把壁画和镶嵌画单独留出来慢看。"
+    },
+    "detail": {
+      "en": "The sanctuary end has several overlapping masses. Follow the outline of each apse to separate adjacent walls and their brick patterns.",
+      "el": "Στην ανατολική πλευρά διακρίνονται πολλοί όγκοι. Ακολουθήστε τις γραμμές κάθε κόγχης για να ξεχωρίσετε τους τοίχους και τα πλίνθινα μοτίβα.",
+      "zh": "后殿一侧几个建筑体块互相叠合。顺着每座后殿单独看，就能理清相邻墙面各自的砖饰。"
     }
   },
   "bey-hamam": {
@@ -703,7 +943,7 @@
     },
     "area": "center",
     "kind": "exhibit",
-    "address": "Εγνατία και Μητροπολίτου Γενναδίου",
+    "address": "Εγνατία 84",
     "tip": {
       "en": "From Egnatia, follow the roofline and pick out the domes that cover the bath chambers. Use a scheduled opening to see how the vaults filter daylight inside.",
       "el": "Από την Εγνατία παρατηρήστε τους τρούλους πάνω από τους θαλάμους του λουτρού. Σε προγραμματισμένο άνοιγμα δείτε πώς περνά το φως από τους θόλους.",
@@ -722,6 +962,16 @@
       "en": "From Egnatia, use a wider frame for the roofline. During an open visit, look for light falling below a dome.",
       "el": "Από την Εγνατία πάρτε ευρύ κάδρο της στέγης. Σε ανοικτή επίσκεψη δείτε πού πέφτει το φως κάτω από έναν τρούλο.",
       "zh": "在埃格纳蒂亚大道上广角拍屋顶轮廓，入内再观察天光落到穹顶下的哪一处。"
+    },
+    "visit": {
+      "en": "Try to trace the two bath wings from the line of the roof. Inside, compare a cold room with one of the smaller chambers further in.",
+      "el": "Ακολουθήστε τις δύο πτέρυγες από τη γραμμή της στέγης. Μέσα συγκρίνετε τον ψυχρό χώρο με έναν μικρότερο θάλαμο βαθύτερα.",
+      "zh": "沿屋顶轮廓找男女两套浴室的位置。入内后对比靠外的冷室与深处较小的房间。"
+    },
+    "detail": {
+      "en": "Look for circular skylights in the domes and relief decoration near their bases. The two features show how decoration and daylight worked together.",
+      "el": "Αναζητήστε τους κυκλικούς φεγγίτες και τον ανάγλυφο διάκοσμο στη βάση των τρούλων. Το φως και ο διάκοσμος λειτουργούν μαζί.",
+      "zh": "找找穹顶圆形天窗和穹顶底部的浮雕装饰，天光和装饰在浴室里是一起发挥作用的。"
     }
   },
   "hamza-bey-mosque": {
@@ -751,6 +1001,16 @@
       "en": "Where the public pavement widens, frame the old masonry against the newer buildings around the junction.",
       "el": "Όπου φαρδαίνει το πεζοδρόμιο καδράρετε την παλιά τοιχοποιία με τα νεότερα κτίρια της διασταύρωσης.",
       "zh": "在较宽的人行道上，把旧砌体和路口的新建筑同时入镜。"
+    },
+    "visit": {
+      "en": "Approach from the Venizelou side; the junction gives enough distance to see how the former mosque sits among later commercial façades.",
+      "el": "Πλησιάστε από τη Βενιζέλου. Η διασταύρωση δίνει απόσταση για να δείτε το πρώην τέμενος ανάμεσα στις νεότερες εμπορικές όψεις.",
+      "zh": "从韦尼泽卢街一侧过来，路口的视距足以看清旧清真寺和周围商业建筑的关系。"
+    },
+    "detail": {
+      "en": "The Alcazar name comes from the cinema once installed in the courtyard. Look for the colonnade when viewing the space during a cultural opening.",
+      "el": "Το όνομα Αλκαζάρ προέρχεται από τον κινηματογράφο της αυλής. Σε πολιτιστική επίσκεψη αναζητήστε την κιονοστοιχία του χώρου.",
+      "zh": "阿尔卡扎尔是曾设在院内的电影院名称。文化活动开放时，留意旧院的柱廊。"
     }
   },
   "pazar-hamam": {
@@ -780,6 +1040,16 @@
       "en": "Look along the flower stalls from Komninon to keep the old roofline and present-day market in one frame.",
       "el": "Κοιτάξτε κατά μήκος των ανθοπωλείων από την Κομνηνών για να χωρέσουν μαζί η παλιά στέγη και η σημερινή αγορά.",
       "zh": "在科姆尼农街沿花摊方向拍，让老屋顶与今天的市场同框。"
+    },
+    "visit": {
+      "en": "Start on Komninon and look above the flowers for the bathhouse domes. Leave the narrow stall entrances clear as you move along the row.",
+      "el": "Ξεκινήστε από την Κομνηνών και κοιτάξτε πάνω από τα λουλούδια για τους τρούλους. Αφήστε ελεύθερες τις στενές εισόδους των πάγκων.",
+      "zh": "从科姆尼农街看向花摊上方去找浴场小穹顶，沿摊位慢走时给狭窄入口留出通道。"
+    },
+    "detail": {
+      "en": "The flower-trade frontage sits directly against the old bathhouse. Look at how the modern stalls follow the historic building line.",
+      "el": "Τα ανθοπωλεία εφάπτονται στο παλιό λουτρό. Δείτε πώς οι σύγχρονοι πάγκοι ακολουθούν την ιστορική οικοδομική γραμμή.",
+      "zh": "今天的花摊紧贴老浴场，顺着摊位看，仍可以读出老建筑原来的外墙边线。"
     }
   },
   "yeni-mosque": {
@@ -809,6 +1079,16 @@
       "en": "Centre the entrance in a frontal shot, then step to one side to show how the striped masonry wraps around the building.",
       "el": "Καδράρετε κεντρικά την είσοδο και έπειτα μετακινηθείτε στο πλάι για να φανεί η ταινιωτή τοιχοποιία.",
       "zh": "先正面居中拍入口，再到侧边看条纹墙面怎样延伸。"
+    },
+    "visit": {
+      "en": "Spend the first few minutes outside looking at the full entrance façade. The striped work and symmetry are easiest to see before going into an exhibition.",
+      "el": "Δείτε για λίγα λεπτά ολόκληρη την πρόσοψη. Οι ταινίες της τοιχοποιίας και η συμμετρία φαίνονται καλύτερα πριν μπείτε στην έκθεση.",
+      "zh": "进展厅前先在门外看完整立面，墙面的条带和对称布局在正面最清楚。"
+    },
+    "detail": {
+      "en": "Compare the banded outer walls with the symmetry of the main entrance. That pairing makes the building easy to recognise from the street.",
+      "el": "Συγκρίνετε τις ζώνες της τοιχοποιίας με τη συμμετρία της κύριας εισόδου. Ο συνδυασμός ξεχωρίζει από τον δρόμο.",
+      "zh": "把分带砌筑的外墙和对称入口放在一起看，这是走在街上最容易辨认这座建筑的两处细节。"
     }
   },
   "aristotelous-square": {
@@ -838,6 +1118,16 @@
       "en": "At the seafront edge, shoot inland from the centre line so the two curves mirror each other.",
       "el": "Στην παραλία σταθείτε στον κεντρικό άξονα και κοιτάξτε προς την πόλη για συμμετρικό κάδρο των δύο καμπυλών.",
       "zh": "从海滨端站到中轴线上向城内拍，两边弧线能对称入镜。"
+    },
+    "visit": {
+      "en": "Use the square as the hinge of a walk between the waterfront and the markets. Walk inland on the axis, then turn to see the opening toward the gulf.",
+      "el": "Χρησιμοποιήστε την πλατεία ως σύνδεσμο αγοράς και παραλίας. Ανεβείτε στον άξονα και γυρίστε να δείτε το άνοιγμα προς τον Θερμαϊκό.",
+      "zh": "把广场当作海滨与市场之间的转折点。沿中轴往城内走一段，再回头看广场朝海湾打开的角度。"
+    },
+    "detail": {
+      "en": "The arcades offer a shaded view of the façades. Step out at the seaward end to see how the axis opens into the gulf.",
+      "el": "Οι στοές προσφέρουν σκιερή θέα στις όψεις. Στο άκρο προς τη θάλασσα δείτε πώς ο άξονας ανοίγει στον Θερμαϊκό.",
+      "zh": "从拱廊下看一遍两侧立面，再走到靠海一端，观察城市中轴怎样打开到海湾。"
     }
   },
   "kapani-market": {
@@ -867,6 +1157,16 @@
       "en": "Take an aisle-length shot from the end of a row. Ask before taking close-ups of traders at work.",
       "el": "Φωτογραφίστε κατά μήκος του διαδρόμου από την άκρη της σειράς. Ρωτήστε πριν από κοντινά πορτρέτα των εμπόρων.",
       "zh": "站在摊道末端拍纵深，想拍摊主的近景先征得同意。"
+    },
+    "visit": {
+      "en": "Go earlier for groceries and fish. Stop at the end of each aisle before choosing a side lane so you stay out of the busiest crossing.",
+      "el": "Πηγαίνετε νωρίς για τρόφιμα και ψάρια. Σταθείτε στην άκρη κάθε διαδρόμου πριν επιλέξετε στενό, έξω από το πολυσύχναστο πέρασμα.",
+      "zh": "想看食材与鱼货就早一点去。走到摊道末端再挑下一条支巷，别停在最繁忙的交叉口。"
+    },
+    "detail": {
+      "en": "The changing smells and sounds signal the change between produce, fish and spice lanes. Read the market in short segments instead of trying to find a single main hall.",
+      "el": "Οι μυρωδιές και οι ήχοι αλλάζουν ανάμεσα στα στενά λαχανικών, ψαριών και μπαχαρικών. Δείτε την αγορά σε μικρές ενότητες.",
+      "zh": "从蔬菜到鱼货再到香料，巷道的声音和气味会跟着变。这座市场适合按相邻摊巷分段逛。"
     }
   },
   "modiano-market": {
@@ -896,6 +1196,16 @@
       "en": "From the central aisle, angle up to put the glass roof and the two rows of shop fronts in the same shot.",
       "el": "Από τον κεντρικό διάδρομο σηκώστε τον φακό για να χωρέσουν η γυάλινη στέγη και οι δύο σειρές καταστημάτων.",
       "zh": "在主通道稍微仰拍，把玻璃屋顶和两侧店面一同收入。"
+    },
+    "visit": {
+      "en": "Start in the central aisle and look up before settling on a counter. Walk to the far end for a better view of the market’s internal proportions.",
+      "el": "Ξεκινήστε από τον κεντρικό διάδρομο και κοιτάξτε ψηλά πριν διαλέξετε πάγκο. Στο βάθος φαίνονται καλύτερα οι εσωτερικές αναλογίες.",
+      "zh": "先走主通道并抬头看屋顶，再挑店铺。走到通道另一端回头，可以更完整地看清内部尺度。"
+    },
+    "detail": {
+      "en": "The glazed roof brings daylight into the central aisle while the counters face inward. That arrangement gives the building a clear focus even when the stalls are busy.",
+      "el": "Η γυάλινη στέγη φωτίζει τον κεντρικό διάδρομο και οι πάγκοι στρέφονται προς αυτόν. Η διάταξη παραμένει ευανάγνωστη και με κίνηση.",
+      "zh": "玻璃屋顶把光带进主通道，摊位朝向中间。人多时沿着这条主轴也容易辨认方向。"
     }
   },
   "jewish-museum": {
@@ -925,6 +1235,16 @@
       "en": "Photograph the sign and arch on Agiou Mina before entering. Follow the gallery’s rules inside.",
       "el": "Φωτογραφίστε την επιγραφή και το τόξο στην Αγίου Μηνά πριν μπείτε. Μέσα ακολουθήστε τους κανόνες του μουσείου.",
       "zh": "入馆前在圣米纳街拍入口拱门和馆名，馆内按展厅规定拍摄。"
+    },
+    "visit": {
+      "en": "Follow the galleries in order so the wartime material has the context of the earlier community history. Keep large luggage outside the museum.",
+      "el": "Ακολουθήστε τις αίθουσες στη σειρά ώστε οι ενότητες του πολέμου να συνδέονται με την προηγούμενη ιστορία της κοινότητας. Αφήστε τις μεγάλες αποσκευές εκτός μουσείου.",
+      "zh": "按展厅顺序走，先了解社群生活，再看战时展区。大件行李请另行寄存，馆内不接收大包。"
+    },
+    "detail": {
+      "en": "Notice how photographs and family objects sit alongside city records. Together they connect Sephardic life with the places you can still find in central Thessaloniki.",
+      "el": "Δείτε τις φωτογραφίες και τα οικογενειακά αντικείμενα δίπλα στα αρχεία. Συνδέουν τη σεφαραδίτικη ζωή με τόπους που σώζονται στο κέντρο.",
+      "zh": "把家庭物件、照片与城市档案放在一起看，塞法迪社群的历史就能和市中心还找得到的地方联系起来。"
     }
   },
   "white-tower": {
@@ -954,6 +1274,16 @@
       "en": "From the promenade, frame the curve of the tower against the gulf. At the top look back along the waterfront.",
       "el": "Από τον περίπατο βάλτε τον κυλινδρικό πύργο μπροστά στον Θερμαϊκό. Στην κορυφή κοιτάξτε κατά μήκος της παραλίας.",
       "zh": "在海滨步道把圆塔放在海湾背景前，登顶再沿海岸线回拍。"
+    },
+    "visit": {
+      "en": "Do the exhibition on the way up and save the gulf view for the top. Leave extra time for the circular ascent instead of scheduling it as a quick photo stop.",
+      "el": "Δείτε την έκθεση ανεβαίνοντας και κρατήστε τη θέα για την κορυφή. Αφήστε χρόνο για την κυκλική ανάβαση.",
+      "zh": "沿展厅逐层上行，把海湾全景留到塔顶。塔内要沿楼梯上升，别只按路过拍照的时间来排。"
+    },
+    "detail": {
+      "en": "Each exhibition floor takes the shape of the tower’s round plan. At the top, compare the long waterfront with the rising street grid inland.",
+      "el": "Κάθε εκθεσιακός όροφος ακολουθεί την κυκλική κάτοψη. Στην κορυφή συγκρίνετε τη μακριά παραλία με τους δρόμους που ανεβαίνουν προς την πόλη.",
+      "zh": "每层展厅都跟随塔的圆形平面。登顶再对照绵长的海滨和朝城内爬升的街道网。"
     }
   },
   "archaeological-museum": {
@@ -983,6 +1313,16 @@
       "en": "Use the entrance forecourt for the building. In permitted galleries, move slightly off-axis to reduce case reflections.",
       "el": "Χρησιμοποιήστε τον προαύλιο χώρο για το κτίριο. Όπου επιτρέπεται, φωτογραφίστε τις προθήκες λοξά για λιγότερες αντανακλάσεις.",
       "zh": "馆前院落适合拍建筑，允许拍摄的展厅可稍稍侧站，减少玻璃展柜反光。"
+    },
+    "visit": {
+      "en": "Pick a collection first, such as ancient Macedonian gold or funerary finds, and compare small objects in adjacent displays rather than rushing through every hall.",
+      "el": "Διαλέξτε πρώτα μια συλλογή, όπως τον μακεδονικό χρυσό ή τα ταφικά ευρήματα. Συγκρίνετε μικρά αντικείμενα σε γειτονικές προθήκες.",
+      "zh": "先挑一个主题，比如马其顿黄金或墓葬出土物，在相邻展柜里比较小件器物，别赶着扫完整座馆。"
+    },
+    "detail": {
+      "en": "Compare a finely worked vessel or piece of jewellery with the larger objects nearby. The scale change is a good way to see the skill of individual makers.",
+      "el": "Συγκρίνετε ένα λεπτοδουλεμένο αγγείο ή κόσμημα με τα μεγαλύτερα ευρήματα δίπλα του. Η αλλαγή κλίμακας δείχνει τη δεξιοτεχνία των τεχνιτών.",
+      "zh": "在大件出土物旁找一件细作器皿或首饰，两种尺度并着看，更能看出工匠的手艺。"
     }
   },
   "byzantine-culture-museum": {
@@ -1012,6 +1352,16 @@
       "en": "From Stratou Avenue, frame the entrance court and the low horizontal façade before entering.",
       "el": "Από τη λεωφόρο Στρατού καδράρετε το προαύλιο της εισόδου και τη χαμηλή οριζόντια όψη.",
       "zh": "进馆前从斯特拉图大道一侧把入口院落与低矮的水平立面一起拍下。"
+    },
+    "visit": {
+      "en": "Pair a room of mosaics with a gallery of domestic objects. The contrast makes it easier to see how public worship and private life shared techniques.",
+      "el": "Συνδυάστε μια αίθουσα ψηφιδωτών με μια αίθουσα καθημερινών αντικειμένων για να δείτε τις κοινές τεχνικές στη λατρεία και την ιδιωτική ζωή.",
+      "zh": "把镶嵌画展厅和生活器物展厅放在一起参观，比较公共礼拜与日常生活中共用的材料和技法。"
+    },
+    "detail": {
+      "en": "Set a wall painting beside a mosaic in your mind, then notice how each medium builds colour and outline differently in the galleries.",
+      "el": "Συγκρίνετε μία τοιχογραφία με ένα ψηφιδωτό και δείτε πώς τα δύο μέσα σχηματίζουν διαφορετικά το χρώμα και το περίγραμμα.",
+      "zh": "挑一面壁画和一幅镶嵌画对照，在展厅里看两种材料分别如何构成色块与轮廓。"
     }
   },
   "ote-tower": {
@@ -1041,6 +1391,16 @@
       "en": "Back away within the public fairground approach to fit both the antenna and the tower base into a vertical shot.",
       "el": "Στην ελεύθερη πρόσβαση της Έκθεσης κάντε πίσω για κατακόρυφο κάδρο με βάση και κεραία.",
       "zh": "在会展区公共入口一带向后退，用竖幅同时收入塔基和天线。"
+    },
+    "visit": {
+      "en": "Look at the tower from the fairground approach before going up. Keep time for the viewing floor if you want to see more than one side of the city.",
+      "el": "Δείτε τον πύργο από την πρόσβαση της Έκθεσης πριν ανεβείτε. Αφήστε χρόνο στον χώρο θέας για περισσότερες πλευρές της πόλης.",
+      "zh": "先在会展区入口外看塔身，再上观景层。想看到城市不同方向，就给旋转观景层多留一点时间。"
+    },
+    "detail": {
+      "en": "The narrow shaft makes the elevated room look wide by comparison. A view from the ground explains why it reads so differently from the other city towers.",
+      "el": "Ο λεπτός κορμός κάνει την υπερυψωμένη αίθουσα να φαίνεται πλατύτερη. Από το έδαφος φαίνεται γιατί ο πύργος διαφέρει από τους άλλους της πόλης.",
+      "zh": "细塔身衬得上方观景层更宽，从地面仰看就明白它为何与城里其他塔楼有不同的轮廓。"
     }
   },
   "umbrellas": {
@@ -1070,6 +1430,16 @@
       "en": "Walk past until the stems separate visually, then turn back for an outline against the water.",
       "el": "Προσπεράστε ώσπου να διαχωρίζονται οπτικά τα στηρίγματα και γυρίστε προς το γλυπτό με φόντο τη θάλασσα.",
       "zh": "走过雕塑，等几根伞杆在视线里分开后回身，以海面作背景。"
+    },
+    "visit": {
+      "en": "Walk past the sculpture before stopping for photos. Looking back from the other side separates the fine stems and gives the umbrella shapes more space.",
+      "el": "Προσπεράστε το γλυπτό πριν φωτογραφίσετε. Από την άλλη πλευρά ξεχωρίζουν τα λεπτά στηρίγματα και οι ομπρέλες.",
+      "zh": "先走过雕塑再回头拍。换到另一侧后细杆不会挤在一起，伞面也更好辨认。"
+    },
+    "detail": {
+      "en": "The sculpture changes from a dense cluster to distinct silhouettes depending on where the umbrellas overlap against the gulf.",
+      "el": "Το γλυπτό άλλοτε φαίνεται πυκνό και άλλοτε διακρίνεται σε ξεχωριστές σιλουέτες, ανάλογα με την επικάλυψη των ομπρελών μπροστά στον Θερμαϊκό.",
+      "zh": "伞在海湾背景前互相重叠时像一组密集图形，从侧面移开几步就能看到一把把分明的轮廓。"
     }
   },
   "alexander-statue": {
@@ -1099,6 +1469,16 @@
       "en": "Use the seaward side of the plinth for the horse’s profile, and a second frame for the shield group.",
       "el": "Από την πλευρά της θάλασσας φωτογραφίστε το προφίλ του αλόγου και σε δεύτερο κάδρο τις ασπίδες.",
       "zh": "绕到基座靠海的一侧拍马的侧影，再专门给盾牌群留一张。"
+    },
+    "visit": {
+      "en": "Circle the monument once, then walk over to the shields. Use the promenade edge rather than climbing onto the base.",
+      "el": "Κάντε τον γύρο του μνημείου και μετά κατευθυνθείτε στις ασπίδες. Μείνετε στον περίπατο χωρίς να ανεβείτε στο βάθρο.",
+      "zh": "先绕雕像一圈，再走到盾牌群旁边。沿海滨步道取景，别踩上基座。"
+    },
+    "detail": {
+      "en": "See the horse, rider and separate shield grouping as parts of one composition. The long promenade gives space to see them from different sides.",
+      "el": "Δείτε το άλογο, τον αναβάτη και τις ασπίδες ως μέρη μιας σύνθεσης. Ο παραλιακός περίπατος δίνει χώρο για διαφορετικές οπτικές γωνίες.",
+      "zh": "把马、骑士和旁边的盾牌群当作同一组纪念作品来看，沿宽步道可以绕到几个不同的视角。"
     }
   },
   "cinema-museum": {
@@ -1128,6 +1508,16 @@
       "en": "On the pier, frame the warehouse entrance with an edge of the dock in view to show the building’s original setting.",
       "el": "Στην προβλήτα καδράρετε την είσοδο της αποθήκης μαζί με την άκρη του λιμανιού.",
       "zh": "站在码头上拍仓库入口，并留一段船埠边缘，交代建筑原来的港口环境。"
+    },
+    "visit": {
+      "en": "Look for the lantern and projection equipment after orienting yourself inside Warehouse A. Leave time to connect the objects with the film displays.",
+      "el": "Αφού προσανατολιστείτε στην Αποθήκη Α, αναζητήστε το μαγικό φανάρι και τα μηχανήματα προβολής. Συνδέστε τα αντικείμενα με τις κινηματογραφικές ενότητες.",
+      "zh": "进 A 仓库认清展线后，去找幻灯机和放映设备，再对照旁边的电影专题看它们的用途。"
+    },
+    "detail": {
+      "en": "The original warehouse setting and projection equipment show two uses of the same building: storage at the port and exhibition today.",
+      "el": "Η παλιά αποθήκη και ο εξοπλισμός προβολής δείχνουν δύο χρήσεις του κτιρίου, την αποθήκευση στο λιμάνι και τη σημερινή έκθεση.",
+      "zh": "把仓库原有空间和现在展出的放映设备放在一起看，能读出同一建筑从港口储存到电影展览的转变。"
     }
   },
   "villa-bianca": {
@@ -1157,6 +1547,16 @@
       "en": "Take a diagonal view from the garden, where the balcony and the changing outline of the roof are both visible.",
       "el": "Από τον κήπο πάρτε λοξό κάδρο ώστε να φαίνονται μαζί το μπαλκόνι και το περίγραμμα της στέγης.",
       "zh": "在花园里斜拍，把阳台和高低起伏的屋顶边缘一同收入。"
+    },
+    "visit": {
+      "en": "Walk the garden approach before entering so you can recognise the former house in the gallery layout. Keep time for both the building and the show.",
+      "el": "Περπατήστε πρώτα στον κήπο για να αναγνωρίσετε την παλιά κατοικία στη διάταξη της πινακοθήκης. Αφιερώστε χρόνο στο κτίριο και στην έκθεση.",
+      "zh": "先进花园绕一下再入馆，能更容易从展厅格局看出原住宅的用途。建筑和展览各留一点时间。"
+    },
+    "detail": {
+      "en": "The gallery still has rooms on a domestic scale. Look at transitions between rooms as well as the balcony and roof details visible outside.",
+      "el": "Οι αίθουσες της πινακοθήκης διατηρούν την οικιακή κλίμακα. Δείτε τα περάσματα ανάμεσα στα δωμάτια και τις λεπτομέρειες του μπαλκονιού και της στέγης.",
+      "zh": "画廊房间仍是住宅尺度。除了外侧阳台和屋顶，顺便看看几个小展厅之间原住宅的过渡空间。"
     }
   }
 }

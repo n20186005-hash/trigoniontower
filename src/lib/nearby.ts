@@ -10,24 +10,80 @@ const areas = {
 
 const travel = {
   upper: {
-    en: 'On foot from Trigonion Tower, use the public streets of Ano Poli. Follow the entrance pin and choose a route with fewer stairways if the cobbles are wet. Stay in Ano Poli for an early start at the walls.',
-    el: 'Από τον Πύργο Τριγωνίου ακολουθήστε τους δημόσιους δρόμους της Άνω Πόλης. Χρησιμοποιήστε την ένδειξη της εισόδου και προτιμήστε διαδρομή με λιγότερες σκάλες όταν γλιστρά το λιθόστρωτο. Διαμονή στην Άνω Πόλη διευκολύνει μια πρωινή επίσκεψη στα τείχη.',
-    zh: '从三角塔沿上城区公共街道步行，用下方地图找入口。石板湿滑时选少台阶的路线。想清早看城墙，住上城区走起来更顺。',
+    en: 'From Trigonion Tower, use the public streets of Ano Poli. Follow the final approach in the directions and favour streets with fewer stairways after rain.',
+    el: 'Από τον Πύργο Τριγωνίου ακολουθήστε τους δημόσιους δρόμους της Άνω Πόλης. Μετά τη βροχή προτιμήστε πρόσβαση με λιγότερες σκάλες.',
+    zh: '从三角塔沿上城区公共街道步行，最后一段按下方导航走。雨后优先选台阶较少的街道。',
   },
   center: {
-    en: 'From Trigonion Tower, descend through Ano Poli toward Egnatia and use the listed street for the final approach. Plan the climb back separately. A stay in the historic centre keeps these stops within a single city walk.',
-    el: 'Από τον Πύργο Τριγωνίου κατεβείτε μέσω της Άνω Πόλης προς την Εγνατία και ακολουθήστε την αναγραφόμενη οδό. Υπολογίστε χωριστά την ανηφορική επιστροφή. Με διαμονή στο ιστορικό κέντρο οι στάσεις συνδυάζονται σε έναν περίπατο.',
-    zh: '从三角塔穿过上城区下坡，朝埃格纳蒂亚大道走，最后按地址找入口。回程是上坡，可单独安排。住历史市中心，适合把这一带景点连成一趟步行。',
+    en: 'Descend from Ano Poli toward Egnatia and use the listed street for the last stretch. Plan the return climb separately.',
+    el: 'Κατεβείτε από την Άνω Πόλη προς την Εγνατία και ακολουθήστε την αναγραφόμενη οδό στο τέλος. Υπολογίστε χωριστά την ανηφορική επιστροφή.',
+    zh: '从上城区朝埃格纳蒂亚大道下坡，最后按入口街道步行。回程是上坡，时间另算。',
   },
   waterfront: {
-    en: 'From Ano Poli, go downhill to the waterfront and finish on foot along the promenade. Stay near the seafront if you plan to fit a sunset walk into the same day.',
-    el: 'Από την Άνω Πόλη κατεβείτε στην παραλία και ολοκληρώστε την προσέγγιση με τα πόδια από τον παραλιακό περίπατο. Μείνετε κοντά στη θάλασσα αν θέλετε να συνδυάσετε τη στάση με το ηλιοβασίλεμα.',
-    zh: '从上城区下到海边，最后沿滨海步道走到景点。如果同一天还想散步看夕阳，住海滨一带更方便。',
+    en: 'Descend from the Upper Town to the water, then use the promenade for the last stretch on foot.',
+    el: 'Κατεβείτε από την Άνω Πόλη προς τη θάλασσα και ολοκληρώστε τη διαδρομή με τα πόδια από τον παραλιακό περίπατο.',
+    zh: '从上城区下坡到海边，最后沿滨海步道走到景点。',
   },
   east: {
-    en: 'Plan this stop with the east side of the centre. From Ano Poli, take a taxi to the listed entrance if you want to save the walking for the museum district and seafront.',
-    el: 'Συνδυάστε τη στάση με τα ανατολικά του κέντρου. Από την Άνω Πόλη πάρτε ταξί στην αναγραφόμενη είσοδο αν θέλετε να κρατήσετε το περπάτημα για τα μουσεία και την παραλία.',
-    zh: '这站适合和市中心东侧景点一起排。从上城区可搭出租车到所列入口，把步行时间留给博物馆区和海滨。',
+    en: 'From Ano Poli, a taxi to the listed entrance saves the uphill return. Combine the final stretch on foot with the museum district or waterfront.',
+    el: 'Από την Άνω Πόλη μπορείτε να πάρετε ταξί μέχρι την είσοδο για να αποφύγετε την ανηφορική επιστροφή. Συνδυάστε το περπάτημα με τα μουσεία ή την παραλία.',
+    zh: '从上城区可搭出租车到入口，回程少爬一段坡。最后的步行可与博物馆区或海滨连起来。',
+  },
+};
+
+const lodging = {
+  upper: {
+    en: 'Stay in Ano Poli for the early walk by the walls. Choose accommodation near a through street if you have wheeled luggage. The historic centre gives easier evening access to restaurants.',
+    el: 'Μείνετε στην Άνω Πόλη για πρωινό περίπατο στα τείχη. Με βαλίτσα με ρόδες προτιμήστε κατάλυμα κοντά σε κύριο δρόμο. Το ιστορικό κέντρο διευκολύνει τη βραδινή έξοδο για φαγητό.',
+    zh: '想清早沿城墙走，住上城区最顺。拖拉杆箱就找靠通车街道的住宿。晚饭想多些选择，可住历史市中心。',
+  },
+  center: {
+    en: 'Stay between Egnatia and Aristotelous Square to walk to both the archaeological stops and the markets. A room off the main avenues keeps the evening quieter.',
+    el: 'Μείνετε ανάμεσα στην Εγνατία και την πλατεία Αριστοτέλους για πρόσβαση με τα πόδια σε αρχαιολογικούς χώρους και αγορές. Ένα δωμάτιο σε παράδρομο προσφέρει πιο ήσυχο βράδυ.',
+    zh: '住埃格纳蒂亚大道与亚里士多德广场之间，走去考古遗址和市场都方便。喜欢晚上安静一点，可选主干道旁的侧街。',
+  },
+  waterfront: {
+    en: 'Stay near the promenade for sunset and an easy second walk the next morning. Around Aristotelous Square you can also reach the historic centre on foot.',
+    el: 'Μείνετε κοντά στον παραλιακό περίπατο για το ηλιοβασίλεμα και μια πρωινή βόλτα. Από την Αριστοτέλους φτάνετε με τα πόδια και στο ιστορικό κέντρο.',
+    zh: '想看日落又想清早再散步，住滨海步道附近。亚里士多德广场一带兼顾海滨和老城步行。',
+  },
+  east: {
+    en: 'Stay around Stratou Avenue or the east end of the waterfront if the museums are the focus of your trip. Base yourself nearer the historic centre if you plan to spend evenings by the markets.',
+    el: 'Μείνετε κοντά στη λεωφόρο Στρατού ή στην ανατολική παραλία αν προτεραιότητα έχουν τα μουσεία. Για βραδινές βόλτες στις αγορές, προτιμήστε το ιστορικό κέντρο.',
+    zh: '以博物馆为主时可住斯特拉图大道或海滨东段。晚上想多逛市场，可把住宿放在历史市中心。',
+  },
+};
+
+const visitRules = {
+  outside: {
+    en: ['Outdoor stop', 'Stay on public paths and keep stairways and crossings clear.'],
+    el: ['Υπαίθρια στάση', 'Μείνετε στις δημόσιες διαδρομές και αφήστε ελεύθερες σκάλες και διαβάσεις.'],
+    zh: ['户外景点', '沿公共步道走，拍照时避开台阶和过街通道。'],
+  },
+  church: {
+    en: ['Church or monastery', 'Keep voices low during worship and leave the area around the sanctuary clear. Follow the notice at the entrance for photography.'],
+    el: ['Ναός ή μονή', 'Κρατήστε χαμηλή φωνή στις ακολουθίες και αφήστε ελεύθερο τον χώρο γύρω από το ιερό. Για φωτογραφίες ακολουθήστε την ανακοίνωση στην είσοδο.'],
+    zh: ['教堂或修道院', '礼拜时放低音量，给祭坛周围留出通道。室内拍照按入口提示。'],
+  },
+  museum: {
+    en: ['Museum', 'Leave room for others around displays, and follow the gallery notices for bags and photography.'],
+    el: ['Μουσείο', 'Αφήστε χώρο στους άλλους γύρω από τις προθήκες και ακολουθήστε τις οδηγίες για τσάντες και φωτογραφίες.'],
+    zh: ['博物馆', '在展柜前留出通道，大包存放与拍摄按各展厅的规定办理。'],
+  },
+  site: {
+    en: ['Archaeological site', 'Follow the marked paths and keep off the masonry. Give yourself time to finish before last entry if you are pairing two sites.'],
+    el: ['Αρχαιολογικός χώρος', 'Ακολουθήστε τις σημασμένες διαδρομές και μην ανεβαίνετε στην τοιχοποιία. Αν συνδυάζετε δύο χώρους, υπολογίστε την τελευταία είσοδο.'],
+    zh: ['考古遗址', '走标示路线，别踩墙基。连访两处遗址时，把下一站的最晚入场时间算进路线。'],
+  },
+  exhibit: {
+    en: ['Exhibition venue or visitor attraction', 'Look up the programme before planning an interior visit. Keep the doorway clear for anyone arriving for the exhibition.'],
+    el: ['Χώρος εκθέσεων ή επίσκεψης', 'Δείτε το πρόγραμμα πριν κανονίσετε την είσοδο. Αφήστε ελεύθερο το άνοιγμα για όσους έρχονται στην έκθεση.'],
+    zh: ['展览场馆或参观设施', '想入内先看当期活动。门口拍照时给进场的人留出通道。'],
+  },
+  market: {
+    en: ['Market', 'Step to the side before stopping for a photo or ordering. Keep purchases and bags close in narrow aisles.'],
+    el: ['Αγορά', 'Σταθείτε στο πλάι πριν φωτογραφίσετε ή παραγγείλετε. Κρατήστε κοντά σας τις τσάντες στα στενά περάσματα.'],
+    zh: ['市场', '拍照或点单前先站到一侧。在狭窄摊道里把购物袋收在身边。'],
   },
 };
 
@@ -96,7 +152,13 @@ const visitorSites: Record<string, string> = {
   'archaeological-museum': 'https://www.amth.gr/en/visit/hours-and-tickets',
   'byzantine-culture-museum': 'https://www.mbp.gr/en/visit/',
   'white-tower': 'https://www.mbp.gr/en/visit/',
-  'jewish-museum': 'https://www.jmth.gr/',
+  'jewish-museum': 'https://www.jmth.gr/page-imeres-kai-wres-leitourgias',
+  'rotunda': 'https://www.hh.gr/en/destinations/rotunda-thessaloniki/',
+  'roman-forum': 'https://www.hh.gr/en/destinations/roman-forum-thessaloniki/',
+  'galerius-palace': 'https://www.hh.gr/en/destinations/galerian-complex/',
+  'bey-hamam': 'https://www.hh.gr/en/destinations/bey-hamam/',
+  'byzantine-bath': 'https://www.mydocman.gr/document/wVkl7A7b5Ap/download#page=24',
+  'agios-dimitrios': 'https://www.mydocman.gr/document/wVkl7A7b5Ap/download#page=24',
   'cinema-museum': 'https://filmfestival.gr/en/tiff/locations/warehouse-a/',
   'hamza-bey-mosque': 'https://www.momus.gr/en/museum/hamza-bey-mosque-alcazar',
   'ote-tower': 'https://www.skyline.bar/history/',
@@ -177,7 +239,48 @@ const walks = [
     'ote-tower', 'yeni-mosque', 'villa-bianca'],
 ];
 
+const palaceAndForumHours = {
+  en: 'Apr 1–Aug 31 08:00–20:00, Sep 1–15 08:00–19:30, Sep 16–30 08:00–19:00, Oct 1–15 08:00–18:30, Oct 16–31 08:00–18:00. Nov 1–Mar 31 08:30–15:30. Closed Tuesdays. Last entry 20 min before closing.',
+  el: '1 Απρ.–31 Αυγ. 08:00–20:00, 1–15 Σεπτ. 08:00–19:30, 16–30 Σεπτ. 08:00–19:00, 1–15 Οκτ. 08:00–18:30, 16–31 Οκτ. 08:00–18:00. 1 Νοε.–31 Μαρ. 08:30–15:30. Κλειστά την Τρίτη. Τελευταία είσοδος 20 λεπτά πριν το κλείσιμο.',
+  zh: '4 月 1 日至 8 月 31 日 08:00–20:00，9 月上半月至 19:30、下半月至 19:00，10 月上半月至 18:30、下半月至 18:00，以上时段均 08:00 开门。11 月 1 日至次年 3 月 31 日 08:30–15:30。周二闭馆，最晚入场为闭馆前 20 分钟。',
+};
+
 const schedules: Record<string, Record<TopicLocale, [string, string]>> = {
+  rotunda: {
+    en: ['Apr–Sep 08:00–20:00, Oct 1–15 08:00–19:00, Oct 16–31 08:00–18:00, Nov–Mar 08:30–15:30. Closed Tuesdays. Last entry 20 min before closing.', 'Full €10, reduced €5.'],
+    el: ['Απρ.–Σεπτ. 08:00–20:00, 1–15 Οκτ. 08:00–19:00, 16–31 Οκτ. 08:00–18:00, Νοε.–Μαρ. 08:30–15:30. Κλειστά την Τρίτη. Τελευταία είσοδος 20 λεπτά πριν το κλείσιμο.', 'Πλήρες €10, μειωμένο €5.'],
+    zh: ['4–9 月 08:00–20:00，10 月上半月 08:00–19:00、下半月 08:00–18:00，11 月至次年 3 月 08:30–15:30。周二闭馆，最晚入场为闭馆前 20 分钟。', '全票 €10，优惠票 €5。'],
+  },
+  'galerius-palace': {
+    en: [palaceAndForumHours.en, 'Full €5, reduced €3.'],
+    el: [palaceAndForumHours.el, 'Πλήρες €5, μειωμένο €3.'],
+    zh: [palaceAndForumHours.zh, '全票 €5，优惠票 €3。'],
+  },
+  'roman-forum': {
+    en: [palaceAndForumHours.en, 'Full €10, reduced €5. Includes the archaeological site and the museum.'],
+    el: [palaceAndForumHours.el, 'Πλήρες €10, μειωμένο €5. Περιλαμβάνει τον αρχαιολογικό χώρο και το μουσείο.'],
+    zh: [palaceAndForumHours.zh, '全票 €10，优惠票 €5，包含考古遗址及博物馆。'],
+  },
+  'bey-hamam': {
+    en: ['10:00–13:00 year-round, closed Tuesdays. Last entry at 12:40, standard holiday closures apply.', 'Free admission.'],
+    el: ['10:00–13:00 όλο το έτος, κλειστά την Τρίτη. Τελευταία είσοδος 12:40, ισχύουν οι αργίες του χώρου.', 'Ελεύθερη είσοδος.'],
+    zh: ['全年 10:00–13:00，周二闭馆，最晚 12:40 入场。法定闭馆日见场馆公告。', '免费开放。'],
+  },
+  'byzantine-bath': {
+    en: ['Wednesday visits by arrangement with the Ephorate of Antiquities.', 'Ask the Ephorate about admission as part of arranging a visit.'],
+    el: ['Επισκέψεις την Τετάρτη κατόπιν συνεννόησης με την Εφορεία Αρχαιοτήτων.', 'Για το κόστος εισόδου απευθυνθείτε στην Εφορεία μαζί με το αίτημα επίσκεψης.'],
+    zh: ['周三预约参观，由塞萨洛尼基市文物局安排。', '向文物局预约时一并查询入场费用。'],
+  },
+  'agios-dimitrios': {
+    en: ['Visit the nave around services. Winter crypt hours are Mon, Wed and Thu 08:00–15:00, Fri 08:00–13:00 and 19:00–21:00, Sat and Sun 07:30–14:30.', 'The nave and the crypt have separate access arrangements.'],
+    el: ['Επισκεφθείτε τον ναό εκτός ακολουθίας. Χειμερινό ωράριο κρύπτης Δευ., Τετ., Πέμ. 08:00–15:00, Παρ. 08:00–13:00 και 19:00–21:00, Σάβ. και Κυρ. 07:30–14:30.', 'Ο ναός και η κρύπτη έχουν χωριστή πρόσβαση.'],
+    zh: ['主殿参观避开礼拜时段。地下圣室冬季周一、周三、周四 08:00–15:00，周五 08:00–13:00 及 19:00–21:00，周六及周日 07:30–14:30。', '主殿与地下圣室分开安排入场。'],
+  },
+  'jewish-museum': {
+    en: ['Mon–Fri 09:00–14:00, Wed also 17:00–20:00, Sun 10:00–14:00. Saturday and holidays closed. Last entry 30 min before closing.', 'General €8, student €3, under 18 free.'],
+    el: ['Δευ.–Παρ. 09:00–14:00, Τετ. και 17:00–20:00, Κυρ. 10:00–14:00. Κλειστά Σάββατο και αργίες. Τελευταία είσοδος 30 λεπτά πριν το κλείσιμο.', 'Γενική είσοδος €8, φοιτητικό €3, κάτω των 18 δωρεάν.'],
+    zh: ['周一至周五 09:00–14:00，周三另开 17:00–20:00，周日 10:00–14:00。周六及假日闭馆，最晚入场为闭馆前 30 分钟。', '普通票 €8，学生票 €3，未满 18 岁免费。'],
+  },
   heptapyrgion: {
     en: ['Apr–May 08:00–19:00, Jun–Oct 10:00–17:00, Nov–Mar 08:30–15:30. Closed Tuesdays. Last admission 20 minutes before closing.', 'Full €10, reduced €5.'],
     el: ['Απρ.–Μάιος 08:00–19:00, Ιούν.–Οκτ. 10:00–17:00, Νοέ.–Μάρτ. 08:30–15:30. Κλειστά τις Τρίτες. Τελευταία είσοδος 20 λεπτά πριν το κλείσιμο.', 'Πλήρες 10 €, μειωμένο 5 €.'],
@@ -202,31 +305,64 @@ const schedules: Record<string, Record<TopicLocale, [string, string]>> = {
 
 const labels = {
   en: {
+    explore: 'Explore the attraction',
+    visitAdvice: 'Plan your visit',
+    highlights: 'Highlights',
+    discovery: 'Discover the site',
+    rules: 'Visitor etiquette',
+    lodging: 'Where to stay',
+    rating: 'Rating and reviews on Google Maps',
+    arrival: 'Address and directions',
+    type: 'Attraction type',
+    adviceQuestion: 'What should I make time for?',
     nearby: 'Attractions near Trigonion Tower',
+    more: 'More nearby attractions',
     directory: 'Choose your next stop in Ano Poli, the historic centre or along the Thessaloniki waterfront.',
     about: 'About', continueWalk: 'Continue on foot to', photoQuestion: 'Where should I stand for a photo?', nextQuestion: 'What can I combine with this stop?', directions: 'Walking directions', basics: 'Basic information', address: 'Address or approach', area: 'Area',
-    time: 'Suggested time', hours: 'Opening and access', tickets: 'Admission', transport: 'Getting there and where to stay',
-    route: 'Suggested visit', photo: 'Where to take photos', reviews: 'Visitor reviews and map',
+    time: 'Suggested time', hours: 'Opening hours', tickets: 'Admission', transport: 'Getting there',
+    route: 'Suggested visit', photo: 'Where to take photos', reviews: 'Visitor reviews',
     map: 'Open Google Maps', reviewLink: 'View ratings, reviews and directions on Google Maps', source: 'Visitor information', photoSource: 'Photo details',
     questions: ['Which street should I use?', 'When can I go in?', 'Do I need a ticket?', 'How much time should I allow?', 'What should I look for first?'],
     start: 'Start at', fromTower: 'Walk from Trigonion Tower',
   },
   el: {
+    explore: 'Γνωρίστε το αξιοθέατο',
+    visitAdvice: 'Οργανώστε την επίσκεψη',
+    highlights: 'Τι ξεχωρίζει',
+    discovery: 'Ιστορία και αρχιτεκτονική',
+    rules: 'Κανόνες επίσκεψης',
+    lodging: 'Πού να μείνετε',
+    rating: 'Βαθμολογία και κριτικές στο Google Maps',
+    arrival: 'Διεύθυνση και οδηγίες',
+    type: 'Είδος αξιοθέατου',
+    adviceQuestion: 'Τι αξίζει περισσότερο χρόνο;',
     nearby: 'Αξιοθέατα κοντά στον Πύργο Τριγωνίου',
+    more: 'Περισσότερα κοντινά αξιοθέατα',
     directory: 'Διαλέξτε την επόμενη στάση στην Άνω Πόλη, στο ιστορικό κέντρο ή στην παραλία της Θεσσαλονίκης.',
     about: 'Σχετικά με', continueWalk: 'Συνεχίστε με τα πόδια προς', photoQuestion: 'Από πού να φωτογραφίσω;', nextQuestion: 'Ποια άλλη στάση μπορώ να συνδυάσω;', directions: 'Οδηγίες πεζοπορίας', basics: 'Βασικές πληροφορίες', address: 'Διεύθυνση ή πρόσβαση', area: 'Περιοχή',
-    time: 'Προτεινόμενος χρόνος', hours: 'Ωράριο και πρόσβαση', tickets: 'Είσοδος', transport: 'Πρόσβαση και διαμονή',
-    route: 'Προτεινόμενη επίσκεψη', photo: 'Σημεία φωτογράφισης', reviews: 'Κριτικές επισκεπτών και χάρτης',
+    time: 'Προτεινόμενος χρόνος', hours: 'Ωράριο λειτουργίας', tickets: 'Είσοδος', transport: 'Πρόσβαση',
+    route: 'Προτεινόμενη επίσκεψη', photo: 'Σημεία φωτογράφισης', reviews: 'Κριτικές επισκεπτών',
     map: 'Άνοιγμα στο Google Maps', reviewLink: 'Βαθμολογίες, κριτικές και οδηγίες στο Google Maps', source: 'Πληροφορίες επίσκεψης', photoSource: 'Στοιχεία φωτογραφίας',
     questions: ['Από ποια οδό να έρθω;', 'Πότε μπορώ να μπω;', 'Χρειάζομαι εισιτήριο;', 'Πόσο χρόνο να υπολογίσω;', 'Τι να προσέξω πρώτα;'],
     start: 'Ξεκινήστε από', fromTower: 'Πεζή διαδρομή από τον Πύργο Τριγωνίου',
   },
   zh: {
+    explore: '探索景点',
+    visitAdvice: '游览建议',
+    highlights: '景区特色',
+    discovery: '发现景点的历史与建筑',
+    rules: '游览须知',
+    lodging: '住宿建议',
+    rating: '在 Google 地图查看评分与评价',
+    arrival: '交通指南',
+    type: '景点类型',
+    adviceQuestion: '这站最值得多留时间看什么？',
     nearby: '三角塔周边景点',
+    more: '更多周边专页',
     directory: '从上城区、历史市中心和塞萨洛尼基海滨挑选下一站。',
     about: '关于', continueWalk: '步行接到下一站', photoQuestion: '站在哪里拍比较好？', nextQuestion: '这站适合和哪里一起走？', directions: '查看步行路线', basics: '基础信息', address: '地址或入口', area: '所在区域',
-    time: '建议停留', hours: '开放时间与入场', tickets: '门票', transport: '交通方式与住宿建议',
-    route: '建议游览路线', photo: '拍照机位', reviews: '游客评价与地图',
+    time: '建议停留', hours: '开放时间', tickets: '门票', transport: '交通方式',
+    route: '建议游览路线', photo: '拍照机位', reviews: '游客评价',
     map: '打开 Google 地图', reviewLink: '在 Google 地图查看评分、游客评价与导航', source: '访客信息', photoSource: '照片详情',
     questions: ['从哪条街到达？', '什么时候可以进去？', '需要门票吗？', '适合留多少时间？', '到了先看什么？'],
     start: '出发点', fromTower: '从三角塔步行到这里',
@@ -238,6 +374,8 @@ type Place = {
   tip: Record<TopicLocale, string>;
   history: Record<TopicLocale, string>;
   photo: Record<TopicLocale, string>;
+  visit: Record<TopicLocale, string>;
+  detail: Record<TopicLocale, string>;
   address: string;
   area: keyof typeof areas;
   kind: keyof typeof access;
@@ -260,9 +398,9 @@ export function getPlace(slug: string, locale: TopicLocale) {
   if (!place) return;
   const [defaultHours, defaultTickets, time] = access[place.kind][locale];
   const [hours, tickets] = schedules[id]?.[locale] ?? [defaultHours, defaultTickets];
-  const source = id === 'heptapyrgion' ? official.tower : galleries.has(id) ? official.gallery :
+  const source = visitorSites[id] ?? (id === 'heptapyrgion' ? official.tower : galleries.has(id) ? official.gallery :
     authority.has(id) ? official.monuments : heritage.has(id) ? official.unesco :
-    visitorSites[id] ?? (place.area === 'upper' ? official.upper : official.map);
+    place.area === 'upper' ? official.upper : official.map);
   const address = `${place.address}, Θεσσαλονίκη`;
   const walk = walks.find((stops) => stops.includes(id));
   const index = walk?.indexOf(id) ?? -1;
@@ -283,6 +421,11 @@ export function getPlace(slug: string, locale: TopicLocale) {
     address,
     area: areas[place.area][locale],
     transport: travel[place.area][locale],
+    lodging: lodging[place.area][locale],
+    advice: place.visit[locale],
+    detail: place.detail[locale],
+    type: visitRules[place.kind][locale][0],
+    rules: visitRules[place.kind][locale][1],
     hours, tickets, time, source,
     authority: venueStewards[id]?.[locale] ?? (authority.has(id) || heritage.has(id) ? supervisors.antiquities[locale] :
       galleries.has(id) ? supervisors.gallery[locale] : undefined),
@@ -308,6 +451,7 @@ export function addNearbyTopics(content: Record<string, Partial<Record<TopicLoca
       const answers = [place.address, place.hours, place.tickets, place.time, place.tip];
       const faq = [
         ...label.questions.map((q, index) => ({ q, a: answers[index] })),
+        { q: label.adviceQuestion, a: place.advice },
         { q: label.photoQuestion, a: place.photo },
         ...(place.next ? [{ q: label.nextQuestion, a: `${label.continueWalk} ${place.next.name}.` }] : []),
       ];
@@ -315,7 +459,7 @@ export function addNearbyTopics(content: Record<string, Partial<Record<TopicLoca
       const closeBy = nearbySlugs.filter((other) => other !== slug && registry[other.slice('nearby/'.length)].area === area).slice(0, 3);
       entry[locale] = existing
         ? { ...existing, related: [...new Set([...(existing.related ?? []), 'nearby', ...closeBy])],
-            faq: [...existing.faq, ...faq.slice(-2), ...faq.slice(0, Math.max(0, 3 - existing.faq.length))] }
+            faq: [...existing.faq, ...faq.slice(5), ...faq.slice(0, Math.max(0, 2 - existing.faq.length))] }
         : { title: place.name, description: place.tip, intro: place.tip, updated: '', sections: [], faq, related: ['nearby', ...closeBy] };
     }
   }

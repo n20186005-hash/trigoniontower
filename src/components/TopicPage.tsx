@@ -106,10 +106,13 @@ export default function TopicPage({
         </h1>
 
         {place && (
-          <div className="mb-6 text-sm" style={{ color: 'var(--text-secondary)' }}>
-            <p className="mb-2">{place.localName} · {place.area}</p>
-            <p className="mb-2">{place.hours}</p>
-            <a href={place.map} className="underline" style={{ color: 'var(--accent)' }}>{visit.map} · {place.name}</a>
+          <div className="mb-6" style={{ color: 'var(--text-secondary)' }}>
+            <p className="text-lg mb-2">{place.type} · {place.area}</p>
+            <p className="text-sm mb-2">{place.hours}</p>
+            <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              <a href={place.map} className="underline" style={{ color: 'var(--accent)' }}>{visit.map} · {place.name}</a>
+              <a href={place.map} className="underline" style={{ color: 'var(--accent)' }}>{visit.rating}</a>
+            </div>
           </div>
         )}
         {place?.image && (
@@ -121,60 +124,52 @@ export default function TopicPage({
             </figcaption>
           </figure>
         )}
-        {place && (
-          <section className="mb-8 rounded-xl p-5 leading-relaxed" style={{ background: 'var(--card-bg)' }}
-            aria-labelledby="about-place">
-            <h2 id="about-place" className="font-display text-2xl font-semibold mb-3">
-              {visit.about}{locale === 'zh' ? '' : ' '}{place.name}
-            </h2>
-            {place.authority && <p className="mb-2">{place.authority}</p>}
-            <p>{place.history}</p>
-          </section>
-        )}
-        {content.intro !== place?.tip && (
-          <p className="text-base leading-relaxed mb-8" style={{ color: 'var(--text-secondary)' }}>
-            {content.intro}
-          </p>
-        )}
 
-        {place && (
+        {place ? (
           <>
-            <section className="mb-8">
-              <h2 className="font-display text-2xl font-semibold mb-3">{visit.basics}</h2>
+            <VisitSection title={visit.explore}>
+              <p>{content.intro === place.tip ? place.history : content.intro}</p>
+            </VisitSection>
+            <VisitSection title={visit.visitAdvice}>
+              <p className="mb-2"><strong>{visit.time}</strong> · {place.time}</p>
+              <p>{place.advice}</p>
+            </VisitSection>
+            <VisitSection title={visit.highlights}><p>{place.tip}</p></VisitSection>
+            <section className="mb-8 rounded-xl p-5 leading-relaxed" style={{ background: 'var(--card-bg)' }}
+              aria-labelledby="about-place">
+              <h2 id="about-place" className="font-display text-2xl font-semibold mb-3">
+                {visit.about}{locale === 'zh' ? '' : ' '}{place.name}
+              </h2>
+              {place.authority && <p className="mb-2">{place.authority}</p>}
+              <p>{content.intro === place.tip ? `${place.type} · ${place.localName} · ${place.area}` : place.history}</p>
+            </section>
+            <VisitSection title={visit.basics}>
               <dl className="divide-y rounded-xl p-4" style={{ background: 'var(--card-bg)' }}>
-                {[[visit.address, place.address], [visit.area, place.area], [visit.time, place.time],
-                  [visit.hours, place.hours], [visit.tickets, place.tickets]].map(([title, value]) => (
+                {[[visit.type, place.type], [visit.address, place.address], [visit.area, place.area], [visit.time, place.time]].map(([title, value]) => (
                   <div key={title} className="grid gap-1 py-2 sm:grid-cols-2">
                     <dt className="font-medium">{title}</dt>
                     <dd>{value}</dd>
                   </div>
                 ))}
               </dl>
-              <a href={place.source} className="mt-3 inline-block underline" style={{ color: 'var(--accent)' }}>{visit.source}</a>
-            </section>
-            <section className="mb-8">
-              <h2 className="font-display text-2xl font-semibold mb-3">{visit.transport}</h2>
+            </VisitSection>
+            <VisitSection title={visit.hours}>
+              <p>{place.hours}</p>
+              <a href={place.source} className="mt-2 inline-block underline" style={{ color: 'var(--accent)' }}>{visit.source}</a>
+            </VisitSection>
+            <VisitSection title={visit.tickets}><p>{place.tickets}</p></VisitSection>
+            <VisitSection title={visit.transport}>
               <p>{place.transport}</p>
               <a href={place.fromTower} className="mt-2 inline-block underline">{visit.fromTower}</a>
-            </section>
-            <section className="mb-8">
-              <h2 className="font-display text-2xl font-semibold mb-3">{visit.route}</h2>
-              <ol className="list-decimal pl-6 space-y-2">
-                <li>{visit.start} {place.address}</li>
-                <li>{place.tip}</li>
-                {place.next && (
-                  <li>
-                    {visit.continueWalk} <a className="underline" href={`/${locale}/${place.next.slug}`}>{place.next.name}</a>
-                    {' · '}<a className="underline" href={place.next.walkingMap}>{visit.directions}</a>
-                  </li>
-                )}
-              </ol>
-            </section>
-            <section className="mb-8">
-              <h2 className="font-display text-2xl font-semibold mb-3">{visit.photo}</h2>
-              <p>{place.photo}</p>
-            </section>
+            </VisitSection>
+            <VisitSection title={visit.discovery}>
+              <p>{place.detail}</p>
+            </VisitSection>
           </>
+        ) : (
+          <p className="text-base leading-relaxed mb-8" style={{ color: 'var(--text-secondary)' }}>
+            {content.intro}
+          </p>
         )}
 
         {content.sections.map((s) => (
@@ -200,6 +195,33 @@ export default function TopicPage({
             </p>
           </section>
         ))}
+
+        {place && (
+          <>
+            <VisitSection title={visit.route}>
+              <ol className="list-decimal pl-6 space-y-2">
+                <li>{visit.start} {place.address}</li>
+                <li>{place.tip}</li>
+                {place.next && (
+                  <li>
+                    {visit.continueWalk} <a className="underline" href={`/${locale}/${place.next.slug}`}>{place.next.name}</a>
+                    {' · '}<a className="underline" href={place.next.walkingMap}>{visit.directions}</a>
+                  </li>
+                )}
+              </ol>
+            </VisitSection>
+            <VisitSection title={visit.rules}><p>{place.rules}</p></VisitSection>
+            <VisitSection title={visit.photo}><p>{place.photo}</p></VisitSection>
+            <VisitSection title={visit.lodging}><p>{place.lodging}</p></VisitSection>
+            <VisitSection title={visit.reviews}>
+              <a href={place.map} className="underline" style={{ color: 'var(--accent)' }}>{visit.reviewLink}</a>
+            </VisitSection>
+            <VisitSection title={visit.arrival}>
+              <p className="mb-2">{place.address}</p>
+              <a href={place.map} className="underline" style={{ color: 'var(--accent)' }}>{visit.map} · {place.name}</a>
+            </VisitSection>
+          </>
+        )}
 
         {content.faq.length > 0 && (
           <section className="mb-8">
@@ -237,7 +259,7 @@ export default function TopicPage({
               className="font-display text-2xl font-semibold mb-4"
               style={{ color: 'var(--text-primary)' }}
             >
-              {labels.related}
+              {place ? visit.more : labels.related}
             </h2>
             <ul className="space-y-2">
               {related.map((r) => (
@@ -255,14 +277,16 @@ export default function TopicPage({
           </section>
         )}
 
-        {place && (
-          <section className="mb-8">
-            <h2 className="font-display text-2xl font-semibold mb-3">{visit.reviews}</h2>
-            <p className="mb-2">{place.address}</p>
-            <a href={place.map} className="underline" style={{ color: 'var(--accent)' }}>{visit.reviewLink}</a>
-          </section>
-        )}
       </div>
     </main>
+  );
+}
+
+function VisitSection({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <section className="mb-8 leading-relaxed">
+      <h2 className="font-display text-2xl font-semibold mb-3">{title}</h2>
+      {children}
+    </section>
   );
 }
