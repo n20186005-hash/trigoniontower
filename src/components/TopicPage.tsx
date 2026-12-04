@@ -109,7 +109,7 @@ export default function TopicPage({
           <div className="mb-6 text-sm" style={{ color: 'var(--text-secondary)' }}>
             <p className="mb-2">{place.localName} · {place.area}</p>
             <p className="mb-2">{place.hours}</p>
-            <a href={place.map} className="underline" style={{ color: 'var(--accent)' }}>{visit.map}</a>
+            <a href={place.map} className="underline" style={{ color: 'var(--accent)' }}>{visit.map} · {place.name}</a>
           </div>
         )}
         {place?.image && (
@@ -121,18 +121,21 @@ export default function TopicPage({
             </figcaption>
           </figure>
         )}
-        {place?.authority && (
-          <section className="mb-6 rounded-xl p-4" style={{ background: 'var(--card-bg)' }}>
-            <h2 className="font-display text-xl font-semibold mb-2">{visit.about}</h2>
-            <p>{place.authority}</p>
+        {place && (
+          <section className="mb-8 rounded-xl p-5 leading-relaxed" style={{ background: 'var(--card-bg)' }}
+            aria-labelledby="about-place">
+            <h2 id="about-place" className="font-display text-2xl font-semibold mb-3">
+              {visit.about}{locale === 'zh' ? '' : ' '}{place.name}
+            </h2>
+            {place.authority && <p className="mb-2">{place.authority}</p>}
+            <p>{place.history}</p>
           </section>
         )}
-        <p
-          className="text-base leading-relaxed mb-8"
-          style={{ color: 'var(--text-secondary)' }}
-        >
-          {content.intro}
-        </p>
+        {content.intro !== place?.tip && (
+          <p className="text-base leading-relaxed mb-8" style={{ color: 'var(--text-secondary)' }}>
+            {content.intro}
+          </p>
+        )}
 
         {place && (
           <>
@@ -152,18 +155,24 @@ export default function TopicPage({
             <section className="mb-8">
               <h2 className="font-display text-2xl font-semibold mb-3">{visit.transport}</h2>
               <p>{place.transport}</p>
+              <a href={place.fromTower} className="mt-2 inline-block underline">{visit.fromTower}</a>
             </section>
             <section className="mb-8">
               <h2 className="font-display text-2xl font-semibold mb-3">{visit.route}</h2>
               <ol className="list-decimal pl-6 space-y-2">
-                <li>{visit.routeSteps[0]}</li>
-                <li>{visit.routeSteps[1]}</li>
+                <li>{visit.start} {place.address}</li>
                 <li>{place.tip}</li>
+                {place.next && (
+                  <li>
+                    {visit.continueWalk} <a className="underline" href={`/${locale}/${place.next.slug}`}>{place.next.name}</a>
+                    {' · '}<a className="underline" href={place.next.walkingMap}>{visit.directions}</a>
+                  </li>
+                )}
               </ol>
             </section>
             <section className="mb-8">
               <h2 className="font-display text-2xl font-semibold mb-3">{visit.photo}</h2>
-              <p>{visit.photoAdvice}</p>
+              <p>{place.photo}</p>
             </section>
           </>
         )}

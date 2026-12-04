@@ -69,7 +69,7 @@ const official = {
   tower: 'https://www.hh.gr/en/destinations/heptapyrgion-and-trigonion-tower/',
   upper: 'https://thessaloniki.gr/ano-poli/?lang=en',
   map: 'https://thessaloniki.travel/wp-content/uploads/2026/02/ROADPLAN-SIGHTS-MAP-UPDATED.pdf',
-  unesco: 'https://whc.unesco.org/en/list/456/maps/',
+  unesco: 'https://whc.unesco.org/en/list/456/',
   gallery: 'https://thessaloniki.travel/exploring-the-city/art-culture/museums/municipal-art-gallery/',
 };
 
@@ -88,7 +88,7 @@ const supervisors = {
 
 const authority = new Set(['heptapyrgion', 'rotunda', 'arch-of-galerius', 'galerius-palace', 'roman-forum',
   'agios-dimitrios', 'agia-sofia', 'panagia-chalkeon', 'agios-panteleimon', 'holy-apostles',
-  'agios-nikolaos-orphanos', 'profitis-ilias', 'thessaloniki-walls', 'anna-paleologina-gate']);
+  'agios-nikolaos-orphanos', 'profitis-ilias', 'thessaloniki-walls', 'anna-paleologina-gate', 'bey-hamam']);
 const galleries = new Set(['alatza-imaret', 'yeni-mosque', 'villa-bianca']);
 const heritage = new Set(['vlatadon-monastery', 'hosios-david', 'byzantine-bath', 'agia-aikaterini',
   'acheiropoietos', 'transfiguration-church']);
@@ -97,11 +97,85 @@ const visitorSites: Record<string, string> = {
   'byzantine-culture-museum': 'https://www.mbp.gr/en/visit/',
   'white-tower': 'https://www.mbp.gr/en/visit/',
   'jewish-museum': 'https://www.jmth.gr/',
-  'cinema-museum': 'https://www.filmfestival.gr/en/cinema-museum',
+  'cinema-museum': 'https://filmfestival.gr/en/tiff/locations/warehouse-a/',
+  'hamza-bey-mosque': 'https://www.momus.gr/en/museum/hamza-bey-mosque-alcazar',
+  'ote-tower': 'https://www.skyline.bar/history/',
+  'umbrellas': 'https://symmetexo.thessaloniki.gr/en/pillar/improving-quality-of-life/',
   'modiano-market': 'https://www.agoramodiano.com/',
-  'ataturk-museum': 'https://thessaloniki.travel/exploring-the-city/art-culture/museums/ataturk-museum/',
+  'ataturk-museum': 'https://visit-centralmacedonia.gr/en/what-to-do/64/culture/398/ataturk-museum',
+  'kapani-market': 'https://thessaloniki.gr/markets/?lang=en',
   'holy-archangels': 'https://thessaloniki.travel/exploring-the-city/religion/greek-orthodox-churches/church-of-taxiarches/',
 };
+
+const venueStewards: Record<string, Record<TopicLocale, string>> = {
+  'archaeological-museum': {
+    en: 'The museum’s Board of Directors sets policy and oversees the General Director and museum departments.',
+    el: 'Το Διοικητικό Συμβούλιο του μουσείου καθορίζει τη στρατηγική και εποπτεύει τη γενική διεύθυνση και τα τμήματα.',
+    zh: '考古博物馆由馆方理事会制定运营方针，并监督总馆长及各馆务部门。',
+  },
+  'byzantine-culture-museum': {
+    en: 'The museum is a public institution led by its Board of Directors and General Directorate.',
+    el: 'Το μουσείο είναι νομικό πρόσωπο δημοσίου δικαίου, με Διοικητικό Συμβούλιο και Γενική Διεύθυνση.',
+    zh: '拜占庭文化博物馆是公共文化机构，由馆方理事会与总管理部门负责。',
+  },
+  'ataturk-museum': {
+    en: 'The museum occupies a house within the Turkish Consulate grounds. Use the public museum entrance on Apostolou Pavlou Street.',
+    el: 'Το μουσείο στεγάζεται σε οικία εντός του τουρκικού προξενείου. Χρησιμοποιήστε την είσοδο του μουσείου στην Αποστόλου Παύλου.',
+    zh: '博物馆设在土耳其驻塞萨洛尼基总领事馆内，游客走阿波斯托卢·帕夫卢街的博物馆入口。',
+  },
+  'kapani-market': {
+    en: 'Kapani is a public market listed by the Municipality of Thessaloniki. The individual traders run their own stalls.',
+    el: 'Το Καπάνι είναι δημόσια αγορά που παρουσιάζει ο Δήμος Θεσσαλονίκης. Οι έμποροι λειτουργούν τους δικούς τους πάγκους.',
+    zh: '卡帕尼是塞萨洛尼基市政府介绍的公共市场，各摊位由商户独立经营。',
+  },
+  'hamza-bey-mosque': {
+    en: 'The Ministry of Culture, MOMus and the city’s Ephorate of Antiquities oversee the restored building as a cultural venue.',
+    el: 'Το Υπουργείο Πολιτισμού, το MOMus και η Εφορεία Αρχαιοτήτων της πόλης έχουν την εποπτεία του ανακαινισμένου πολιτιστικού χώρου.',
+    zh: '修复后的文化场馆由希腊文化部、塞萨洛尼基都会视觉艺术博物馆组织及塞萨洛尼基市文物局共同负责。',
+  },
+  'aristotelous-square': {
+    en: 'The Municipality of Thessaloniki oversees the public square through its public-space projects and maintenance department.',
+    el: 'Ο Δήμος Θεσσαλονίκης έχει την ευθύνη του δημόσιου χώρου μέσω της Διεύθυνσης Έργων Αναπλάσεων και Συντηρήσεων Δημοσίου Χώρου.',
+    zh: '广场是公共空间，由塞萨洛尼基市政府公共空间改造及维护部门负责。',
+  },
+  'ote-tower': {
+    en: 'The tower stands within TIF HELEXPO. SKYLINE operates the café and viewing floor open to visitors.',
+    el: 'Ο πύργος βρίσκεται στη ΔΕΘ HELEXPO. Η SKYLINE λειτουργεί το καφέ και τον επισκέψιμο χώρο θέας.',
+    zh: '通信塔位于 TIF HELEXPO 会展区，游客可进入的观景层和咖啡厅由 SKYLINE 运营。',
+  },
+  'white-tower': {
+    en: 'The Museum of Byzantine Culture runs visits and the exhibition inside the White Tower.',
+    el: 'Το Μουσείο Βυζαντινού Πολιτισμού οργανώνει τις επισκέψεις και την έκθεση στον Λευκό Πύργο.',
+    zh: '白塔内部展览和入塔参观由塞萨洛尼基拜占庭文化博物馆运营。',
+  },
+  'cinema-museum': {
+    en: 'The Thessaloniki International Film Festival operates the museum and its screening room in Warehouse A.',
+    el: 'Το Διεθνές Φεστιβάλ Κινηματογράφου Θεσσαλονίκης λειτουργεί το μουσείο και την αίθουσα προβολών στην Αποθήκη Α.',
+    zh: '第一码头 A 仓库里的电影博物馆及放映厅由塞萨洛尼基国际电影节运营。',
+  },
+  'jewish-museum': {
+    en: 'The Jewish Community of Thessaloniki founded the museum in its former commercial arcade.',
+    el: 'Η Ισραηλιτική Κοινότητα Θεσσαλονίκης ίδρυσε το μουσείο στην παλιά εμπορική στοά της.',
+    zh: '塞萨洛尼基犹太社群在其旧商业拱廊内创办了这座博物馆。',
+  },
+  'umbrellas': {
+    en: 'The George Zongolopoulos Foundation restored the steel sculpture on the public waterfront.',
+    el: 'Το Ίδρυμα Γιώργου Ζογγολόπουλου αποκατέστησε το μεταλλικό γλυπτό στον δημόσιο παραλιακό χώρο.',
+    zh: '这组设在公共海滨的钢制雕塑由乔治·佐戈洛普洛斯基金会负责实施修复。',
+  },
+};
+
+const walks = [
+  ['heptapyrgion', 'anna-paleologina-gate', 'thessaloniki-walls', 'pasha-gardens'],
+  ['vlatadon-monastery', 'hosios-david', 'holy-archangels', 'byzantine-bath', 'agios-nikolaos-orphanos', 'ataturk-museum'],
+  ['agia-aikaterini', 'profitis-ilias', 'alatza-imaret', 'agios-dimitrios', 'roman-forum'],
+  ['rotunda', 'arch-of-galerius', 'agios-panteleimon', 'transfiguration-church', 'galerius-palace'],
+  ['acheiropoietos', 'agia-sofia', 'bey-hamam', 'panagia-chalkeon', 'kapani-market',
+    'hamza-bey-mosque', 'holy-apostles'],
+  ['pazar-hamam', 'modiano-market', 'jewish-museum', 'aristotelous-square', 'cinema-museum'],
+  ['white-tower', 'alexander-statue', 'umbrellas', 'byzantine-culture-museum', 'archaeological-museum',
+    'ote-tower', 'yeni-mosque', 'villa-bianca'],
+];
 
 const schedules: Record<string, Record<TopicLocale, [string, string]>> = {
   heptapyrgion: {
@@ -130,41 +204,40 @@ const labels = {
   en: {
     nearby: 'Attractions near Trigonion Tower',
     directory: 'Choose your next stop in Ano Poli, the historic centre or along the Thessaloniki waterfront.',
-    about: 'About this stop', basics: 'Basic information', address: 'Address or approach', area: 'Area',
+    about: 'About', continueWalk: 'Continue on foot to', photoQuestion: 'Where should I stand for a photo?', nextQuestion: 'What can I combine with this stop?', directions: 'Walking directions', basics: 'Basic information', address: 'Address or approach', area: 'Area',
     time: 'Suggested time', hours: 'Opening and access', tickets: 'Admission', transport: 'Getting there and where to stay',
     route: 'Suggested visit', photo: 'Where to take photos', reviews: 'Visitor reviews and map',
     map: 'Open Google Maps', reviewLink: 'View ratings, reviews and directions on Google Maps', source: 'Visitor information', photoSource: 'Photo details',
     questions: ['Which street should I use?', 'When can I go in?', 'Do I need a ticket?', 'How much time should I allow?', 'What should I look for first?'],
-    routeSteps: ['Start at the address listed above and look for the local name on the entrance sign.', 'Check the opening arrangements before continuing inside.'],
-    photoAdvice: 'Use a public pavement or a permitted visitor area for your first photo. Inside, follow posted photography rules.',
+    start: 'Start at', fromTower: 'Walk from Trigonion Tower',
   },
   el: {
     nearby: 'Αξιοθέατα κοντά στον Πύργο Τριγωνίου',
     directory: 'Διαλέξτε την επόμενη στάση στην Άνω Πόλη, στο ιστορικό κέντρο ή στην παραλία της Θεσσαλονίκης.',
-    about: 'Σχετικά με τη στάση', basics: 'Βασικές πληροφορίες', address: 'Διεύθυνση ή πρόσβαση', area: 'Περιοχή',
+    about: 'Σχετικά με', continueWalk: 'Συνεχίστε με τα πόδια προς', photoQuestion: 'Από πού να φωτογραφίσω;', nextQuestion: 'Ποια άλλη στάση μπορώ να συνδυάσω;', directions: 'Οδηγίες πεζοπορίας', basics: 'Βασικές πληροφορίες', address: 'Διεύθυνση ή πρόσβαση', area: 'Περιοχή',
     time: 'Προτεινόμενος χρόνος', hours: 'Ωράριο και πρόσβαση', tickets: 'Είσοδος', transport: 'Πρόσβαση και διαμονή',
     route: 'Προτεινόμενη επίσκεψη', photo: 'Σημεία φωτογράφισης', reviews: 'Κριτικές επισκεπτών και χάρτης',
     map: 'Άνοιγμα στο Google Maps', reviewLink: 'Βαθμολογίες, κριτικές και οδηγίες στο Google Maps', source: 'Πληροφορίες επίσκεψης', photoSource: 'Στοιχεία φωτογραφίας',
     questions: ['Από ποια οδό να έρθω;', 'Πότε μπορώ να μπω;', 'Χρειάζομαι εισιτήριο;', 'Πόσο χρόνο να υπολογίσω;', 'Τι να προσέξω πρώτα;'],
-    routeSteps: ['Ξεκινήστε από την παραπάνω διεύθυνση και αναζητήστε την ονομασία στην είσοδο.', 'Δείτε τους όρους επίσκεψης πριν μπείτε.'],
-    photoAdvice: 'Φωτογραφίστε αρχικά από δημόσιο πεζοδρόμιο ή επιτρεπόμενο χώρο. Στο εσωτερικό τηρήστε τους αναρτημένους κανόνες.',
+    start: 'Ξεκινήστε από', fromTower: 'Πεζή διαδρομή από τον Πύργο Τριγωνίου',
   },
   zh: {
     nearby: '三角塔周边景点',
     directory: '从上城区、历史市中心和塞萨洛尼基海滨挑选下一站。',
-    about: '关于这处景点', basics: '基础信息', address: '地址或入口', area: '所在区域',
+    about: '关于', continueWalk: '步行接到下一站', photoQuestion: '站在哪里拍比较好？', nextQuestion: '这站适合和哪里一起走？', directions: '查看步行路线', basics: '基础信息', address: '地址或入口', area: '所在区域',
     time: '建议停留', hours: '开放时间与入场', tickets: '门票', transport: '交通方式与住宿建议',
     route: '建议游览路线', photo: '拍照机位', reviews: '游客评价与地图',
     map: '打开 Google 地图', reviewLink: '在 Google 地图查看评分、游客评价与导航', source: '访客信息', photoSource: '照片详情',
     questions: ['从哪条街到达？', '什么时候可以进去？', '需要门票吗？', '适合留多少时间？', '到了先看什么？'],
-    routeSteps: ['按上方地址到达，认准入口处的希腊文名称。', '按该景点的开放安排选择入内或从街上看外观。'],
-    photoAdvice: '先从公共人行道或允许停留的访客区取景，室内拍摄按现场标识。',
+    start: '出发点', fromTower: '从三角塔步行到这里',
   },
 };
 
 type Place = {
   name: Record<TopicLocale, string>;
   tip: Record<TopicLocale, string>;
+  history: Record<TopicLocale, string>;
+  photo: Record<TopicLocale, string>;
   address: string;
   area: keyof typeof areas;
   kind: keyof typeof access;
@@ -172,6 +245,10 @@ type Place = {
 };
 
 const registry = places as Record<string, Place>;
+export const featuredNearby = [
+  'nearby/heptapyrgion', 'nearby/rotunda', 'nearby/white-tower', 'nearby/roman-forum', 'nearby/umbrellas',
+];
+
 export const nearbySlugs = Object.keys(registry).map((id) => `nearby/${id}`);
 const locales = ['el', 'en', 'zh'] as const;
 export const nearbyLabels = labels;
@@ -187,17 +264,32 @@ export function getPlace(slug: string, locale: TopicLocale) {
     authority.has(id) ? official.monuments : heritage.has(id) ? official.unesco :
     visitorSites[id] ?? (place.area === 'upper' ? official.upper : official.map);
   const address = `${place.address}, Θεσσαλονίκη`;
+  const walk = walks.find((stops) => stops.includes(id));
+  const index = walk?.indexOf(id) ?? -1;
+  const nextId = walk?.[index + 1] ?? walk?.[index - 1];
+  const next = nextId ? registry[nextId] : undefined;
+  const query = `${place.name.el}, ${address}`;
+  const walkingMap = next ? `https://www.google.com/maps/dir/?${new URLSearchParams({
+    api: '1', origin: query, destination: `${next.name.el}, ${next.address}, Θεσσαλονίκη`,
+    travelmode: 'walking',
+  })}` : undefined;
   return {
     name: place.name[locale],
     localName: place.name.el,
     tip: place.tip[locale],
+    history: place.history[locale],
+    photo: place.photo[locale],
+    next: next && { name: next.name[locale], slug: `nearby/${nextId}`, walkingMap },
     address,
     area: areas[place.area][locale],
     transport: travel[place.area][locale],
     hours, tickets, time, source,
-    authority: authority.has(id) ? supervisors.antiquities[locale] :
-      galleries.has(id) ? supervisors.gallery[locale] : undefined,
-    map: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.name.el}, ${address}`)}`,
+    authority: venueStewards[id]?.[locale] ?? (authority.has(id) || heritage.has(id) ? supervisors.antiquities[locale] :
+      galleries.has(id) ? supervisors.gallery[locale] : undefined),
+    map: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`,
+    fromTower: `https://www.google.com/maps/dir/?${new URLSearchParams({
+      api: '1', origin: 'Πύργος Τριγωνίου, Θεσσαλονίκη', destination: query, travelmode: 'walking',
+    })}`,
     image: place.image,
   };
 }
@@ -214,12 +306,16 @@ export function addNearbyTopics(content: Record<string, Partial<Record<TopicLoca
       const entry = (content[slug] ??= {});
       const existing = entry[locale];
       const answers = [place.address, place.hours, place.tickets, place.time, place.tip];
-      const faq = label.questions.map((q, index) => ({ q, a: answers[index] }));
+      const faq = [
+        ...label.questions.map((q, index) => ({ q, a: answers[index] })),
+        { q: label.photoQuestion, a: place.photo },
+        ...(place.next ? [{ q: label.nextQuestion, a: `${label.continueWalk} ${place.next.name}.` }] : []),
+      ];
       const area = registry[slug.slice('nearby/'.length)].area;
       const closeBy = nearbySlugs.filter((other) => other !== slug && registry[other.slice('nearby/'.length)].area === area).slice(0, 3);
       entry[locale] = existing
         ? { ...existing, related: [...new Set([...(existing.related ?? []), 'nearby', ...closeBy])],
-            faq: [...existing.faq, ...faq.slice(0, Math.max(0, 5 - existing.faq.length))] }
+            faq: [...existing.faq, ...faq.slice(-2), ...faq.slice(0, Math.max(0, 3 - existing.faq.length))] }
         : { title: place.name, description: place.tip, intro: place.tip, updated: '', sections: [], faq, related: ['nearby', ...closeBy] };
     }
   }

@@ -27,6 +27,7 @@ import SourcesSection from '@/components/SourcesSection';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
 import TopicLinks from '@/components/TopicLinks';
+import { featuredNearby } from '@/lib/nearby';
 import { topicSlugsForLocale, type TopicLocale } from '@/lib/topics';
 
 export default async function HomePage({
@@ -69,9 +70,10 @@ export default async function HomePage({
         <FAQ />
         <SourcesSection />
         <MapEmbed />
+        <TopicLinks locale={locale as TopicLocale} nearby slugs={['nearby', ...featuredNearby]} />
         <TopicLinks
           locale={locale as 'el' | 'en' | 'zh'}
-          slugs={topicSlugsForLocale(locale as TopicLocale).filter((slug) => !slug.startsWith('nearby/'))}
+          slugs={topicSlugsForLocale(locale as TopicLocale).filter((slug) => slug !== 'nearby' && !slug.startsWith('nearby/'))}
         />
       </main>
       <Footer />
