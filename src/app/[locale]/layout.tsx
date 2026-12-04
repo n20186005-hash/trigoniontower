@@ -2,7 +2,9 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
+
+export const viewport: Viewport = { themeColor: '#3a7a8d' };
 import { siteConfig, heroImageAbsolute } from '@/config';
 
 export function generateStaticParams() {
@@ -48,106 +50,7 @@ export async function generateMetadata({
       ],
     },
     manifest: '/manifest.webmanifest',
-    themeColor: '#3a7a8d',
   };
-}
-
-function buildJsonLd(messages: any, locale: string, selfUrl: string) {
-  const faqItems = (messages?.faq?.items || []) as Array<{ q: string; a: string }>;
-
-  const touristAttraction = {
-    '@context': 'https://schema.org',
-    '@type': 'TouristAttraction',
-    '@id': `${siteConfig.url}/#attraction`,
-    name: siteConfig.attractionFullName,
-    alternateName: [
-      siteConfig.attractionShortName,
-      siteConfig.attractionGreekName,
-      `${siteConfig.city} ${siteConfig.attractionFullName}`,
-      'Trigonion-Turm',
-      'Trigonenturm',
-      'Trigonion Kulesi',
-      'Torre della Catena',
-    ],
-    description: messages.meta.description,
-    telephone: siteConfig.phone,
-    url: siteConfig.url,
-    image: [heroImageAbsolute],
-    isAccessibleForFree: true,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: siteConfig.streetAddress,
-      addressLocality: siteConfig.city,
-      addressRegion: siteConfig.stateProvince,
-      postalCode: siteConfig.postalCode,
-      addressCountry: siteConfig.countryCode,
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: siteConfig.latitude,
-      longitude: siteConfig.longitude,
-    },
-    hasMap: siteConfig.mapsUrl,
-    sameAs: [siteConfig.mapsUrl, siteConfig.govtTourismUrl],
-  };
-
-  const faqPage = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqItems.map((item) => ({
-      '@type': 'Question',
-      name: item.q,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.a,
-      },
-    })),
-  };
-
-  // Publisher identity — signals a non-commercial editorial project (E-E-A-T)
-  const organization = {
-    '@context': 'https://schema.org',
-    '@type': ['Organization', 'NGO'],
-    '@id': `${siteConfig.url}/#organization`,
-    name: siteConfig.organizationName,
-    alternateName: siteConfig.siteName,
-    url: siteConfig.url,
-    description: messages.footer.organizationDescription,
-  };
-
-  const webSite = {
-    '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    '@id': `${siteConfig.url}/#website`,
-    url: siteConfig.url,
-    name: siteConfig.siteName,
-    inLanguage: routing.locales,
-    publisher: {
-      '@id': `${siteConfig.url}/#organization`,
-    },
-  };
-
-  const webPage = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    '@id': `${selfUrl}#webpage`,
-    url: selfUrl,
-    name: messages.meta.title,
-    description: messages.meta.description,
-    inLanguage: locale,
-    dateModified: siteConfig.contentUpdated,
-    isPartOf: {
-      '@id': `${siteConfig.url}/#website`,
-    },
-    about: {
-      '@id': `${siteConfig.url}/#attraction`,
-    },
-    publisher: {
-      '@id': `${siteConfig.url}/#organization`,
-    },
-  };
-
-  return [touristAttraction, faqPage, organization, webSite, webPage];
 }
 
 export default async function LocaleLayout({
@@ -159,13 +62,12 @@ export default async function LocaleLayout({
 }) {
   const { locale } = await params;
 
-  if (!routing.locales.includes(locale as any)) {
+  if (!routing.locales.some((language) => language === locale)) {
     notFound();
   }
 
   setRequestLocale(locale);
   const messages = await getMessages();
-  const jsonLd = buildJsonLd(messages, locale, `${siteConfig.url}/${locale}`);
 
   return (
     <html lang={locale === 'zh' ? 'zh-CN' : locale === 'el' ? 'el-GR' : 'en'} suppressHydrationWarning>
@@ -189,14 +91,6 @@ export default async function LocaleLayout({
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
         <meta name="apple-mobile-web-app-title" content={siteConfig.attractionShortName} />
-        {/* JSON-LD structured data */}
-        {jsonLd.map((obj, i) => (
-          <script
-            key={i}
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(obj) }}
-          />
-        ))}
         <script
           dangerouslySetInnerHTML={{
             __html: `

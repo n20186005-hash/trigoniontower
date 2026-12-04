@@ -1,9 +1,9 @@
 import { CONTENT, type TopicContent, type TopicLocale } from '@/lib/topics';
 
 const HEADINGS: Record<TopicLocale, string> = {
-  el: 'Εξερευνήστε την Άνω Πόλη',
-  en: 'Explore Ano Poli',
-  zh: '探索上城区',
+  el: 'Εξερευνήστε την Άνω Πόλη και τα γύρω αξιοθέατα',
+  en: 'Explore Ano Poli and nearby attractions',
+  zh: '探索上城区及周边景点',
 };
 
 export default function TopicLinks({

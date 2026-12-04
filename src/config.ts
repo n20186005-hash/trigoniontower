@@ -56,15 +56,6 @@ export const siteConfig = {
   rating: '4.7',
   reviewCount: '7,951',
 
-  /**
-   * Opening hours.
-   * The open ramparts and exterior viewing area are freely accessible at any
-   * time. Entry into the tower interior is organised by the Hellenic Heritage
-   * organisation (full €5 / reduced €3; Friday by reservation) and follows its
-   * own schedule, which can change — always re-verify with the Ephorate of
-   * Antiquities of Thessaloniki City before travelling.
-   */
-
   // Assets
   heroImage: '/gallery/trigonion-tower-01.jpg',
   heroImageEncoded: '/gallery/trigonion-tower-01.jpg',

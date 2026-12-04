@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
 import { siteConfig } from '@/config';
-import { TOPIC_SLUGS, CONTENT, topicLocales } from '@/lib/topics';
+import { TOPIC_SLUGS, topicLocales } from '@/lib/topics';
 
 // Keep in sync with the routes under src/app/[locale]/
 const pages = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings'];

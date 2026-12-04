@@ -1,7 +1,8 @@
 'use client';
 
 import { useLocale } from 'next-intl';
-import { useRouter, usePathname, routing, type Locale } from '@/i18n/routing';
+import { routing, type Locale } from '@/i18n/routing';
+import { usePathname } from 'next/navigation';
 import { useState, useRef, useEffect } from 'react';
 
 const labels: Record<string, string> = {
@@ -10,9 +11,8 @@ const labels: Record<string, string> = {
   el: 'Ελληνικά',
 };
 
-export default function LanguageToggle() {
+export default function LanguageToggle({ availableLocales = [...routing.locales] }: { availableLocales?: Locale[] }) {
   const locale = useLocale();
-  const router = useRouter();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -31,8 +31,9 @@ export default function LanguageToggle() {
     setOpen(false);
     if (next === locale) return;
     
-    // Build the new path
-    const newPath = pathname === '/' ? `/${next}` : `/${next}${pathname}`;
+    const segments = pathname.split('/');
+    segments[1] = next;
+    const newPath = segments.join('/');
     window.location.href = newPath;
   }
 
@@ -63,7 +64,7 @@ export default function LanguageToggle() {
           className="absolute right-0 mt-2 w-40 rounded-lg shadow-lg overflow-hidden z-50"
           style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}
         >
-          {routing.locales.map((loc) => (
+          {availableLocales.map((loc) => (
             <button
               key={loc}
               onClick={() => switchLocale(loc as Locale)}

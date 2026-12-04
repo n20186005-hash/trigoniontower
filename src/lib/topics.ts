@@ -1,8 +1,4 @@
-// Content registry for the expanded "Trigonion Tower + Ano Poli" guide.
-// Topic slugs are language-agnostic and reused across locales (see the brief:
-// English under /en/, Greek under /el/). Chinese is intentionally not expanded
-// yet (see editorial decision), so topic pages are published only for locales
-// that have content below.
+import { addNearbyTopics, nearbySlugs } from './nearby';
 
 export type TopicLocale = 'el' | 'en' | 'zh';
 
@@ -173,7 +169,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         {
           id: 'tickets',
           title: 'Interior tickets',
-          body: 'According to the Hellenic Heritage page, interior visits are full €5 / reduced €3, and on Fridays they are by reservation. Because this arrangement can change, confirm the current days, hours and price with the Ephorate of Antiquities of Thessaloniki City before you travel.',
+          body: 'According to the Hellenic Heritage page, interior visits are full €5 / reduced €3, and from November through March Friday visits are by appointment. Because this arrangement can change, confirm the current days, hours and price with the Ephorate of Antiquities of Thessaloniki City before you travel.',
         },
         {
           id: 'hours',
@@ -187,8 +183,8 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         },
       ],
       faq: [
-        { q: 'Is Trigonion Tower free?', a: 'The open ramparts and exterior viewing area are free and open at all times. The tower interior is ticketed (€5 / €3) and organised by Hellenic Heritage.' },
-        { q: 'How much is the interior?', a: 'Full €5, reduced €3 per the Hellenic Heritage listing; Friday visits are by reservation. Confirm before travelling.' },
+        { q: 'Is Trigonion Tower free?', a: 'The open ramparts and exterior viewing area are free and open at all times. The tower interior is ticketed (€5 / €3) with winter appointments handled by the city’s Ephorate of Antiquities.' },
+        { q: 'How much is the interior?', a: 'Full €5, reduced €3 per the Hellenic Heritage listing; From November through March, Friday visits are by appointment.' },
         { q: 'Can you go inside the tower?', a: 'Interior access is arranged by Hellenic Heritage with its own days, hours and ticketing — verify the current schedule with the Ephorate.' },
         { q: 'When is the best time to go?', a: 'Daylight hours, late afternoon or early morning in summer. The exterior area is open 24 hours.' },
       ],
@@ -210,7 +206,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         {
           id: 'tickets',
           title: 'Εισιτήρια εσωτερικού',
-          body: 'Σύμφωνα με τη σελίδα της Ελληνικής Εταιρείας Πολιτισμού, οι επισκέψεις στο εσωτερικό είναι πλήρες €5 / μειωμένο €3, και την Παρασκευή γίνονται με κράτηση. Καθώς η ρύθμιση μπορεί να αλλάξει, επιβεβαιώστε τις τρέχουσες ημέρες, ώρες και τιμή με την Εφορεία Αρχαιοτήτων Πόλης Θεσσαλονίκης πριν ταξιδέψετε.',
+          body: 'Σύμφωνα με τη σελίδα της Ελληνικής Εταιρείας Πολιτισμού, οι επισκέψεις στο εσωτερικό είναι πλήρες €5 / μειωμένο €3, και από Νοέμβριο έως Μάρτιο γίνονται τις Παρασκευές με ραντεβού. Καθώς η ρύθμιση μπορεί να αλλάξει, επιβεβαιώστε τις τρέχουσες ημέρες, ώρες και τιμή με την Εφορεία Αρχαιοτήτων Πόλης Θεσσαλονίκης πριν ταξιδέψετε.',
         },
         {
           id: 'hours',
@@ -224,8 +220,8 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         },
       ],
       faq: [
-        { q: 'Είναι δωρεάν ο Πύργος Τριγωνίου;', a: 'Τα ανοιχτά τείχη και η εξωτερική περιοχή θέας είναι δωρεάν και ανοιχτά όλες τις ώρες. Το εσωτερικό είναι επί πληρωμή (€5 / €3) και οργανώνεται από την Ελληνική Εταιρεία Πολιτισμού.' },
-        { q: 'Πόσο κοστίζει το εσωτερικό;', a: 'Πλήρες €5, μειωμένο €3 βάσει της Ελληνικής Εταιρείας Πολιτισμού· την Παρασκευή με κράτηση. Επιβεβαιώστε πριν ταξιδέψετε.' },
+        { q: 'Είναι δωρεάν ο Πύργος Τριγωνίου;', a: 'Τα ανοιχτά τείχη και η εξωτερική περιοχή θέας είναι δωρεάν και ανοιχτά όλες τις ώρες. Το εσωτερικό είναι επί πληρωμή (€5 / €3) και τα χειμερινά ραντεβού κλείνονται με την Εφορεία Αρχαιοτήτων Πόλης Θεσσαλονίκης.' },
+        { q: 'Πόσο κοστίζει το εσωτερικό;', a: 'Πλήρες €5, μειωμένο €3 βάσει της Ελληνικής Εταιρείας Πολιτισμού· από Νοέμβριο έως Μάρτιο, Παρασκευές με ραντεβού.' },
         { q: 'Μπορείς να μπεις μέσα στον πύργο;', a: 'Η πρόσβαση στο εσωτερικό ρυθμίζεται από την Ελληνική Εταιρεία Πολιτισμού με δικές της ημέρες, ώρες και εισιτήρια — επιβεβαιώστε το τρέχον πρόγραμμα με την Εφορεία.' },
         { q: 'Πότε είναι η καλύτερη ώρα;', a: 'Ώρες ημέρας, αργά το απόγευμα ή νωρίς το πρωί το καλοκαίρι. Η εξωτερική περιοχή είναι ανοιχτή 24 ώρες.' },
       ],
@@ -641,7 +637,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         {
           id: 'see',
           title: 'What to see',
-          body: 'From outside, the massive walls and towers are the main spectacle, with wide views over the city and the bay. Interior access has been limited and is being restored; verify whether interior visits are open on the day of your visit.',
+          body: 'From outside, the massive walls and towers are the main spectacle, with wide views over the city and the bay. Enter through the visitor gate on Eptapyrgiou Street during published hours.',
         },
         {
           id: 'route',
@@ -656,9 +652,9 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       ],
       faq: [
         { q: 'What does Heptapyrgion mean?', a: 'It means "Seven Towers" in Greek; it is also called Yedi Kule in Turkish.' },
-        { q: 'Can you go inside?', a: 'Interior access has been limited and is under restoration; confirm whether it is open on your visit day.' },
+        { q: 'Can you go inside?', a: 'Yes. Use the ticketed entrance on Eptapyrgiou Street during opening hours.' },
         { q: 'How long from the tower?', a: 'About 20–35 minutes on foot with a climb along the walls.' },
-        { q: 'Is it free?', a: 'The exterior is public; interior visiting, when available, follows the heritage organisation’s arrangement.' },
+        { q: 'Is it free?', a: 'The outer view is free. Admission to the archaeological site is €10 full or €5 reduced.' },
       ],
       related: ['nearby', 'nearby/vlatadon-monastery', 'nearby/thessaloniki-walls', 'ano-poli'],
     },
@@ -678,7 +674,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         {
           id: 'see',
           title: 'Τι να δείτε',
-          body: 'Από έξω, τα επιβλητικά τείχη και οι πύργοι είναι το κύριο θέαμα, με ευρεία θέα πάνω από την πόλη και τον κόλπο. Η εσωτερική πρόσβαση έχει περιοριστεί και αποκαθίσταται· επιβεβαιώστε αν είναι ανοιχτή την ημέρα της επίσκεψης.',
+          body: 'Από έξω, τα επιβλητικά τείχη και οι πύργοι είναι το κύριο θέαμα, με ευρεία θέα πάνω από την πόλη και τον κόλπο. Η είσοδος επισκεπτών βρίσκεται στην οδό Επταπυργίου και λειτουργεί στο αναγραφόμενο ωράριο.',
         },
         {
           id: 'route',
@@ -693,9 +689,9 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       ],
       faq: [
         { q: 'Τι σημαίνει Επταπύργιο;', a: 'Σημαίνει «Επτά Πύργοι» στα ελληνικά· λέγεται και Yedi Kule στα τουρκικά.' },
-        { q: 'Μπορείς να μπεις μέσα;', a: 'Η εσωτερική πρόσβαση έχει περιοριστεί και αποκαθίσταται· επιβεβαιώστε αν είναι ανοιχτή την ημέρα της επίσκεψης.' },
+        { q: 'Μπορείς να μπεις μέσα;', a: 'Η είσοδος επισκεπτών βρίσκεται στην οδό Επταπυργίου και λειτουργεί στο αναγραφόμενο ωράριο.' },
         { q: 'Πόση ώρα από τον πύργο;', a: 'Περίπου 20–35 λεπτά με τα πόδια με ανηφόρα κατά μήκος των τειχών.' },
-        { q: 'Είναι δωρεάν;', a: 'Το εξωτερικό είναι δημόσιο· η εσωτερική επίσκεψη, όταν διατίθεται, ακολουθεί τη ρύθμιση του φορέα πολιτιστικής κληρονομιάς.' },
+        { q: 'Είναι δωρεάν;', a: 'Η εξωτερική θέα είναι δωρεάν. Η είσοδος στον χώρο κοστίζει 10 € ή 5 € με μειωμένο εισιτήριο.' },
       ],
       related: ['nearby', 'nearby/vlatadon-monastery', 'nearby/thessaloniki-walls', 'ano-poli'],
     },
@@ -2307,6 +2303,11 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
   },
 
 };
+
+addNearbyTopics(CONTENT);
+for (const slug of nearbySlugs) {
+  if (!TOPIC_SLUGS.includes(slug)) TOPIC_SLUGS.push(slug);
+}
 
 export function getTopic(slug: string, locale: TopicLocale): TopicContent | undefined {
   return CONTENT[slug]?.[locale];

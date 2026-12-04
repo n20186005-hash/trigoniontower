@@ -1,5 +1,7 @@
 import type { TopicContent, TopicLocale } from '@/lib/topics';
 import { CONTENT } from '@/lib/topics';
+import { getPlace, nearbyLabels } from '@/lib/nearby';
+import Image from 'next/image';
 
 const LABELS: Record<TopicLocale, { related: string; onThisPage: string; back: string }> = {
   el: { related: 'Σχετικές σελίδες', onThisPage: 'Σε αυτή τη σελίδα', back: 'Αρχική' },
@@ -19,6 +21,8 @@ export default function TopicPage({
   siteUrl: string;
 }) {
   const labels = LABELS[locale];
+  const visit = nearbyLabels[locale];
+  const place = getPlace(slug, locale);
   const url = `${siteUrl}/${locale}/${slug}`;
   const related = (content.related || [])
     .map((r) => ({ slug: r, c: CONTENT[r]?.[locale] }))
@@ -33,6 +37,7 @@ export default function TopicPage({
         url,
         name: content.title,
         description: content.description,
+        ...(place ? { mainEntity: { '@id': `${url}#place` } } : {}),
         inLanguage: locale === 'el' ? 'el-GR' : locale === 'en' ? 'en-US' : 'zh-CN',
       },
       {
@@ -52,6 +57,14 @@ export default function TopicPage({
           },
         ],
       },
+      ...(place ? [{
+        '@type': 'TouristAttraction',
+        '@id': `${url}#place`,
+        name: place.name,
+        alternateName: place.localName,
+        hasMap: place.map,
+        ...(place.image ? { image: new URL(place.image.src, siteUrl).href } : {}),
+      }] : []),
       ...(content.faq.length
         ? [
             {
@@ -69,11 +82,11 @@ export default function TopicPage({
   };
 
   return (
-    <main className="section-padding">
+    <main className="section-padding mt-16">
       <div className="max-w-3xl mx-auto">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
         />
 
         {/* Breadcrumb */}
@@ -92,12 +105,68 @@ export default function TopicPage({
           {content.title}
         </h1>
 
+        {place && (
+          <div className="mb-6 text-sm" style={{ color: 'var(--text-secondary)' }}>
+            <p className="mb-2">{place.localName} · {place.area}</p>
+            <p className="mb-2">{place.hours}</p>
+            <a href={place.map} className="underline" style={{ color: 'var(--accent)' }}>{visit.map}</a>
+          </div>
+        )}
+        {place?.image && (
+          <figure className="mb-8">
+            <Image src={place.image.src} alt={place.name} width={800} height={600} unoptimized
+              className="max-h-[30rem] h-auto w-full rounded-xl object-contain" />
+            <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-muted)' }}>
+              {place.name} · <a href={place.image.file} className="underline">{visit.photoSource}</a>
+            </figcaption>
+          </figure>
+        )}
+        {place?.authority && (
+          <section className="mb-6 rounded-xl p-4" style={{ background: 'var(--card-bg)' }}>
+            <h2 className="font-display text-xl font-semibold mb-2">{visit.about}</h2>
+            <p>{place.authority}</p>
+          </section>
+        )}
         <p
           className="text-base leading-relaxed mb-8"
           style={{ color: 'var(--text-secondary)' }}
         >
           {content.intro}
         </p>
+
+        {place && (
+          <>
+            <section className="mb-8">
+              <h2 className="font-display text-2xl font-semibold mb-3">{visit.basics}</h2>
+              <dl className="divide-y rounded-xl p-4" style={{ background: 'var(--card-bg)' }}>
+                {[[visit.address, place.address], [visit.area, place.area], [visit.time, place.time],
+                  [visit.hours, place.hours], [visit.tickets, place.tickets]].map(([title, value]) => (
+                  <div key={title} className="grid gap-1 py-2 sm:grid-cols-2">
+                    <dt className="font-medium">{title}</dt>
+                    <dd>{value}</dd>
+                  </div>
+                ))}
+              </dl>
+              <a href={place.source} className="mt-3 inline-block underline" style={{ color: 'var(--accent)' }}>{visit.source}</a>
+            </section>
+            <section className="mb-8">
+              <h2 className="font-display text-2xl font-semibold mb-3">{visit.transport}</h2>
+              <p>{place.transport}</p>
+            </section>
+            <section className="mb-8">
+              <h2 className="font-display text-2xl font-semibold mb-3">{visit.route}</h2>
+              <ol className="list-decimal pl-6 space-y-2">
+                <li>{visit.routeSteps[0]}</li>
+                <li>{visit.routeSteps[1]}</li>
+                <li>{place.tip}</li>
+              </ol>
+            </section>
+            <section className="mb-8">
+              <h2 className="font-display text-2xl font-semibold mb-3">{visit.photo}</h2>
+              <p>{visit.photoAdvice}</p>
+            </section>
+          </>
+        )}
 
         {content.sections.map((s) => (
           <section key={s.id || s.title} className="mb-8">
@@ -129,7 +198,7 @@ export default function TopicPage({
               className="font-display text-2xl font-semibold mb-4"
               style={{ color: 'var(--text-primary)' }}
             >
-              FAQ
+              {locale === 'zh' ? '常见问题' : locale === 'el' ? 'Συχνές ερωτήσεις' : 'Frequently asked questions'}
             </h2>
             <div className="space-y-3">
               {content.faq.map((f, i) => (
@@ -177,11 +246,13 @@ export default function TopicPage({
           </section>
         )}
 
-        <p className="text-xs mt-10" style={{ color: 'var(--text-muted)' }}>
-          {content.updated ? `Updated ${content.updated}. ` : ''}
-          Content is compiled from public sources for trip planning; verify opening times, tickets and
-          transport locally before you travel.
-        </p>
+        {place && (
+          <section className="mb-8">
+            <h2 className="font-display text-2xl font-semibold mb-3">{visit.reviews}</h2>
+            <p className="mb-2">{place.address}</p>
+            <a href={place.map} className="underline" style={{ color: 'var(--accent)' }}>{visit.reviewLink}</a>
+          </section>
+        )}
       </div>
     </main>
   );

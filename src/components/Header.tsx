@@ -5,7 +5,9 @@ import LanguageToggle from './LanguageToggle';
 import ThemeToggle from './ThemeToggle';
 import { useState, useEffect } from 'react';
 
-export default function Header() {
+import type { Locale } from '@/i18n/routing';
+
+export default function Header({ availableLocales }: { availableLocales?: Locale[] }) {
   const t = useTranslations('header');
   const [scrolled, setScrolled] = useState(false);
 
@@ -36,7 +38,7 @@ export default function Header() {
           {(['gallery', 'reviews', 'faq', 'map'] as const).map((section) => (
             <a
               key={section}
-              href={`/#${section}`}
+              href={`/${locale}#${section}`}
               className="text-sm font-medium transition-colors"
               style={{ color: scrolled ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
             >
@@ -47,7 +49,7 @@ export default function Header() {
 
         <div className="flex items-center gap-2">
           <ThemeToggle />
-          <LanguageToggle />
+          <LanguageToggle availableLocales={availableLocales} />
         </div>
       </div>
     </header>

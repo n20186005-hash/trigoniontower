@@ -6,7 +6,10 @@ import TopicPage from '@/components/TopicPage';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
-const TOPIC_LOCALES: TopicLocale[] = ['el', 'en'];
+import { routing } from '@/i18n/routing';
+import { getPlace } from '@/lib/nearby';
+
+const TOPIC_LOCALES = routing.locales;
 
 export const dynamicParams = false;
 
@@ -34,9 +37,16 @@ export async function generateMetadata({
   const languages: Record<string, string> = {};
   for (const l of locales) languages[l] = `${siteConfig.url}/${l}/${path}`;
   languages['x-default'] = `${siteConfig.url}/${def}/${path}`;
+  const place = getPlace(path, locale as TopicLocale);
   return {
     title: content.title,
     description: content.description,
+    openGraph: {
+      title: content.title,
+      description: content.description,
+      url: `${siteConfig.url}/${locale}/${path}`,
+      images: place?.image ? [{ url: place.image.src, alt: place.name }] : [],
+    },
     alternates: {
       canonical: `${siteConfig.url}/${locale}/${path}`,
       languages,
@@ -56,7 +66,7 @@ export default async function TopicRoute({
   if (!content) notFound();
   return (
     <>
-      <Header />
+      <Header availableLocales={topicLocales(path)} />
       <TopicPage locale={locale as TopicLocale} slug={path} content={content} siteUrl={siteConfig.url} />
       <Footer />
     </>
