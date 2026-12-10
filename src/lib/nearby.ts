@@ -149,6 +149,7 @@ const galleries = new Set(['alatza-imaret', 'yeni-mosque', 'villa-bianca']);
 const heritage = new Set(['vlatadon-monastery', 'hosios-david', 'byzantine-bath', 'agia-aikaterini',
   'acheiropoietos', 'transfiguration-church']);
 const visitorSites: Record<string, string> = {
+  'macedonian-struggle-museum': 'https://imma.edu.gr/en/plirofories-episkepsis/',
   'archaeological-museum': 'https://www.amth.gr/en/visit/hours-and-tickets',
   'byzantine-culture-museum': 'https://www.mbp.gr/en/visit/',
   'white-tower': 'https://www.mbp.gr/en/visit/',
@@ -170,6 +171,11 @@ const visitorSites: Record<string, string> = {
 };
 
 const venueStewards: Record<string, Record<TopicLocale, string>> = {
+  'macedonian-struggle-museum': {
+    en: 'The Foundation for the Museum of the Macedonian Struggle and Modern History of Macedonia runs the museum.',
+    el: 'Το μουσείο λειτουργεί υπό το Ίδρυμα Μουσείου Μακεδονικού Αγώνα και Σύγχρονης Ιστορίας της Μακεδονίας.',
+    zh: '博物馆由马其顿斗争与马其顿近现代史博物馆基金会运营。',
+  },
   'archaeological-museum': {
     en: 'The museum’s Board of Directors sets policy and oversees the General Director and museum departments.',
     el: 'Το Διοικητικό Συμβούλιο του μουσείου καθορίζει τη στρατηγική και εποπτεύει τη γενική διεύθυνση και τα τμήματα.',
@@ -232,7 +238,7 @@ const walks = [
   ['vlatadon-monastery', 'hosios-david', 'holy-archangels', 'byzantine-bath', 'agios-nikolaos-orphanos', 'ataturk-museum'],
   ['agia-aikaterini', 'profitis-ilias', 'alatza-imaret', 'agios-dimitrios', 'roman-forum'],
   ['rotunda', 'arch-of-galerius', 'agios-panteleimon', 'transfiguration-church', 'galerius-palace'],
-  ['acheiropoietos', 'agia-sofia', 'bey-hamam', 'panagia-chalkeon', 'kapani-market',
+  ['acheiropoietos', 'agia-sofia', 'macedonian-struggle-museum', 'bey-hamam', 'panagia-chalkeon', 'kapani-market',
     'hamza-bey-mosque', 'holy-apostles'],
   ['pazar-hamam', 'modiano-market', 'jewish-museum', 'aristotelous-square', 'cinema-museum'],
   ['white-tower', 'alexander-statue', 'umbrellas', 'byzantine-culture-museum', 'archaeological-museum',
@@ -246,6 +252,11 @@ const palaceAndForumHours = {
 };
 
 const schedules: Record<string, Record<TopicLocale, [string, string]>> = {
+  'macedonian-struggle-museum': {
+    en: ['Mon, Tue, Thu, Fri 09:00–14:00. Wed 09:00–20:00. Sat 10:00–14:00. Sun closed.', 'General admission €4, reduced €2.'],
+    el: ['Δευτέρα, Τρίτη, Πέμπτη, Παρασκευή 09:00–14:00. Τετάρτη 09:00–20:00. Σάββατο 10:00–14:00. Κυριακή κλειστά.', 'Γενική είσοδος 4 €, μειωμένο 2 €.'],
+    zh: ['周一、周二、周四、周五 09:00–14:00，周三 09:00–20:00，周六 10:00–14:00，周日闭馆。', '全票 4 欧元，优惠票 2 欧元。'],
+  },
   rotunda: {
     en: ['Apr–Sep 08:00–20:00, Oct 1–15 08:00–19:00, Oct 16–31 08:00–18:00, Nov–Mar 08:30–15:30. Closed Tuesdays. Last entry 20 min before closing.', 'Full €10, reduced €5.'],
     el: ['Απρ.–Σεπτ. 08:00–20:00, 1–15 Οκτ. 08:00–19:00, 16–31 Οκτ. 08:00–18:00, Νοε.–Μαρ. 08:30–15:30. Κλειστά την Τρίτη. Τελευταία είσοδος 20 λεπτά πριν το κλείσιμο.', 'Πλήρες €10, μειωμένο €5.'],
@@ -379,7 +390,7 @@ type Place = {
   address: string;
   area: keyof typeof areas;
   kind: keyof typeof access;
-  image?: { src: string; file: string };
+  image?: { src: string; file: string; credit?: string };
 };
 
 const registry = places as Record<string, Place>;
@@ -420,7 +431,11 @@ export function getPlace(slug: string, locale: TopicLocale) {
     next: next && { name: next.name[locale], slug: `nearby/${nextId}`, walkingMap },
     address,
     area: areas[place.area][locale],
-    transport: travel[place.area][locale],
+    transport: id === 'macedonian-struggle-museum' ? {
+      en: 'From Ano Poli, walk downhill toward Agias Sofias. By bus, use Mitropoli or Agia Sofia, then walk to 23 Proxenou Koromila beside the cathedral.',
+      el: 'Από την Άνω Πόλη κατηφορίστε προς την Αγίας Σοφίας. Με λεωφορείο κατεβείτε στη Μητρόπολη ή στην Αγία Σοφία και συνεχίστε στην Προξένου Κορομηλά 23.',
+      zh: '从上城区沿圣索菲亚街下坡。乘公交可在 Mitropoli 或 Agia Sofia 下车，再步行到主教座堂旁的 23 号入口。',
+    }[locale] : travel[place.area][locale],
     lodging: lodging[place.area][locale],
     advice: place.visit[locale],
     detail: place.detail[locale],

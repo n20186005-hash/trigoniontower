@@ -120,7 +120,7 @@ export default function TopicPage({
             <Image src={place.image.src} alt={place.name} width={800} height={600} unoptimized
               className="max-h-[30rem] h-auto w-full rounded-xl object-contain" />
             <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-muted)' }}>
-              {place.name} · <a href={place.image.file} className="underline">{visit.photoSource}</a>
+              {place.name} · <a href={place.image.file} className="underline">{place.image.credit ?? visit.photoSource}</a>
             </figcaption>
           </figure>
         )}
