@@ -1652,5 +1652,193 @@
         }
       ]
     }
+  },
+  "momus-photography": {
+    "name": {
+      "en": "MOMus Thessaloniki Museum of Photography",
+      "el": "MOMus Μουσείο Φωτογραφίας Θεσσαλονίκης",
+      "zh": "MOMus 塞萨洛尼基摄影博物馆"
+    },
+    "address": "Αποθήκη Α, Προβλήτα Α, Λιμάνι",
+    "area": "waterfront",
+    "kind": "museum",
+    "tip": {
+      "en": "Explore changing photography exhibitions in the red-brick Warehouse A on the first pier.",
+      "el": "Δείτε τις περιοδικές εκθέσεις φωτογραφίας στην πλινθόκτιστη Αποθήκη Α της πρώτης προβλήτας.",
+      "zh": "到第一码头的红砖 A 仓库看轮换摄影展。"
+    },
+    "history": {
+      "en": "The museum studies and collects photography. Its home in a former port warehouse connects an archive of images with the city’s working waterfront.",
+      "el": "Το μουσείο μελετά και συλλέγει φωτογραφία. Η στέγασή του σε πρώην λιμενική αποθήκη συνδέει το φωτογραφικό αρχείο με την ιστορία του λιμανιού.",
+      "zh": "博物馆收藏和研究摄影作品。展厅设在旧港口仓库，把影像档案与港区的工业历史放在同一处。"
+    },
+    "detail": {
+      "en": "Outside, compare the tall windows and repeated brick bays. In the gallery, read the captions alongside the prints to see how the sequence of images builds the exhibition’s argument.",
+      "el": "Εξωτερικά προσέξτε τα ψηλά παράθυρα και την επανάληψη των τμημάτων της όψης. Στην αίθουσα διαβάστε τις λεζάντες για να δείτε πώς η σειρά των εικόνων αναπτύσσει το θέμα της έκθεσης.",
+      "zh": "在外面看高窗和连续排列的红砖墙面。进展厅后把作品与图注一起读，留意策展顺序如何串起主题。"
+    },
+    "visit": {
+      "en": "From Aristotelous Square follow the waterfront west to Pier A. Look for the photography museum sign on Warehouse A, where the cinema museum also has a venue.",
+      "el": "Από την πλατεία Αριστοτέλους ακολουθήστε την παραλία δυτικά ως την Προβλήτα Α. Στην Αποθήκη Α αναζητήστε την πινακίδα του Μουσείου Φωτογραφίας, καθώς στο ίδιο κτίριο στεγάζεται και χώρος του Μουσείου Κινηματογράφου.",
+      "zh": "从亚里士多德广场沿海滨向西走到第一码头。摄影博物馆和电影博物馆都在 A 仓库，到楼前认准摄影馆标识。"
+    },
+    "photo": {
+      "en": "Frame the brick façade from the open paving opposite the entrance.",
+      "el": "Φωτογραφίστε την πλινθόκτιστη όψη από το ανοιχτό πλακόστρωτο απέναντι από την είσοδο.",
+      "zh": "站在入口对面的铺地广场，将红砖立面和仓库窗格一起拍下。"
+    },
+    "route": {
+      "en": [
+        "Enter Pier A from the waterfront.",
+        "Find the photography museum in Warehouse A.",
+        "After the exhibition, continue along the pier for a harbour view."
+      ],
+      "el": [
+        "Μπείτε στην Προβλήτα Α από την παραλία.",
+        "Βρείτε το Μουσείο Φωτογραφίας στην Αποθήκη Α.",
+        "Μετά την έκθεση περπατήστε στην προβλήτα για τη θέα στο λιμάνι."
+      ],
+      "zh": [
+        "从滨海步道进第一码头。",
+        "按标识进入 A 仓库里的摄影博物馆。",
+        "看完展沿码头散步，从岸边看港湾。"
+      ]
+    },
+    "faq": {
+      "en": [
+        {
+          "q": "Which warehouse is the museum in?",
+          "a": "Warehouse A on Pier A. Follow the photography museum sign for its entrance."
+        },
+        {
+          "q": "Can I visit the Experimental Center on the same ticket?",
+          "a": "MOMus lists a combined ticket for both venues. Visit the Photography Museum in Warehouse A and the Experimental Center in Warehouse B1."
+        }
+      ],
+      "el": [
+        {
+          "q": "Σε ποια αποθήκη βρίσκεται το μουσείο;",
+          "a": "Στην Αποθήκη Α της Προβλήτας Α. Ακολουθήστε την πινακίδα του Μουσείου Φωτογραφίας."
+        },
+        {
+          "q": "Μπορώ να επισκεφθώ το Πειραματικό Κέντρο με το ίδιο εισιτήριο;",
+          "a": "Το MOMus διαθέτει ενιαίο εισιτήριο για τους δύο χώρους. Το Μουσείο Φωτογραφίας βρίσκεται στην Αποθήκη Α και το Πειραματικό Κέντρο στην Αποθήκη Β1."
+        }
+      ],
+      "zh": [
+        {
+          "q": "摄影博物馆在哪个仓库？",
+          "a": "第一码头 A 仓库。到楼前沿摄影博物馆的馆牌走。"
+        },
+        {
+          "q": "摄影馆和实验艺术中心可以买联票吗？",
+          "a": "MOMus 提供两馆联票。摄影馆在 A 仓库，实验艺术中心在 B1 仓库。"
+        }
+      ]
+    },
+    "about": {
+      "en": "Explore changing photography exhibitions in the red-brick Warehouse A on the first pier.",
+      "el": "Δείτε τις περιοδικές εκθέσεις φωτογραφίας στην πλινθόκτιστη Αποθήκη Α της πρώτης προβλήτας.",
+      "zh": "到第一码头的红砖 A 仓库看轮换摄影展。"
+    },
+    "image": {
+      "src": "/gallery/nearby/momus-photography.webp",
+      "file": "https://www.momus.gr/en/museum/thessaloniki-museum-photography",
+      "credit": "MOMus"
+    }
+  },
+  "momus-contemporary": {
+    "name": {
+      "en": "MOMus Museum of Contemporary Art",
+      "el": "MOMus Μουσείο Σύγχρονης Τέχνης",
+      "zh": "MOMus 当代艺术博物馆"
+    },
+    "address": "Εγνατία 154, ΔΕΘ–HELEXPO",
+    "area": "east",
+    "kind": "museum",
+    "tip": {
+      "en": "Visit temporary exhibitions and works from two contemporary art collections inside the Thessaloniki fairgrounds.",
+      "el": "Δείτε περιοδικές εκθέσεις και έργα από δύο συλλογές σύγχρονης τέχνης στον χώρο της ΔΕΘ.",
+      "zh": "到塞萨洛尼基会展区看当代艺术轮换展，以及来自两套馆藏的作品。"
+    },
+    "history": {
+      "en": "The gallery brings together collections from the Macedonian Museum of Contemporary Art and the State Museum of Contemporary Art. Temporary exhibitions and the Thessaloniki Biennale complement the collections.",
+      "el": "Η πινακοθήκη συγκεντρώνει συλλογές του Μακεδονικού Μουσείου Σύγχρονης Τέχνης και του Κρατικού Μουσείου Σύγχρονης Τέχνης. Οι περιοδικές εκθέσεις και η Μπιενάλε Θεσσαλονίκης συμπληρώνουν τις συλλογές.",
+      "zh": "馆方汇集了原马其顿当代艺术博物馆与国立当代艺术博物馆的收藏，并通过轮换展和塞萨洛尼基当代艺术双年展呈现作品。"
+    },
+    "detail": {
+      "en": "Follow the path between the hedges to see how outdoor sculpture leads into the exhibition building. Inside, compare the space required by an installation with the way a painting is approached on the wall.",
+      "el": "Ακολουθήστε το μονοπάτι ανάμεσα στους φράχτες για να δείτε πώς τα υπαίθρια γλυπτά οδηγούν στο εκθεσιακό κτίριο. Μέσα συγκρίνετε τον χώρο που καταλαμβάνει μια εγκατάσταση με τη θέση ενός πίνακα στον τοίχο.",
+      "zh": "沿绿篱间的小径走到入口，留意户外雕塑怎样把视线引向展馆。进馆后，对照空间装置和墙面画作的观看距离。"
+    },
+    "visit": {
+      "en": "Approach the fairgrounds from Egnatia Avenue. Check the museum programme before leaving and use its own entrance signs once inside the grounds.",
+      "el": "Πλησιάστε τη ΔΕΘ από την Εγνατία. Δείτε το πρόγραμμα του μουσείου πριν ξεκινήσετε και ακολουθήστε τη δική του σήμανση μέσα στον χώρο.",
+      "zh": "从埃格纳蒂亚大道到国际会展区。出发前先查当期展览，进会展区后沿博物馆标识找馆门。"
+    },
+    "photo": {
+      "en": "From the path between the hedges, frame the entrance and outdoor sculpture together.",
+      "el": "Από το μονοπάτι ανάμεσα στους φράχτες βάλτε στο ίδιο κάδρο την είσοδο και το υπαίθριο γλυπτό.",
+      "zh": "从绿篱之间的小径取景，把入口和馆外雕塑放进同一画面。"
+    },
+    "route": {
+      "en": [
+        "Enter the fairgrounds from Egnatia Avenue.",
+        "Follow the museum signs and pause at the outdoor sculpture.",
+        "Check the exhibition plan at the entrance and choose the rooms you want to see."
+      ],
+      "el": [
+        "Μπείτε στον χώρο της ΔΕΘ από την Εγνατία.",
+        "Ακολουθήστε τη σήμανση του μουσείου και σταθείτε στο υπαίθριο γλυπτό.",
+        "Δείτε το σχέδιο της έκθεσης στην είσοδο και επιλέξτε τις αίθουσες που σας ενδιαφέρουν."
+      ],
+      "zh": [
+        "从埃格纳蒂亚大道一侧到会展区。",
+        "跟随馆牌，先在馆外停下看雕塑。",
+        "进馆看当期展厅导览，按感兴趣的展览安排顺序。"
+      ]
+    },
+    "faq": {
+      "en": [
+        {
+          "q": "Is this gallery inside the fairgrounds?",
+          "a": "Yes. Look for MOMus Contemporary at 154 Egnatia Avenue in the TIF–HELEXPO grounds."
+        },
+        {
+          "q": "Can I visit after 18:00?",
+          "a": "Thursday is the late-opening day, with closing at 20:00. The museum closes at 18:00 on its other regular opening days."
+        }
+      ],
+      "el": [
+        {
+          "q": "Βρίσκεται το μουσείο μέσα στη ΔΕΘ;",
+          "a": "Ναι. Αναζητήστε το MOMus Σύγχρονης Τέχνης στην Εγνατία 154, εντός ΔΕΘ–HELEXPO."
+        },
+        {
+          "q": "Μπορώ να πάω μετά τις 18:00;",
+          "a": "Την Πέμπτη το μουσείο κλείνει στις 20:00. Τις υπόλοιπες ημέρες κανονικής λειτουργίας κλείνει στις 18:00."
+        }
+      ],
+      "zh": [
+        {
+          "q": "当代艺术博物馆在会展区里面吗？",
+          "a": "是。馆址是埃格纳蒂亚大道 154 号，进入 TIF–HELEXPO 会展区后按 MOMus 当代艺术馆标识走。"
+        },
+        {
+          "q": "18:00 以后还能看展吗？",
+          "a": "周四开放至 20:00，其余常规开放日 18:00 闭馆。"
+        }
+      ]
+    },
+    "about": {
+      "en": "Visit temporary exhibitions and works from two contemporary art collections inside the Thessaloniki fairgrounds.",
+      "el": "Δείτε περιοδικές εκθέσεις και έργα από δύο συλλογές σύγχρονης τέχνης στον χώρο της ΔΕΘ.",
+      "zh": "到塞萨洛尼基会展区看当代艺术轮换展，以及来自两套馆藏的作品。"
+    },
+    "image": {
+      "src": "/gallery/nearby/momus-contemporary.webp",
+      "file": "https://www.momus.gr/en/museum/museum-contemporary-art",
+      "credit": "MOMus"
+    }
   }
 }

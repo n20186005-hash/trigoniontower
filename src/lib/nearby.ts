@@ -31,6 +31,19 @@ const travel = {
   },
 };
 
+const venueTransport: Partial<Record<string, Record<TopicLocale, string>>> = {
+  'momus-photography': {
+    en: 'Take bus 5, 6 or 33 to Plateia Eleftherias, then walk along the waterfront to Pier A and Warehouse A.',
+    el: 'Πάρτε το λεωφορείο 5, 6 ή 33 ως την Πλατεία Ελευθερίας και συνεχίστε πεζή δίπλα στη θάλασσα προς την Προβλήτα Α και την Αποθήκη Α.',
+    zh: '乘 5、6 或 33 路公交到自由广场，再沿海滨步行至第一码头 A 仓库。',
+  },
+  'momus-contemporary': {
+    en: 'Take the metro to Sintrivani or Panepistimio, then walk to the museum entrance within the TIF–HELEXPO grounds.',
+    el: 'Πάρτε το μετρό ως το Συντριβάνι ή το Πανεπιστήμιο και περπατήστε μέχρι την είσοδο του μουσείου εντός της ΔΕΘ–HELEXPO.',
+    zh: '乘地铁到 Sintrivani 或 Panepistimio 站，再步行至 TIF–HELEXPO 会展区内的博物馆入口。',
+  },
+};
+
 const lodging = {
   upper: {
     en: 'Stay in Ano Poli for the early walk by the walls. Choose accommodation near a through street if you have wheeled luggage. The historic centre gives easier evening access to restaurants.',
@@ -149,6 +162,8 @@ const galleries = new Set(['alatza-imaret', 'yeni-mosque', 'villa-bianca']);
 const heritage = new Set(['vlatadon-monastery', 'hosios-david', 'byzantine-bath', 'agia-aikaterini',
   'acheiropoietos', 'transfiguration-church']);
 const visitorSites: Record<string, string> = {
+  'momus-contemporary': 'https://www.momus.gr/en/museum/museum-contemporary-art',
+  'momus-photography': 'https://www.momus.gr/en/museum/thessaloniki-museum-photography',
   'macedonian-struggle-museum': 'https://imma.edu.gr/en/plirofories-episkepsis/',
   'archaeological-museum': 'https://www.amth.gr/en/visit/hours-and-tickets',
   'byzantine-culture-museum': 'https://www.mbp.gr/en/visit/',
@@ -171,6 +186,16 @@ const visitorSites: Record<string, string> = {
 };
 
 const venueStewards: Record<string, Record<TopicLocale, string>> = {
+  'momus-contemporary': {
+    en: 'The Metropolitan Organisation of Museums of Visual Arts (MOMus) operates this museum.',
+    el: 'Το μουσείο λειτουργεί υπό τον Μητροπολιτικό Οργανισμό Μουσείων Εικαστικών Τεχνών (MOMus).',
+    zh: '本馆由都会视觉艺术博物馆组织（MOMus）运营。',
+  },
+  'momus-photography': {
+    en: 'The Metropolitan Organisation of Museums of Visual Arts (MOMus) operates this museum.',
+    el: 'Το μουσείο λειτουργεί υπό τον Μητροπολιτικό Οργανισμό Μουσείων Εικαστικών Τεχνών (MOMus).',
+    zh: '本馆由都会视觉艺术博物馆组织（MOMus）运营。',
+  },
   'macedonian-struggle-museum': {
     en: 'The Foundation for the Museum of the Macedonian Struggle and Modern History of Macedonia runs the museum.',
     el: 'Το μουσείο λειτουργεί υπό το Ίδρυμα Μουσείου Μακεδονικού Αγώνα και Σύγχρονης Ιστορίας της Μακεδονίας.',
@@ -252,6 +277,16 @@ const palaceAndForumHours = {
 };
 
 const schedules: Record<string, Record<TopicLocale, [string, string]>> = {
+  'momus-photography': {
+    en: ['Tue, Wed, Fri–Sun 10:00–18:00. Thu 12:00–20:00. Mon and public holidays closed.', 'General admission €6, reduced €4.'],
+    el: ['Τρίτη, Τετάρτη, Παρασκευή–Κυριακή 10:00–18:00. Πέμπτη 12:00–20:00. Δευτέρα και αργίες κλειστά.', 'Γενική είσοδος 6 €, μειωμένο 4 €.'],
+    zh: ['周二、周三、周五至周日 10:00–18:00，周四 12:00–20:00，周一及公共假日闭馆。', '全票 6 欧元，优惠票 4 欧元。'],
+  },
+  'momus-contemporary': {
+    en: ['Tue, Wed, Fri–Sun 10:00–18:00. Thu 12:00–20:00. Mon and public holidays closed.', 'General admission €8, reduced €4.'],
+    el: ['Τρίτη, Τετάρτη, Παρασκευή–Κυριακή 10:00–18:00. Πέμπτη 12:00–20:00. Δευτέρα και αργίες κλειστά.', 'Γενική είσοδος 8 €, μειωμένο 4 €.'],
+    zh: ['周二、周三、周五至周日 10:00–18:00，周四 12:00–20:00，周一及公共假日闭馆。', '全票 8 欧元，优惠票 4 欧元。'],
+  },
   'macedonian-struggle-museum': {
     en: ['Mon, Tue, Thu, Fri 09:00–14:00. Wed 09:00–20:00. Sat 10:00–14:00. Sun closed.', 'General admission €4, reduced €2.'],
     el: ['Δευτέρα, Τρίτη, Πέμπτη, Παρασκευή 09:00–14:00. Τετάρτη 09:00–20:00. Σάββατο 10:00–14:00. Κυριακή κλειστά.', 'Γενική είσοδος 4 €, μειωμένο 2 €.'],
@@ -325,6 +360,9 @@ const labels = {
     rating: 'Rating and reviews on Google Maps',
     arrival: 'Address and directions',
     type: 'Attraction type',
+    localName: 'Name on local signage',
+    authority: 'Operator or heritage authority',
+    transportQuestion: 'How do I get there?',
     adviceQuestion: 'What should I make time for?',
     nearby: 'Attractions near Trigonion Tower',
     more: 'More nearby attractions',
@@ -346,6 +384,9 @@ const labels = {
     rating: 'Βαθμολογία και κριτικές στο Google Maps',
     arrival: 'Διεύθυνση και οδηγίες',
     type: 'Είδος αξιοθέατου',
+    localName: 'Ονομασία στη σήμανση',
+    authority: 'Φορέας λειτουργίας ή προστασίας',
+    transportQuestion: 'Πώς θα φτάσω εκεί;',
     adviceQuestion: 'Τι αξίζει περισσότερο χρόνο;',
     nearby: 'Αξιοθέατα κοντά στον Πύργο Τριγωνίου',
     more: 'Περισσότερα κοντινά αξιοθέατα',
@@ -367,6 +408,9 @@ const labels = {
     rating: '在 Google 地图查看评分与评价',
     arrival: '交通指南',
     type: '景点类型',
+    localName: '当地标识名称',
+    authority: '运营或文保机构',
+    transportQuestion: '怎么到达景点？',
     adviceQuestion: '这站最值得多留时间看什么？',
     nearby: '三角塔周边景点',
     more: '更多周边专页',
@@ -398,6 +442,7 @@ type Place = {
 
 const registry = places as Record<string, Place>;
 export const featuredNearby = [
+  'nearby/momus-photography', 'nearby/momus-contemporary',
   'nearby/macedonian-struggle-museum', 'nearby/heptapyrgion', 'nearby/rotunda', 'nearby/white-tower', 'nearby/roman-forum', 'nearby/umbrellas',
 ];
 
@@ -437,11 +482,11 @@ export function getPlace(slug: string, locale: TopicLocale) {
     next: next && { name: next.name[locale], slug: `nearby/${nextId}`, walkingMap },
     address,
     area: areas[place.area][locale],
-    transport: id === 'macedonian-struggle-museum' ? {
+    transport: venueTransport[id]?.[locale] ?? (id === 'macedonian-struggle-museum' ? {
       en: 'From Ano Poli, walk downhill toward Agias Sofias. By bus, use Mitropoli or Agia Sofia, then walk to 23 Proxenou Koromila beside the cathedral.',
       el: 'Από την Άνω Πόλη κατηφορίστε προς την Αγίας Σοφίας. Με λεωφορείο κατεβείτε στη Μητρόπολη ή στην Αγία Σοφία και συνεχίστε στην Προξένου Κορομηλά 23.',
       zh: '从上城区沿圣索菲亚街下坡。乘公交可在 Mitropoli 或 Agia Sofia 下车，再步行到主教座堂旁的 23 号入口。',
-    }[locale] : travel[place.area][locale],
+    }[locale] : travel[place.area][locale]),
     lodging: lodging[place.area][locale],
     advice: place.visit[locale],
     detail: place.detail[locale],
@@ -473,15 +518,17 @@ export function addNearbyTopics(content: Record<string, Partial<Record<TopicLoca
       const faq = [
         ...(place.faq ?? []),
         ...label.questions.map((q, index) => ({ q, a: answers[index] })),
+        { q: label.transportQuestion, a: place.transport },
         { q: label.adviceQuestion, a: place.advice },
         { q: label.photoQuestion, a: place.photo },
         ...(place.next ? [{ q: label.nextQuestion, a: `${label.continueWalk} ${place.next.name}.` }] : []),
       ];
       const area = registry[slug.slice('nearby/'.length)].area;
       const closeBy = nearbySlugs.filter((other) => other !== slug && registry[other.slice('nearby/'.length)].area === area).slice(0, 3);
+      const existingQuestions = new Set(existing?.faq.map(({ q }) => q.trim()) ?? []);
       entry[locale] = existing
         ? { ...existing, related: [...new Set([...(existing.related ?? []), 'nearby', ...closeBy])],
-            faq: [...existing.faq, ...faq.slice(5), ...faq.slice(0, Math.max(0, 2 - existing.faq.length))] }
+            faq: [...existing.faq, ...faq.filter(({ q }) => !existingQuestions.has(q.trim()))] }
         : { title: place.name, description: place.tip, intro: place.tip, updated: '', sections: [], faq, related: ['nearby', ...closeBy] };
     }
   }

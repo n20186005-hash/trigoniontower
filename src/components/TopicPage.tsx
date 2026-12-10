@@ -81,6 +81,17 @@ export default function TopicPage({
     ],
   };
 
+  const basicInfo = place ? [
+    [visit.type, place.type],
+    ...(place.localName !== place.name ? [[visit.localName, place.localName]] : []),
+    [visit.address, place.address],
+    [visit.area, place.area],
+    [visit.hours, place.hours],
+    [visit.tickets, place.tickets],
+    [visit.time, place.time],
+    ...(place.authority ? [[visit.authority, place.authority]] : []),
+  ] : [];
+
   const aboutPlace = place && (
       <section className="mb-8 rounded-xl p-5 leading-relaxed" style={{ background: 'var(--card-bg)' }}
         aria-labelledby="about-place">
@@ -118,7 +129,8 @@ export default function TopicPage({
 
         {place && (
           <div className="mb-6" style={{ color: 'var(--text-secondary)' }}>
-            <p className="text-lg mb-2">{place.type} · {place.area}</p>
+            <p className="text-lg mb-2">{place.tip}</p>
+            <p className="text-sm mb-2">{place.type} · {place.area}</p>
             <p className="text-sm mb-2">{place.hours}</p>
             <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
               <a href={place.map} className="underline" style={{ color: 'var(--accent)' }}>{visit.map} · {place.name}</a>
@@ -126,7 +138,7 @@ export default function TopicPage({
             </div>
           </div>
         )}
-        {place?.about && aboutPlace}
+        {(place?.about || place?.authority) && aboutPlace}
         {place?.image && (
           <figure className="mb-8">
             <Image src={place.image.src} alt={place.name} width={800} height={600} unoptimized
@@ -147,10 +159,10 @@ export default function TopicPage({
               <p>{place.advice}</p>
             </VisitSection>
             <VisitSection title={visit.highlights}><p>{place.tip}</p></VisitSection>
-            {!place.about && aboutPlace}
+            {!place.about && !place.authority && aboutPlace}
             <VisitSection title={visit.basics}>
               <dl className="divide-y rounded-xl p-4" style={{ background: 'var(--card-bg)' }}>
-                {[[visit.type, place.type], [visit.address, place.address], [visit.area, place.area], [visit.time, place.time]].map(([title, value]) => (
+                {basicInfo.map(([title, value]) => (
                   <div key={title} className="grid gap-1 py-2 sm:grid-cols-2">
                     <dt className="font-medium">{title}</dt>
                     <dd>{value}</dd>
