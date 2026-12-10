@@ -81,6 +81,17 @@ export default function TopicPage({
     ],
   };
 
+  const aboutPlace = place && (
+      <section className="mb-8 rounded-xl p-5 leading-relaxed" style={{ background: 'var(--card-bg)' }}
+        aria-labelledby="about-place">
+        <h2 id="about-place" className="font-display text-2xl font-semibold mb-3">
+          {visit.about}{locale === 'zh' ? '' : ' '}{place.name}
+        </h2>
+        {place.authority && <p className="mb-2">{place.authority}</p>}
+        <p>{place.about ?? (content.intro === place.tip ? `${place.type} · ${place.localName} · ${place.area}` : place.history)}</p>
+      </section>
+  );
+
   return (
     <main className="section-padding mt-16">
       <div className="max-w-3xl mx-auto">
@@ -115,6 +126,7 @@ export default function TopicPage({
             </div>
           </div>
         )}
+        {place?.about && aboutPlace}
         {place?.image && (
           <figure className="mb-8">
             <Image src={place.image.src} alt={place.name} width={800} height={600} unoptimized
@@ -135,14 +147,7 @@ export default function TopicPage({
               <p>{place.advice}</p>
             </VisitSection>
             <VisitSection title={visit.highlights}><p>{place.tip}</p></VisitSection>
-            <section className="mb-8 rounded-xl p-5 leading-relaxed" style={{ background: 'var(--card-bg)' }}
-              aria-labelledby="about-place">
-              <h2 id="about-place" className="font-display text-2xl font-semibold mb-3">
-                {visit.about}{locale === 'zh' ? '' : ' '}{place.name}
-              </h2>
-              {place.authority && <p className="mb-2">{place.authority}</p>}
-              <p>{content.intro === place.tip ? `${place.type} · ${place.localName} · ${place.area}` : place.history}</p>
-            </section>
+            {!place.about && aboutPlace}
             <VisitSection title={visit.basics}>
               <dl className="divide-y rounded-xl p-4" style={{ background: 'var(--card-bg)' }}>
                 {[[visit.type, place.type], [visit.address, place.address], [visit.area, place.area], [visit.time, place.time]].map(([title, value]) => (
@@ -200,8 +205,12 @@ export default function TopicPage({
           <>
             <VisitSection title={visit.route}>
               <ol className="list-decimal pl-6 space-y-2">
-                <li>{visit.start} {place.address}</li>
-                <li>{place.tip}</li>
+                {place.route ? place.route.map((step) => <li key={step}>{step}</li>) : (
+                  <>
+                    <li>{visit.start} {place.address}</li>
+                    <li>{place.tip}</li>
+                  </>
+                )}
                 {place.next && (
                   <li>
                     {visit.continueWalk} <a className="underline" href={`/${locale}/${place.next.slug}`}>{place.next.name}</a>

@@ -238,7 +238,7 @@ const walks = [
   ['vlatadon-monastery', 'hosios-david', 'holy-archangels', 'byzantine-bath', 'agios-nikolaos-orphanos', 'ataturk-museum'],
   ['agia-aikaterini', 'profitis-ilias', 'alatza-imaret', 'agios-dimitrios', 'roman-forum'],
   ['rotunda', 'arch-of-galerius', 'agios-panteleimon', 'transfiguration-church', 'galerius-palace'],
-  ['acheiropoietos', 'agia-sofia', 'macedonian-struggle-museum', 'bey-hamam', 'panagia-chalkeon', 'kapani-market',
+  ['macedonian-struggle-museum', 'agia-sofia', 'acheiropoietos', 'bey-hamam', 'panagia-chalkeon', 'kapani-market',
     'hamza-bey-mosque', 'holy-apostles'],
   ['pazar-hamam', 'modiano-market', 'jewish-museum', 'aristotelous-square', 'cinema-museum'],
   ['white-tower', 'alexander-statue', 'umbrellas', 'byzantine-culture-museum', 'archaeological-museum',
@@ -390,12 +390,15 @@ type Place = {
   address: string;
   area: keyof typeof areas;
   kind: keyof typeof access;
+  about?: Record<TopicLocale, string>;
+  route?: Record<TopicLocale, string[]>;
+  faq?: Record<TopicLocale, { q: string; a: string }[]>;
   image?: { src: string; file: string; credit?: string };
 };
 
 const registry = places as Record<string, Place>;
 export const featuredNearby = [
-  'nearby/heptapyrgion', 'nearby/rotunda', 'nearby/white-tower', 'nearby/roman-forum', 'nearby/umbrellas',
+  'nearby/macedonian-struggle-museum', 'nearby/heptapyrgion', 'nearby/rotunda', 'nearby/white-tower', 'nearby/roman-forum', 'nearby/umbrellas',
 ];
 
 export const nearbySlugs = Object.keys(registry).map((id) => `nearby/${id}`);
@@ -427,6 +430,9 @@ export function getPlace(slug: string, locale: TopicLocale) {
     localName: place.name.el,
     tip: place.tip[locale],
     history: place.history[locale],
+    about: place.about?.[locale],
+    route: place.route?.[locale],
+    faq: place.faq?.[locale],
     photo: place.photo[locale],
     next: next && { name: next.name[locale], slug: `nearby/${nextId}`, walkingMap },
     address,
@@ -465,6 +471,7 @@ export function addNearbyTopics(content: Record<string, Partial<Record<TopicLoca
       const existing = entry[locale];
       const answers = [place.address, place.hours, place.tickets, place.time, place.tip];
       const faq = [
+        ...(place.faq ?? []),
         ...label.questions.map((q, index) => ({ q, a: answers[index] })),
         { q: label.adviceQuestion, a: place.advice },
         { q: label.photoQuestion, a: place.photo },
