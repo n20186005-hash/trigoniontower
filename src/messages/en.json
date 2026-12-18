@@ -16,7 +16,7 @@
     "subtitle": "Historical Monument · Greece",
     "rating": "4.7",
     "reviewCount": "7,951 reviews",
-    "type": "Byzantine Tower",
+    "type": "Ottoman Artillery Tower",
     "openMaps": "View on Google Maps",
     "mapsLink": "https://maps.app.goo.gl/2VPEts66p8h1J8YS7"
   },
@@ -48,7 +48,7 @@
   },
   "intro": {
     "title": "About Trigonion Tower (Thessaloniki)",
-    "description": "Trigonion Tower (Πύργος Τριγωνίου Αλύσεως) is a significant Byzantine fortification monument in Thessaloniki. Located in the Upper Town (Ano Poli) near Vlatadon Monastery, it was part of the city's fortifications. It offers panoramic views of the city and the Thermaic Gulf.",
+    "description": "Trigonion Tower (Πύργος Τριγωνίου Αλύσεως) is a circular artillery tower in Thessaloniki’s Upper Town (Ano Poli), near Vlatadon Monastery. The Ephorate of Antiquities of Thessaloniki City dates the present tower to the second half of the 15th century, in the early Ottoman period. It incorporates earlier fortifications and offers panoramic views of the city and the Thermaic Gulf.",
     "welcome": "Welcome to Trigonion Tower, widely recognized as the central Trigonion Tower. Located in the heart of Thessaloniki, Central Macedonia, Greece, this destination serves as a primary hub for travelers visiting the region.",
     "breadcrumb": ["Trigonion Tower", "Thessaloniki", "Central Macedonia", "Greece"],
     "nearbyTitle": "Landmarks & Attractions Around Trigonion Tower",
@@ -65,7 +65,7 @@
     "alsoKnownAs": {
       "title": "Highlights",
       "items": [
-        "Byzantine fortification monument",
+        "Ottoman artillery tower within the city walls",
         "Panoramic view of Thessaloniki",
         "Part of the city walls",
         "Ideal for photography"
@@ -102,7 +102,7 @@
     "officialName": "Official Name",
     "officialNameValue": "Trigonion Tower (Alyseos)",
     "type": "Attraction Type",
-    "typeValue": "Byzantine Tower / Fortification Monument",
+    "typeValue": "Ottoman Artillery Tower / Fortification Monument",
     "country": "Country",
     "countryValue": "Greece",
     "city": "City / District",
@@ -302,7 +302,7 @@
       },
       {
         "q": "What is the history of Trigonion Tower, and why is it called the Chain Tower?",
-        "a": "Trigonion Tower is a Byzantine tower of the Thessaloniki acropolis walls, forming part of the city's eastern fortification system above the Upper Town. It is also known as the Tower of the Chain (Πύργος της Αλύσεως), a name tied to its defensive role in the walled enceinte."
+        "a": "The present circular artillery tower dates to the second half of the 15th century, in the early Ottoman period, according to the Ephorate of Antiquities of Thessaloniki City. It incorporates earlier Roman and early Byzantine fortifications. It is also known as the Tower of the Chain (Πύργος της Αλύσεως)."
       },
       {
         "q": "What is Trigonion Tower called in other languages?",
@@ -511,7 +511,7 @@
       },
       {
         "name": "Ephorate of Antiquities of Thessaloniki City",
-        "url": "https://www.efapoth.gr/",
+        "url": "https://efapoth.gr/mnimeia/pyrgos-tou-trigoniou-alyseos/",
         "desc": "The local service of the Ministry of Culture directly responsible for the protection, study and management of the monument and the city walls."
       },
       {
