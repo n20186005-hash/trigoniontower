@@ -874,7 +874,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       description:
         'Dining areas around Trigonion Tower and Ano Poli: Agios Pavlos, the walls, and Tsinari — what to expect and how to plan a meal.',
       intro:
-        'Ano Poli concentrates some of Thessaloniki’s most characterful traditional dining within walking distance of Trigonion Tower. This page maps the areas and the types of places you will find, and links to the detailed food pages. As a non-commercial guide, we list places by location, public information and visitor demand, and we do not rank or endorse them.',
+        'Ano Poli concentrates some of Thessaloniki’s most characterful traditional dining within walking distance of Trigonion Tower. This page maps the areas and the types of places you will find, and links to the detailed food pages. We list places by location, public information and visitor demand, and we do not rank or endorse them.',
       updated: 'October 2026',
       sections: [
         {
@@ -902,7 +902,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         { q: 'Where should I eat near the tower?', a: 'Traditional tavernas around Agios Pavlos, cafés by the walls, and the ouzeri of Tsinari are the main clusters.' },
         { q: 'What kind of food?', a: 'Greek classics — grilled meats, salads, meze, ouzo and tsipouro — mostly in small, family-run places.' },
         { q: 'Do places take cards?', a: 'Some do, but smaller tavernas may prefer cash; carry some just in case.' },
-        { q: 'Why list restaurants if you are non-commercial?', a: 'We list by location and public information to help planning, without ranking or endorsing, and disclose any partnership separately.' },
+        { q: 'How do you choose which restaurants to list?', a: 'We list by location and public information to help planning, without ranking or endorsing, and disclose any partnership separately.' },
       ],
       related: ['food/cafes', 'food/tsinari', 'food/kreonidis-balcony', 'food/yenti', 'ano-poli'],
     },
@@ -911,7 +911,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
       description:
         'Περιοχές εστίασης γύρω από τον Πύργο Τριγωνίου και την Άνω Πόλη: Άγιος Παύλος, τα τείχη και Τσινάρι — τι να περιμένετε και πώς να οργανώσετε ένα γεύμα.',
       intro:
-        'Η Άνω Πόλη συγκεντρώνει κάποια από τα πιο γνήσια παραδοσιακά ταβέρνες της Θεσσαλονίκης σε απόσταση περπατήματος από τον Πύργο Τριγωνίου. Η σελίδα χαρτογραφεί τις περιοχές και τα είδη μαγαζιών που θα βρείτε, και παραπέμπει στις αναλυτικές σελίδες φαγητού. Ως μη εμπορικός οδηγός, αναφέρουμε μέρη με βάση τη γεωγραφική θέση, δημόσιες πληροφορίες και τη ζήτηση των επισκεπτών, και δεν τα κατατάσσουμε ούτε τα προωθούμε.',
+        'Η Άνω Πόλη συγκεντρώνει κάποια από τα πιο γνήσια παραδοσιακά ταβέρνες της Θεσσαλονίκης σε απόσταση περπατήματος από τον Πύργο Τριγωνίου. Η σελίδα χαρτογραφεί τις περιοχές και τα είδη μαγαζιών που θα βρείτε, και παραπέμπει στις αναλυτικές σελίδες φαγητού. Αναφέρουμε μέρη με βάση τη γεωγραφική θέση, δημόσιες πληροφορίες και τη ζήτηση των επισκεπτών, και δεν τα κατατάσσουμε ούτε τα προωθούμε.',
       updated: 'Οκτώβριος 2026',
       sections: [
         {
@@ -939,7 +939,7 @@ export const CONTENT: Record<string, Partial<Record<TopicLocale, TopicContent>>>
         { q: 'Πού να φάτε κοντά στον πύργο;', a: 'Παραδοσιακές ταβέρνες γύρω από τον Άγιο Παύλο, καφέ δίπλα στα τείχη και τα ουζερί του Τσινάρι είναι οι κύριες εστίες.' },
         { q: 'Τι είδους φαγητό;', a: 'Ελληνικά κλασικά — ψητά, σαλάτες, μεζέδες, ούζο και τσίπουρο — κυρίως σε μικρά, οικογενειακά μαγαζιά.' },
         { q: 'Δέχονται κάρτα;', a: 'Κάποια ναι, αλλά οι μικρότερες ταβέρνες μπορεί να προτιμούν μετρητά· έχετε μαζί σας για κάθε ενδεχόμενο.' },
-        { q: 'Γιατί αναφέρετε εστιατόρια αν είστε μη εμπορικοί;', a: 'Αναφέρουμε βάσει τοποθεσίας και δημόσιων πληροφοριών για τον σχεδιασμό, χωρίς κατάταξη ή προώθηση, και αποκαλύπτουμε τυχόν συνεργασία ξεχωριστά.' },
+        { q: 'Πώς επιλέγετε τα εστιατόρια που αναφέρετε;', a: 'Αναφέρουμε βάσει τοποθεσίας και δημόσιων πληροφοριών για τον σχεδιασμό, χωρίς κατάταξη ή προώθηση, και αποκαλύπτουμε τυχόν συνεργασία ξεχωριστά.' },
       ],
       related: ['food/cafes', 'food/tsinari', 'food/kreonidis-balcony', 'food/yenti', 'ano-poli'],
     },

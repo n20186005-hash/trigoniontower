@@ -133,7 +133,7 @@ function buildJsonLd(messages: Awaited<ReturnType<typeof getMessages>>, locale: 
     })),
   };
 
-  // Publisher identity — signals a non-commercial editorial project (E-E-A-T)
+  // Publisher identity — identifies the independent editorial project (E-E-A-T)
   const organization = {
     '@context': 'https://schema.org',
     '@type': ['Organization', 'NGO'],

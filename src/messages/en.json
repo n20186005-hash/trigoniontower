@@ -322,14 +322,14 @@
       },
       {
         "q": "Who manages the monument and what is the official contact?",
-        "a": "The monument falls under the Greek archaeological service — the Ephorate of Antiquities of Thessaloniki City — reachable on +302313310400. For official tourism information, use the national portal visitgreece.gr; this site is an independent, non-commercial visitor guide and is not the official operator."
+        "a": "The monument falls under the Greek archaeological service — the Ephorate of Antiquities of Thessaloniki City — reachable on +302313310400. For official tourism information, use the national portal visitgreece.gr; this site is an independent visitor guide and is not the official operator."
       }
     ]
   },
   "facilities": {
     "title": "Visitor Facilities & Services",
     "subtitle": "The types of services available in the monument area and the Upper Town (Ano Poli).",
-    "note": "This is an independent, non-commercial editorial project. For the Upper Town food and café listings we include places based on their location, publicly available information and common visitor demand, and we do not rank or endorse them. If a commercial partnership ever exists it is disclosed separately. We are not affiliated with any of the businesses listed.",
+    "note": "This is an independent editorial project. For the Upper Town food and café listings we include places based on their location, publicly available information and common visitor demand, and we do not rank or endorse them. If a commercial partnership ever exists it is disclosed separately. We are not affiliated with any of the businesses listed.",
     "items": [
       {
         "id": "restrooms",
@@ -540,7 +540,7 @@
         "desc": "Official city tourism organisation of the Municipality of Thessaloniki."
       }
     ],
-    "disclaimer": "This site is an independent, non-commercial educational project and is not affiliated with any of the organisations listed above. Content is compiled from publicly available official sources; please verify access and opening arrangements with the competent authority before travelling."
+    "disclaimer": "This site is an independent educational project and is not affiliated with any of the organisations listed above. Content is compiled from publicly available official sources; please verify access and opening arrangements with the competent authority before travelling."
   },
   "heritage": {
     "title": "The UNESCO World Heritage Property",
@@ -584,9 +584,9 @@
     },
     "disclaimer": "This website is an independent third-party tourism information project. We are not affiliated with the local government or any other official agencies.",
     "contentUpdatedPrefix": "Content last updated:",
-    "editorialNote": "Content is compiled and maintained by an independent editorial team from the official sources listed on this page. The project is non-commercial: for dining and café listings we note places by location, public information and visitor demand, and we do not rank or endorse individual businesses; any commercial partnership would be disclosed separately.",
+    "editorialNote": "Content is compiled and maintained by an independent editorial team from the official sources listed on this page. For dining and café listings we note places by location, public information and visitor demand, and we do not rank or endorse individual businesses; any commercial partnership would be disclosed separately.",
     "imageRights": "All images displayed on this website belong to their respective photographers. Image rights and copyright remain with the original photographers.",
-    "organizationDescription": "Independent, non-commercial editorial project publishing visitor guides to cultural heritage sites."
+    "organizationDescription": "Independent editorial project publishing visitor guides to cultural heritage sites."
   },
   "officialManagement": {
     "title": "About Trigonion Tower",
@@ -649,7 +649,7 @@
   },
   "weather": {
     "title": "Weather & Forecast",
-    "subtitle": "Live conditions and the coming days for the Upper Town of Thessaloniki, so you can plan whether to bring a layer or an umbrella.",
+    "subtitle": "Check the official forecast for the Thessaloniki area before visiting the Upper Town.",
     "loading": "Loading current conditions…",
     "unavailable": "Weather information is temporarily unavailable. Please check again shortly.",
     "feelsLike": "Feels like",
@@ -658,6 +658,9 @@
     "precip": "Chance of rain",
     "bringUmbrella": "Rain is likely — bring an umbrella or a rain layer.",
     "noUmbrella": "Dry conditions expected — light layers are fine.",
+    "officialForecast": "HNMS official forecasts",
+    "officialWarnings": "HNMS weather warnings",
+    "officialPrivacy": "This site does not retrieve weather data automatically. The links open the HNMS website.",
     "forecast7": "7-day forecast",
     "updated": "Updated"
   },
